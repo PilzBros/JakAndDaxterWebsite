@@ -31,6 +31,7 @@ DEFAULTS = {
         "ignore_query": [],
         "host_prefix": {},
         "host_origin": {},
+        "path_alias": [],
         "origin": "",
     },
     "official": {"start": "19900101", "end": "20991231"},
@@ -92,7 +93,8 @@ DEFAULTS = {
         "ruffle_url": "https://unpkg.com/@ruffle-rs/ruffle",
     },
     "localize": {"wayback_hosts": []},
-    "crosslinks": {"enabled": True},
+    "frames": {"enabled": True, "height": 26},
+    "crosslinks": {"enabled": True, "live": []},
     "contents": {"enabled": False, "path": "/contents/", "banner_link": True,
                  "sections": [], "labels": {}},
     "checks": {
@@ -103,6 +105,7 @@ DEFAULTS = {
     "gaps": {
         "dynamic": ["/cgi-bin/", "/servlet/", "/servlets/"],
     },
+    "substitute": {"hosts": [], "note": ""},
     "download": {
         "scope": [],
         "match_type": "domain",

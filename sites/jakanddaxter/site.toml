@@ -10,6 +10,7 @@ host = "jakanddaxter.pilzbros.com"                       # our host
 original_hosts = ["jakanddaxterlegend.com"]   # the European site, at the root
 host_prefix = { "naughtydog.com" = "/naughtydog", "jnd.scek.co.kr" = "/korea" }   # the other two sites, in folders
 host_origin = { "jnd.scek.co.kr" = "http://jnd.scek.co.kr" }
+path_alias = [["naughtydog.com/jak1/", "/jak_N_dax/"]]   # the 2004 copy of the Naughty Dog site: its captures are versions of the same pages
 language = "en"
 hugo = true                           # false: copy static/ only, no Hugo
 case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
@@ -34,21 +35,21 @@ companies = ["Sony Computer Entertainment", "Naughty Dog"]
 wayback = "https://web.archive.org/web/2002/http://www.jakanddaxterlegend.com/"
 
 [theme]
-# Colours, font and width of the banner and the PAGE HISTORY bar.
-# Take them from the old site.
-header_bg = "#333333"
+# Colours of the European site: black page, red art, white and orange text.
+header_bg = "#B00000"
 header_fg = "#FFFFFF"
-body_bg = "#FFFFF0"
-body_fg = "#000000"
-link = "#003399"
-accent = "#AA0000"                    # older-version state and year titles
-old_bg = "#FFF1C9"                    # background of the bar on an older version
-font = "Arial,Helvetica,sans-serif"
+body_bg = "#140404"
+body_fg = "#E8E0D8"
+link = "#FFA040"
+border = "#B00000"
+accent = "#FF6A00"                    # older-version state and year titles
+old_bg = "#3A1800"                    # background of the bar on an older version
+font = "Verdana,Arial,Helvetica,sans-serif"
 font_size = "8pt"
-width = "764px"
+width = "760px"
 
 [banner]
-label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
+label = "UNOFFICIAL ARCHIVE &mdash; NOT A SONY OR NAUGHTY DOG WEBSITE"
 era = "2001 to 2004"
 text = ""                             # full text in HTML; empty = the kit text
 
@@ -68,25 +69,68 @@ wayback = "https://web.archive.org/web/2002/http://jnd.scek.co.kr/"
 site_name = ""                        # default: [site] name
 title_suffix = " | Jak and Daxter: The Precursor Legacy Archive"
 image = ""                            # share image, for example "/images/share.png"
-home_description = ""
-default_description = ""
+home_description = "Unofficial archive of the European website for Jak and Daxter: The Precursor Legacy (2001), in 11 languages, with the Naughty Dog \"making of\" site and the Korean site. Rebuilt from Internet Archive captures."
+default_description = "Archived page from the websites for Jak and Daxter: The Precursor Legacy (2001), from the Internet Archive."
 noindex = ["404.html"]
 
 [seo.game]
 name = "Jak and Daxter: The Precursor Legacy"
-platform = "PC"
-date_published = ""
-developer = ""
-publisher = ""
+platform = "PlayStation 2"
+date_published = "2001-12-03"
+developer = "Naughty Dog"
+publisher = "Sony Computer Entertainment"
 
-# [[seo.descriptions]]                # first match gives the description
-# prefix = "news/"
-# text = "News page from the Jak and Daxter: The Precursor Legacy website, from the Internet Archive."
+# hreflang between the language folders of the European site. The Korean
+# site is in /korea/.
+[[seo.languages]]
+prefix = "en/"
+lang = "en"
+default = true
 
-# [[seo.languages]]                   # hreflang between language folders
-# prefix = ""
-# lang = "en"
-# default = true
+[[seo.languages]]
+prefix = "de/"
+lang = "de"
+
+[[seo.languages]]
+prefix = "fr/"
+lang = "fr"
+
+[[seo.languages]]
+prefix = "es/"
+lang = "es"
+
+[[seo.languages]]
+prefix = "it/"
+lang = "it"
+
+[[seo.languages]]
+prefix = "nl/"
+lang = "nl"
+
+[[seo.languages]]
+prefix = "dk/"
+lang = "da"
+
+[[seo.languages]]
+prefix = "se/"
+lang = "sv"
+
+[[seo.languages]]
+prefix = "no/"
+lang = "no"
+
+[[seo.languages]]
+prefix = "fi/"
+lang = "fi"
+
+[[seo.languages]]
+prefix = "pt/"
+lang = "pt"
+
+[[seo.languages]]
+prefix = "korea/"
+lang = "ko"
+
 
 [versions]
 max_versions = 50

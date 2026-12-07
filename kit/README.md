@@ -114,6 +114,15 @@ You can run downloads for many sites at the same time. All downloads use the sam
 
 You can stop a download and start it again. The tool does not download a capture again when the fetch log has it.
 
+A large site can need many days of downloads. To build the site early, first get the latest capture of each page. Then get the older versions:
+
+```bash
+bash kit/wsk.sh download <site> --to 2011 --newest 1
+bash kit/wsk.sh download <site> --to 2011
+```
+
+`--newest N` downloads only the newest N distinct captures of each address.
+
 The tool compares each body with the CDX digest. For many captures from 1996 to 2001, the Wayback Machine sends the correct capture, but the old digest does not agree with the body. When the response has the same address and time as the request, the tool keeps it and does not try again. The fetch log marks it with `"same_capture": true`.
 
 ## Raw store
@@ -163,6 +172,7 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | 7 | `crosslinks` | Changes links to original hosts into links to our live sites. |
 | 7b | `placeholders` | Shows a box with the alt text for each image that was not archived. Only when `[placeholders] enabled = true`. |
 | 8 | `banner` | Adds the archive notice to each page. |
+| 8b | `frames` | Adds a thin archive notice row to each frame set. A page in a frame of our frame set hides its notice and its PAGE HISTORY bar. See [Frame sets](#frame-sets). |
 | 9 | `flash` | Adds the Ruffle Flash player to the pages that have Flash, and to the pages with a Flash detection script (for example `MM_FlashDispatch`). |
 | 10 | `linkcheck` | Fails when an internal link or an anchor is broken. |
 | 11 | `seo_check` | Fails when an indexable page has no title, description or canonical address, or when the sitemap is not correct. |
@@ -185,7 +195,7 @@ To look at the build before it goes to Cloudflare Pages, do this command:
 bash kit/wsk.sh preview <site> --port 8820
 ```
 
-The preview obeys the `/*.<ext>` Content-Type rules in `_headers`, the `_redirects` lines with a fixed path, the 404 page, and the `/x` to `/x.html` rule of Cloudflare Pages. It does not do the `*` rules of `_redirects`.
+The preview obeys the `/*.<ext>` Content-Type rules in `_headers`, the `_redirects` lines (also a `*` at the end of the source, with `:splat` in the target), the 404 page, and the `/x` to `/x.html` rule of Cloudflare Pages. It does not do the `:name` placeholders of `_redirects`.
 
 ### Cloudflare Pages
 
@@ -203,6 +213,7 @@ The free plan allows 20,000 files for each site and 25 MiB for each file. Put fi
 - Each page shows its latest *real* capture from the official dates of the site.
 - Maintenance, redirect, login, error, parked and spam captures are not real. `[versions]` in `site.toml` tells the kit how to find them.
 - A frame set and an archived redirect page (`<meta http-equiv="refresh">`) are real pages, also with little text. When all captures of a page are short (a menu in a frame), the short captures are real.
+- A text/html capture at the address of a file (for example `.gif`, `.jpg`, `.swf` or `.js`) is not a page. It is an error page or a redirect page of the server.
 - Set `[versions] redirects_are_pages = false` when a redirect must not be a version. Then a page that only sends the browser on at once (refresh of 0 seconds, almost no text) is not real.
 - An archived redirect page of 0 or 1 seconds is not indexed and is not in the sitemap. The build changes its address to our page, as it does for links.
 - The official dates include the full last day: `end = "2000-08-14"` includes a capture at 23:00 on that day.
@@ -211,6 +222,14 @@ The free plan allows 20,000 files for each site and 25 MiB for each file. Put fi
 - An older version has a red bar and a link back to the latest version.
 - Old versions are at `/history/<page>/<timestamp>.html`. They are `noindex` and have a canonical link to the latest page. They are not in the sitemap.
 - When a page has more than 50 versions, the bar shows each version where the text changed. It also shows one "same text" version for each month, at most. The first and the latest versions are always shown.
+
+### Frame sets
+
+Many old sites use frame sets with small frames of a fixed size and no scroll bars. A full archive notice and a PAGE HISTORY bar in each frame cover the old content. Thus the `frames` step does these things:
+
+- Each frame set gets one more row at the top, 26 pixels high (`[frames] height`). This row has the label of the archive notice, a link to the full notice, and PAGE HISTORY links for the frame set and for each frame that has older versions. The links open in the full window.
+- A page in a frame of our frame set hides its notice and its bar. When the page opens alone, or with no JavaScript, it shows the full notice and bar.
+- The archived files do not change. Set `[frames] enabled = false` to keep the frame sets as they are.
 
 ## Files, query pages and old servers
 
@@ -251,6 +270,21 @@ wayback = "https://web.archive.org/web/2003/http://korea.example.co.kr/"
 - The SEO original address and the links to the Wayback Machine use the original host of the page.
 - `[[banner.sections]]` gives the pages in a folder their own original host, era and Wayback link in the archive notice.
 - In `linkmap.toml`, `to_prefix` sends the links of another site to the folder, for example `to_prefix = "/korea"`.
+- `path_alias` puts a copy of a folder on the main folder, for example `path_alias = [["dev.example.com/copy/", "/main/"]]`. The page `/copy/a.html` is then the page `/main/a.html`, and the captures of the copy are versions of that page. The version list keeps the original address of each capture.
+
+A second host can also stay at the root, when its pages were in a folder that the first site does not use. Do not put the host in `host_prefix`. Put its folder in `[download] scope`. The kit then knows that the pages in that folder are from the second host:
+
+```toml
+[site]
+original_hosts = ["game.example.com", "big.example.com"]
+
+[download]
+scope = ["game.example.com", "big.example.com/games/game2"]
+```
+
+- A page of `big.example.com/games/game2/a.asp` is at `/games/game2/a.asp`.
+- The links, the SEO original address and the Wayback links of the pages in `/games/game2/` use `big.example.com`. The other pages use `game.example.com`.
+- If the first host also has pages in that folder, the two sites collide. Find this before you build.
 
 ## Missing content
 
@@ -280,6 +314,33 @@ The tool finds the reason for each address in the capture index and the fetch lo
 
 `[gaps] dynamic` in `site.toml` lists the path parts of server programs, for example `/cgi-bin/`. These addresses get the reason "server program".
 
+### Files from a sister site
+
+Some sites had a sister site from the same agency, with the same paths, for example a European site with the same layout. When the Internet Archive lost a file of our site but has the sister site's file at the same path, the sister file can fill the gap:
+
+1. Put the sister host in `site.toml`:
+
+   ```toml
+   [substitute]
+   hosts = ["sister.example.com"]
+   note = ""        # text of the MISSING.md block; empty = the kit text
+   ```
+
+2. Get the index and the captures of the sister site. The `cdx` tool also indexes the `[substitute]` hosts. `download --substitute` gets all captures of these hosts into the raw store:
+
+   ```bash
+   bash kit/wsk.sh cdx <site>
+   bash kit/wsk.sh download <site> --substitute
+   ```
+
+3. Do `bash kit/wsk.sh place <site>` again.
+
+- The tool uses a sister file only when a page of our site uses the path and our hosts have no file there. A file of our hosts always wins. An HTML error page at the address of an image is not a file.
+- The tool finds the paths in the page versions that the PAGE HISTORY bar shows, in the query pages, and in the scripts and style sheets.
+- Sister pages are not used. Our site shows only the pages of our hosts.
+- In `manifest.json`, each sister file has `"substitute": true`, its real address (`original`) and the address that the page used (`substitute_for`).
+- The tool writes the list of sister files in a block of `MISSING.md`. Thus, nobody thinks that they are captures of our hosts.
+
 ### Downloads on another host
 
 Old download pages often link to files on a different host, for example `download.microsoft.com`. To keep these files and to link them to their captures:
@@ -303,6 +364,8 @@ Old download pages often link to files on a different host, for example `downloa
 `linkmap.toml` maps each original host to our host. The `crosslinks` step changes only the build output. The archived files do not change.
 
 - Only entries with `live = true` are used. Set `live = true` only after the site is deployed and answers correctly.
+- A site can link to one of our hosts before it is live. Put the host in `[crosslinks] live` in `site.toml`, for example `live = ["zootycoon2.pilzbros.com"]`. Use this only for a sister site that is on its way.
+- When a live entry is a folder of this site's own original host (for example `microsoft.com/games/zootycoon/zoo2/` in the Zoo Tycoon site), the build also writes `_redirects` rules for that folder. Then a link that the build cannot change, for example a link in a Flash movie, also goes to the other site.
 - A link goes to the same path on our host. When we do not have that page, the link goes to the home page of our host.
 - `to_prefix` puts the path in a folder of our host, for an original site that is in a folder (see [More than one original site on one host](#more-than-one-original-site-on-one-host)).
 - To tell the kit which pages another site has, put its path list in `linkmap.d/<host>.paths`. Make the list with `bash kit/wsk.sh crosslinks <site> --export-paths`.
@@ -323,9 +386,11 @@ Each site has its settings in `sites/<site>/site.toml`. The template from `new_s
 | `[versions]` | Version limit, session-code patterns, markers of captures that are not real. |
 | `[placeholders]` | On or off, and the colours of the boxes for images that were not archived. |
 | `[flash]` | Address of the Ruffle script. |
+| `[frames]` | `enabled` and `height` of the notice row of frame sets. |
 | `[checks]` | File limit and extra issue-name patterns. |
 | `[gaps]` | Path parts of server programs, for the `gaps` tool. |
 | `[download]` | Hosts and paths to download, and patterns to skip. |
+| `[substitute]` | Sister hosts with the same paths, whose files can fill gaps. |
 
 ## Keep the kit copy up to date
 
@@ -368,4 +433,4 @@ Text that we write must obey ASD-STE100. This includes READMEs, `MISSING.md`, th
 bash tests/run_tests.sh
 ```
 
-The tests do not use the network. They test the version rule, the store paths, the site paths, the cross-links, the issue-reference check, the commit hook, the build of an empty site, the versions build from captures, and the `place` and `localize` steps on a site in a folder of a shared IIS host.
+The tests do not use the network. They test the version rule, the store paths, the site paths, the cross-links, the issue-reference check, the commit hook, the build of an empty site, the versions build from captures, the `place` and `localize` steps on a site in a folder of a shared IIS host, and the files from a sister site.

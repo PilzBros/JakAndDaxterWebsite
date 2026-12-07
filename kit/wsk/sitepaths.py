@@ -18,6 +18,10 @@ Rules:
     the root. Its [download] scope path tells which pages are from that
     host: with scope "microsoft.com/games/zoo2", the page "/games/zoo2/a.asp"
     is from microsoft.com and the other pages are from the first host.
+  - [site] moved_hosts lists hosts that served the same site at other times
+    (the site moved from host to host). Their pages have the same paths as
+    the pages of the first host, so a moved host does not own its [download]
+    scope folder (the rule above does not apply to it).
   - [site] path_alias puts the pages of a copy of a folder on the pages of
     the main folder: [["dev.example.com/copy/", "/main/"]] gives
     "/copy/a.html" the path "/main/a.html". Thus the captures of the copy
@@ -68,10 +72,12 @@ class SitePaths:
             h, _, p = sc.partition("/")
             self.scopes.append((norm_host(h), ("/" + p) if p else ""))
         self.exclude = [re.compile(x) for x in d["exclude"]]
+        self.moved = {norm_host(h) for h in s.get("moved_hosts", [])}
         # (lowercase scope path, host) of the other hosts at the root.
         self.path_hosts = sorted(
             {(sp.lower(), sh) for sh, sp in self.scopes
-             if sp and sh != main and sh in self.hosts and sh not in self.host_prefix},
+             if sp and sh != main and sh in self.hosts and sh not in self.host_prefix
+             and sh not in self.moved},
             key=lambda x: -len(x[0]))
         for _sp, sh in self.path_hosts:
             self.host_origin.setdefault(sh, "http://www." + sh)

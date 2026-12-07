@@ -21,7 +21,10 @@ origin = "http://www.jakanddaxterlegend.com"
 # The time when the site was official. Captures outside these dates are not
 # used as page versions (for example parked or spam pages after the domain lapsed).
 start = "2001-11-01"
-end = "2004-12-31"
+# The official site was from December 2001 to 2004. Sony kept it online with no
+# change until 2015 (the home page has the same bytes from 2002 to 2015). Some
+# pages have captures only from those years. The domain was spam from 2016.
+end = "2015-12-31"
 
 [paths]
 versions = "versions.json"

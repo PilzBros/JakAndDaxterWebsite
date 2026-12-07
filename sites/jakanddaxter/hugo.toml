@@ -1,0 +1,5 @@
+# Hugo settings. The kit build sets baseURL from site.toml.
+baseURL = "https://jakanddaxter.pilzbros.com/"
+languageCode = "en-us"
+title = "Jak and Daxter: The Precursor Legacy Archive"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]

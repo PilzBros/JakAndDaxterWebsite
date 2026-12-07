@@ -145,6 +145,11 @@ redirects_are_pages = true             # false: a page that only redirects at on
 exclude = []                          # path prefixes with no history (forums)
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
 
+[charset]
+# The Korean pages use the Korean charset. Some of them declare no charset.
+default = "cp1252"
+prefixes = { "/korea/" = "cp949" }
+
 [flash]
 ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
 

@@ -130,3 +130,4 @@ note = ""                             # text of the MISSING.md block; empty = th
 scope = []                            # host or host/path, for example ["simcity.com"]
 match_type = "domain"
 exclude = []                          # regex of original URLs to skip
+store_only = []                       # regex of original URLs to download into the raw store, but not to put on the site

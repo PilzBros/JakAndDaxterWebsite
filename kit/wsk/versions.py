@@ -34,7 +34,7 @@ import re
 import sys
 
 from wsk import config, normalize_charset
-from wsk.html_util import (BODY_RE, HEAD_RE, SHIM_RE, block_re, iso_date,
+from wsk.html_util import (BODY_RE, HEAD_RE, body_start, SHIM_RE, block_re, iso_date,
                            nice_date, read, redirect_page, write)
 
 START = "<!-- version-picker:start -->"
@@ -230,10 +230,9 @@ def inject(text, block):
     if pos >= 0:
         at = pos + len(BANNER_END)
     else:
-        m = BODY_RE.search(text)
-        if not m:
+        at = body_start(text)
+        if at is None:
             return None
-        at = m.end()
     return text[:at] + "\n" + block + text[at:].lstrip("\n")
 
 
@@ -284,7 +283,7 @@ def materialize(site, v, strip):
         data = fh.read()
     for pat in strip:
         data = pat.sub(b"", data)
-    text, _ = normalize_charset.decode(data)
+    text, _ = normalize_charset.decode(data, normalize_charset.fallback_for(site, v["rel"]))
     text = add_base(text, base_dir(v["url"]))
     dest = os.path.join(site.public, v["rel"])
     os.makedirs(os.path.dirname(dest), exist_ok=True)

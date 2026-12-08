@@ -7,7 +7,9 @@ change. It runs after versions and before sitemap. For each page:
      relative) goes to our file for that address, when we have it. With
      [site] case_insensitive, the path is made lowercase first.
   2. A link with a query string ("list.asp?page=2") goes to the file of that
-     query page, when place made one (manifest.json "queries").
+     query page, when place made one (manifest.json "queries"). The link
+     keeps its query string ("list.asp__page-2.html?page=2"), because scripts
+     on old pages read location.search.
   3. A link to a page of the original host that is not part of this site
      (outside [download] scope, and not a file that we have) goes to the
      Wayback Machine copy from the time of the page. Images and other files
@@ -174,8 +176,12 @@ class Localizer:
         path = self.sp.norm_path(p.hostname or "", p.path or "/")
         query = self.sp.norm_query(p.query)
         new = None
+        keep_query = ""
         if query and path in self.queries and query in self.queries[path]:
             new = self.queries[path][query]["file"]
+            # Keep the query string: scripts on old pages read location.search
+            # ("?1" picks the text). The file of the query page does not need it.
+            keep_query = "?" + p.query
             self.stats["query"] += 1
         elif rel in self.hist and path in self.hist[rel]:
             new = self.hist[rel][path]
@@ -203,7 +209,7 @@ class Localizer:
             return urllib.parse.quote(path, safe="/%~._-") + q + frag
         else:
             return None
-        return urllib.parse.quote(new, safe="/%~._-") + frag
+        return urllib.parse.quote(new, safe="/%~._-") + keep_query + frag
 
     FTP_TWICE_RE = re.compile(r"^(ftp://)+", re.IGNORECASE)
 
@@ -322,7 +328,7 @@ class Localizer:
         low = ".toLowerCase()" if self.sp.ci else ""
         return ("<!-- query-redirect:start --><script>(function(){var m=%s;"
                 "var q=location.search.replace(/^\\?/,'')%s;"
-                "if(m[q])location['replace'](m[q]+location.hash);})();</script>"
+                "if(m[q])location['replace'](m[q]+location.search+location.hash);})();</script>"
                 "<!-- query-redirect:end -->\n" % (json.dumps(m, sort_keys=True), low))
 
     def query_index_pages(self, check):

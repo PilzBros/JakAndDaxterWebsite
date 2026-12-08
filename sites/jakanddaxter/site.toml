@@ -161,6 +161,13 @@ height = 500
 contains = "clScroll"
 css = ".clScroll{visibility:visible!important;position:static!important}#divCont{overflow-y:auto!important;clip:auto!important}#scrollbutton1,#scrollbutton2{display:none!important}"
 
+# The "future" pages call Flash.SetVariable() to change the character in the
+# Flash movie. Ruffle has no such method, so the call stops the menu scripts.
+# This gives the movie a SetVariable that does nothing, when it has none.
+[[compat]]
+contains = "SetVariable"
+js = 'if(!HTMLElement.prototype.SetVariable){HTMLElement.prototype.SetVariable=function(){};}if(!HTMLElement.prototype.GetVariable){HTMLElement.prototype.GetVariable=function(){return null;};}'
+
 [charset]
 # The Korean pages use the Korean charset. Some of them declare no charset.
 default = "cp1252"

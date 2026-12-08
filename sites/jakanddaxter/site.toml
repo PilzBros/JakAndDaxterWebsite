@@ -168,6 +168,12 @@ css = ".clScroll{visibility:visible!important;position:static!important}#divCont
 contains = "SetVariable"
 js = 'if(!HTMLElement.prototype.SetVariable){HTMLElement.prototype.SetVariable=function(){};}if(!HTMLElement.prototype.GetVariable){HTMLElement.prototype.GetVariable=function(){return null;};}'
 
+# The text frame of the "future" pages shows a test message (alert) when the
+# Flash movie did not send its place yet. The message goes to the console.
+[[compat]]
+contains = 'alert("future_def_content.html?"'
+js = 'window.alert=function(m){if(window.console){console.log("alert: "+m);}};'
+
 [charset]
 # The Korean pages use the Korean charset. Some of them declare no charset.
 default = "cp1252"

@@ -1,0 +1,77 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	function sceneA() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ALDEIA DA AREIA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Esta é a Aldeia da Areia, onde Jak e Daxter vivem. Também é a terra de Samos, o sábio que estuda o Eco Verde e que tem tentado desvendar os mistérios dos Precursores. Aqui podes ver o porto, onde se encontra o barco do pescador, e os caminhos, que vão dar à Floresta Proibida e à Praia da Sentinela, ambas famosas por serem locais excelentes para encontrar esferas de precursor. Infelizmente, também estão cheias de Lurkers, os horríveis monstros que começaram a tomar conta das ilhas. Por isso, não vás lá sozinho!</FONT>');
+	}
+
+	function sceneB() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SELVA PROIBIDA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>A Selva Proibida situa-se em volta de uma antiga relíquia dos Precursores, conhecida como o Templo Proibido. Porque é que é proibido? Não me é permitido dizer-te! As águas daqui são ricas em peixe - mas nem todos eles querem ser comidos, por isso tem cuidado! No coração do Templo Proibido encontra-se a fonte de energia que mantém a Aldeia da Areia em funcionamento...</FONT>');
+	}
+
+	function sceneC() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ALDEIA ROCHOSA </B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>A Aldeia Rochosa é um lugar aparentemente idílico, mas, na realidade, está longe de ser pacífica. Um monstro enorme aterrorizou a população deste local, bombardeando-a com pedregulhos. A Aldeia rochosa não fica longe das águas estagnadas e malcheirosas do Pântano, um lamaçal infestado de ratazanas, e da Baía do Precursor, onde podes testar a tua A-Grav Zoomer numa série de desafios de velocidade. Se tiveres sorte, até podes dar de caras com uma cidade perdida, bem no fundo do oceano. Mas por outro lado, considerando que aí não faltam perigos, e que uma saída segura é difícil de encontrar, isso dependeria da tua definição de \"sorte\"...</FONT>');
+	}
+
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ALDEIA DO VULÃO </B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Nada se sabe sobre a Aldeia do Vulcão para além do seu nome. Já passaram muitos anos desde que alguém se aventurou a ir tão a Norte. Não te esqueças de falar com toda a gente que lá encontrares - serão certamente uma grande ajuda! Crê-se que o grande sábio Gol Acheron e a sua irmã vieram aqui há muitos anos, mas há já algum tempo que não se ouve falar deles...</FONT>');
+	}
+
+	var p = location.search.charAt(1);
+
+	switch(p) {
+		case '1':
+			sceneA();
+		break;
+
+		case '2':
+			sceneB();
+		break;
+
+		case '3':
+			sceneC();
+		break;
+
+		case '4':
+			sceneD();
+		break;
+
+		default:
+			alert("future_def_content.html?"+p);
+		break;
+	}
+
+// -->
+</SCRIPT>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

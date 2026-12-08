@@ -1,0 +1,339 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<FORM NAME=myform ACTION=# METHOD=POST>
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	//	refresh the content when we hit a selected index that isn't null
+	function reroute(where) {
+		url=where.options[where.options.selectedIndex].value;
+		if(url.length)
+			location.href=url;
+	}
+
+	// start the SANDOVER VILLAGE
+	function sceneA() {
+		parent.top_frame.speak("\"Quem eram os Precursores? Para onde foram? Porque é que construíram esta porcaria... Quero lá saber! Transformaram-me numa ratazana!!!\"");
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ALDEIA DA AREIA -	QUEM ESTÁ AQUI?&nbsp;&nbsp;</B></FONT>');
+		document.write('<SELECT NAME=BINGO ONCHANGE="reroute(this);" STYLE="color:#ffffff;font-family:Arial;font-weight:bold;font-size:12px;background-color:#990000;">');
+		document.write('<OPTION VALUE="">Select here</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?11">SAMOS</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?12">KEIRA</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?13">SENHORA DOS PÁSSAROS</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?14">PRESIDENTE DA CÂMARA</OPTION>');
+		document.write('</SELECT>');
+	}
+
+	function sceneAA() {
+		parent.top_frame.fireMovie(1);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SAMOS</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Passei toda a minha vida a tentar encontrar as respostas que o meu pai e o pai do meu pai não conseguiram encontrar. Quem eram os precursores? Para onde foram? Porque é que construíram todos aqueles templos maravilhosos que vemos nas ilhas? Perguntei às plantas, perguntei às pedras, mas elas não se recordam. Parece que a resposta não se encontra com uma investigação cuidadosa... mas sim com um simples acto de desobediência. Eu sabia que vocês os dois nos conduziriam à verdade..."</FONT>');
+	}
+
+	function sceneAB() {
+		parent.top_frame.fireMovie(2);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>KEIRA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Hei, enquanto ajudam o meu pai, Samos, porque é que não me ajudam a mim também? Estou a trabalhar nesta nova máquina voadora - a A-Grav Zoomer. Se me arranjarem pilhas de energia suficientes, serei capaz de construir um escudo térmico e vocês poderão utilizá-lo para atravessarem o Desfiladeiro de Fogo em segurança!"</FONT>');
+	}
+
+	function sceneAC() {
+		parent.top_frame.fireMovie(3);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SENHORA DOS PÁSSAROS</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Sabem, ontem vi umas criaturas terríveis capturarem uma mãe Flut Flut junto à praia. Agora ficou um pobre ovinho órfão, num ninho, no cimo do penhasco, e eu não consigo chegar até ele. Se pudessem subir até lá acima e empurrá-lo... eu juntei um pouco de feno na base do penhasco para amparar a queda. Façam um favor a esta pobre velhinha e dar-vos-ei uma pilha de energia."</FONT>');
+	}
+
+	function sceneAD() {
+		parent.top_frame.fireMovie(4);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>PRESIDENTE DA CÂMARA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"O que é que eu vou fazer? O feixe de eco da floresta foi bloqueado por qualquer coisa e agora não temos energia na aldeia. Todos ouviram os rumores sobre monstros na Selva Proibida e ninguém é suficientemente estúpido - quero dizer, CORAJOSO, para lá ir e resolver o problema. Como se a minha campanha de reeleição não me causasse preocupações que cheguem!"</FONT>');
+	}
+
+	//	end the SANDOVER VILLAGE
+
+// -----------------------------------
+
+	//	start FORBIDDEN JUNGLE
+	function sceneB() {
+		parent.top_frame.speak("\"Não há aqui cobras Lurker, ou será que há? Eu O-D-E-I-O cobras Lurker!\"");
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SELVA PROIBIDA- QUEM ESTÁ AQUI?&nbsp;&nbsp;</B></FONT>');
+		document.write('<SELECT NAME=BINGO ONCHANGE="reroute(this);" STYLE="color:#ffffff;font-family:Arial;font-weight:bold;font-size:12px;background-color:#990000;">');
+		document.write('<OPTION VALUE="">Select here</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?21">TIO DE JAK, O EXPLORADOR</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?22">FAZENDEIRO</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?23">PESCADOR</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?24">ESCULTOR</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?25">A-GRAV ZOOMER</OPTION>');
+		document.write('</SELECT>');
+	}
+
+	function sceneBA() {
+		parent.top_frame.fireMovie(5);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>TIO DE JAK, O EXPLORADOR</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Ah, Jak - meu querido sobrinho! E o que é isto? Arranjaste um animal de estimação? Certamente é melhor companhia do que aquele rapaz horroroso com quem normalmente andas. Tenho a certeza que foi ele quem roubou as minhas esferas de precursor. Preciso delas para poder viajar. Sê um bom rapaz e ajuda-me a encontrar mais algumas, está bem?"</FONT>');
+	}
+
+	function sceneBB() {
+		parent.top_frame.fireMovie(6);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>FAZENDEIRO</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Mmm, tenho que mugir aqueles Yacows... tenho que mugir aqueles Yacows... Ahh, estou só a descansar os ossos. Tenho estado todo o dia a tentar trazer aqueles Yacows de volta para o estábulo. Umas criaturas estranhas tentaram roubá-las de manhã. Acham que podiam ajudar um pobre velho e tentar trazê-las de volta para o estábulo?"</FONT>');
+	}
+
+	function sceneBC() {
+		parent.top_frame.fireMovie(7);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>PESCADOR</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Atão nã é que os monstros do mar me morderam o mê bote, e agora estã a tentar roubar-me o pêxe todo. Faça ê o que fizer, nã consigo encontrar um único pêxe neste rio. Acha vosmecê que consegue fazer melhor? Tente apanhar pêxe de rio com uma rede pequena. Dou a vosmecê uma Pilha de Energia se vosmecê conseguir apanhar 90 quilos de pêxe e adespois dêxo-lhe a si e ao sê amigo ir no mê barco até à Ilha de Bruma. Vosmecê quer tentar?"</FONT>');
+	}
+
+	function sceneBD() {
+		parent.top_frame.fireMovie(8);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ESCULTOR</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Hei, peludão! Ahh, que cena, meu, por um momento pensei que eras a minha musa. Nunca viste uma Musa? Ouve, é assim um esquilo brilhante e pequeno, com montes de energia, e maluco à brava! Para dizer a verdade, sem a minha Musa, não consigo esculpir. Mas com ela ao pé de mim, só vejo cenas curtidas, \'tás a ver. Agora, assim como estou, não consigo esculpir nada. Acho que ela fugiu para a tal Ilha de Bruma. (suspiro) Que cena, só espero que ela esteja bem. Dou-vos uma pilha de energia se a trouxerem de volta para mim."</FONT>');
+	}
+
+	function sceneBE() {
+		parent.top_frame.fireMovie(9);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>A-GRAV ZOOMER</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>A incrível hoverbike da Kiera. Pode ajudar-te a cobrir distâncias a grande velocidade ou, com um pouco de habilidade e bom-senso, a deixares os teus inimigos para trás. Porém, tem cuidado, porque o escudo apenas protege a tua Zoomer até ela atingir os 500 graus. Por isso, tenta mantê-la fresquinha. Se voares sobre lava vais certamente aquecer bem depressa. Passa os 500 graus e estás FEITO.</FONT>');
+	}
+
+	//	end FORBIDDEN JUNGLE
+
+// -----------------------------------
+
+	//	start ROCK VILLAGE
+	function sceneC() {
+		parent.top_frame.speak("\"Isto não vai ser problema, está tudo sob controlo, não é Jak\"");
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ALDEIA ROCHOSA  - QUEM ESTÁ AQUI?&nbsp;&nbsp;</B></FONT>');
+		document.write('<SELECT NAME=BINGO ONCHANGE="reroute(this);" STYLE="color:#ffffff;font-family:Arial;font-weight:bold;font-size:12px;background-color:#990000;">');
+		document.write('<OPTION VALUE="">Select here</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?31">BAYOU BILLY</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?32">JOGADOR</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?33">INVESTIGADORA </OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?34">GUERREIRO</OPTION>');
+		document.write('</SELECT>');
+	}
+
+	function sceneCA() {
+		parent.top_frame.fireMovie(10);
+		parent.top_frame.speak("\"Hei Billy - já ouviste falar na palavra 'banho'?? Pfffffff!!\"");
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>BAYOU BILLY</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Parece que uns Lurkers safados andam por aí, apanhando tudo o que conseguem agarrar com as suas patas porcas e a assustar o meu Hiphog de estimação, Farthy. Deixo lá fora o seu petisco preferido, mas aquelas Ratazanas do Pântano acabam sempre por roubá-lo. Se pudessem deixar aqueles sacanas fora do caminho por um bocado, só para que Farthy possa cheirar a comida e voltar. Dão-me uma ajuda?"</FONT>');
+	}
+
+	function sceneCB() {
+		parent.top_frame.fireMovie(11);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>JOGADOR</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Oh não, outro herói não! Perdi as minhas cuecas a apostar na grande luta entre o nosso campeão local e o Monstro (Confiem em mim, é melhor apostar no Monstro). Aquela parada deixou-me liso. Mas eu ando a pensar em apostar numa daquelas corridas no Desfiladeiro do Morto, na Baía do Precursor. De certeza que me vou desforrar!""</FONT>');
+	}
+
+	function sceneCC() {
+		parent.top_frame.fireMovie(12);
+		parent.top_frame.speak("\"O que é que se passa com esta gente? Nós é que precisamos de ajuda!!\"");
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>INVESTIGADORA </B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Parece-me que vocês têm potencial. Eu tenho um projecto de investigação em curso, e se calhar vocês podiam ajudar-me. Na verdade, talvez nos possamos ajudar mutuamente. Há alguns anos que ando a estudar a vida subterrânea das Toupeiras-Relâmpago na Baía do Precursor, junto à nossa aldeia. Mas agora aqueles horríveis Lurkers assustaram as toupeiras e elas foram para a superfície. Como elas são cegas que nem morcegos, não conseguem encontrar o caminho de volta para debaixo da terra. Se vocês pudessem conduzi-las de volta aos seus túneis, talvez lhes salvassem a vida"</FONT>');
+	}
+
+	function sceneCD() {
+		parent.top_frame.fireMovie(13);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>GUERREIRO</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Ooooh, que dor de cabeça. É verdade... em tempos fui forte, talvez até o mais forte de todos. Sozinho, defendi esta aldeia daquelas criaturas hediondas durante quase um ano. Depois apareceu aquele monstro horrível e começou o bombardeamento de pedregulhos. E então eu, destemido, com a armadura a brilhar ao sol, subi ao monte para acabar com ele. Mas ele bateu-me como alguém que bate um bife de yacow. Após o meu último fracasso, ele selou a passagem para o seu covil com um pedregulho de 30 toneladas, impedindo que alguém o voltasse a defrontar. O nosso sábio, um mestre do eco azul e um génio da mecânica, inventou uma máquina capaz de afastar o pedregulho do caminho... Mas, ai de mim, ele desapareceu antes de podermos ligar a máquina... e levou todas as suas pilhas de energia consigo! <SNIF!>"</FONT>');
+	}
+
+	//	start ROCK VILLAGE
+
+// -----------------------------------
+
+	//	start VOLCANO VILLAGE
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ALDEIA DO VULÃO - QUEM ESTÁ AQUI?&nbsp;&nbsp;</B></FONT>');
+		document.write('<SELECT NAME=BINGO ONCHANGE="reroute(this);" STYLE="color:#ffffff;font-family:Arial;font-weight:bold;font-size:12px;background-color:#990000;">');
+		document.write('<OPTION VALUE="">Select here</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?41">WILLARD</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?42">GORDY</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?43">MAIA ACHERON</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?44">GOL ACHERON</OPTION>');
+		document.write('</SELECT>');
+	}
+
+	function sceneDA() {
+		parent.top_frame.fireMovie(14);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>WILLARD</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Psst... rapazes... Encontrámos uma caverna cheia de um bonito metal cor-de-laranja. Está muito bem escondidinho atrás de umas árvores nas montanhas nevadas. Eu contei ao Gordy, mas ele gritou para mim por não estar a cavar."</FONT>');
+	}
+
+	function sceneDB() {
+		parent.top_frame.fireMovie(15);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>GORDY</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"WPorque é que vocês os dois não fazem alguma coisa de útil? Os Lurkers têm andado a fazer escavações nas Cavernas Negras para aqueles lados. Parece que andam à procura de artefactos dos Precursores."</FONT>');
+	}
+
+	function sceneDC() {
+		parent.top_frame.fireMovie(16);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>MAIA ACHERON</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Vocês estão a tornar-se um pouco incómodos. Talvez fosse melhor eu enviar alguns Lurkers para tratarem de vocês..."</FONT>');
+	}
+
+	function sceneDD() {
+		parent.top_frame.fireMovie(17);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>GOL ACHERON</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Tenho que me certificar de que vocês não se aproximam das nossas operações a Norte... A situação é demasiado delicada para ser estragada por desordeiros como vocês"</FONT>');
+	}
+
+	//	end VOLCANO VILLAGE
+
+	var p = location.search.charAt(1);
+	var pt = location.search.charAt(2);
+
+
+	switch(p) {
+		case '1':
+			sceneA();
+			switch(pt) {
+				case '1':
+					sceneAA();
+				break;
+
+				case '2':
+					sceneAB();
+				break;
+
+				case '3':
+					sceneAC();
+				break;
+
+				case '4':
+					sceneAD();
+				break;
+			}
+		break;
+
+		case '2':
+			sceneB();
+			switch(pt) {
+				case '1':
+					sceneBA();
+				break;
+
+				case '2':
+					sceneBB();
+				break;
+
+				case '3':
+					sceneBC();
+				break;
+
+				case '4':
+					sceneBD();
+				break;
+
+				case '5':
+					sceneBE();
+				break;
+			}
+		break;
+
+		case '3':
+			sceneC();
+			switch(pt) {
+				case '1':
+					sceneCA();
+				break;
+
+				case '2':
+					sceneCB();
+				break;
+
+				case '3':
+					sceneCC();
+				break;
+
+				case '4':
+					sceneCD();
+				break;
+			}
+		break;
+
+		case '4':
+			sceneD();
+			switch(pt) {
+				case '1':
+					sceneDA();
+				break;
+
+				case '2':
+					sceneDB();
+				break;
+
+				case '3':
+					sceneDC();
+				break;
+
+				case '4':
+					sceneDD();
+				break;
+			}
+		break;
+
+		default:
+		break;
+	}
+
+// -->
+</SCRIPT>
+</FORM>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

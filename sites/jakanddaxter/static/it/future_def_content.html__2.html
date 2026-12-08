@@ -1,0 +1,79 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	function sceneA() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>VILLAGGIO DI SANDOVER</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Questo è il villaggio di Sandover, dove vivono Jak e Daxter. Qui abita anche Samos, il vecchio saggio che ha studiato l\'Eco Verde e sta tentando di svelare i misteri dei Precursori. Di qui puoi vedere il porto, dove si trova il battello del pescatore, e i sentieri che conducono alla Giungla Proibita e alla Spiaggia delle Sentinelle, entrambe famose per essere ottimi posti dove trovare gli Sferoidi dei Precursori. Sfortunatamente, sono anche infestate dai Lurkoni, gli orribili mostri che hanno iniziato a impossessarsi delle isole: non andarci mai da solo!</FONT>');
+	}
+
+	function sceneB() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>GIUNGLA PROIBITA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>La Giungla Proibita circonda antiche vestigia dei Precursori, conosciute come il Tempio Proibito. Perché è proibito...non mi è consentito dirlo! Le acque di questi posti sono ricche di pesci, ma sta attento: a non tutti va l\'idea di essere mangiati! Nel cuore del Tempio Proibito giace la sorgente di energia che alimenta il Villaggio di Sandover...</FONT>');
+	}
+
+	function sceneC() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>VILLAGGIO DI PIETRA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Idilliaco solo in apparenza, il Villaggio di Pietra è un posto tutt\'altro che tranquillo. Un enorme mostro ha terrorizzato gli abitanti, bombardandoli di macigni. Il Villaggio di Pietra sorge non lontano dalle acque torbide della Palude Infangata, un enorme acquitrino infestato dai ratti, e dal Bacino dei Precursori, dove potrai mettere alla prova lo Zoomer Antigravità in una varietà di gare di velocità. Se sei abbastanza fortunato, potresti persino imbatterti in una città perduta, immersa nelle profondità dell\'oceano. Beh, con tutti i pericoli che ti attendono e con il grosso problema di tornare in superficie sano e salvo, non so se si può chiamarla proprio \"fortuna\"...</FONT>');
+	}
+
+
+
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>VILLAGGIO DEL VULCANO</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Del Villaggio del Vulcano, non si conosce nient\'altro che il nome. Sono passati molti anni dall\'ultima volta che qualcuno si è avventurato così a Nord. Assicurati di parlare con chiunque incontri in questi posti - ti saranno di sicuro di grande aiuto! Si crede che il grande saggio Gil Archeron e sua sorella siano arrivati qui molti anni fa, ma nessuno ha più loro notizie da un bel po\' di tempo...</FONT>');
+	}
+
+	var p = location.search.charAt(1);
+
+	switch(p) {
+		case '1':
+			sceneA();
+		break;
+
+		case '2':
+			sceneB();
+		break;
+
+		case '3':
+			sceneC();
+		break;
+
+		case '4':
+			sceneD();
+		break;
+
+		default:
+			alert("future_def_content.html?"+p);
+		break;
+	}
+
+// -->
+</SCRIPT>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

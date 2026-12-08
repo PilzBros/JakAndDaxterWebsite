@@ -19,11 +19,10 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 
 | Reason | Pages | Images | Flash | Other files | Links |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Internet Archive did not capture this address. | 42 | 796 | 13 | 75 | 1967 |
-| The Internet Archive has only redirect captures of this address. | 16 | 33 | 0 | 6 | 165 |
-| The Internet Archive has only error captures (for example "not found") of this address. | 0 | 412 | 0 | 31 | 1982 |
+| The Internet Archive did not capture this address. | 48 | 809 | 13 | 102 | 2009 |
+| The Internet Archive has only redirect captures of this address. | 17 | 33 | 0 | 6 | 170 |
+| The Internet Archive has only error captures (for example "not found") of this address. | 0 | 412 | 0 | 31 | 2004 |
 | The Internet Archive has only redirect captures and error captures of this address. | 1 | 26 | 0 | 1 | 84 |
-| The Wayback Machine did not send the capture (an error, or a capture from a different time). | 0 | 1 | 0 | 0 | 2 |
 | The captures are not real pages (maintenance, error or empty pages). | 2 | 1 | 0 | 0 | 5 |
 
 ### The Internet Archive did not capture this address.
@@ -96,25 +95,26 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/oldSPLASH/` (3): `jakNdaxMAIN.jpg` (2 links), `jakNdaxMAIN2.jpg`, `jakNdaxMAIN3.jpg` (2 links)
 - `/naughtydog/jak_N_dax/oldSPLASH/index_files/` (2): `image001.png`, `image002.jpg`
 - `/naughtydog/jak_N_dax/oldSPLASH/movies/` (5): `jakanddaxterBIG.mov` (8 links), `jakanddaxterSMALL.mov` (8 links), `teaser160.mov`, `teaser320.mov`, `teaser640.mov`
-- `/naughtydog/jak_N_dax/production/animators/bigUNS/` (4): `BlendshapeLayout01.jpg` (3 links), `DaxterFaces01.jpg` (3 links), `MayorFaces01.jpg` (3 links), `animationINTERface.jpg` (3 links)
+- `/naughtydog/jak_N_dax/production/` (31): `01_Layout.jpg`, `02_HirezPlacement.jpg`, `03_LightNrender.jpg`, `04_Final_Image.jpg`, `04_Final_ImageSmall.jpg`, `CHARtexturing.txt`, `DAX_Creeps.mov`, `DAX_CreepsPSTR.mov`, `DEE_DontWorry.mov`, `DEE_DontWorryPSTR.mov`, `DEE_YesTheSilos.mov`, `DEE_YesTheSilosPSTR.mov`, `Final_Image.html`, `GOL_DontWorry.mov`, `GOL_DontWorryPSTR.mov`, `GOL_YesTheSilos.mov`, `GOL_YesTheSilosPSTR.mov`, `MAX_Creeps.mov`, `MAX_CreepsPSTR.mov`, `SoundDesignDescr.txt`, `adrBANNER.jpg`, `backgroundLAVA.txt`, `bigUNS` (6 links), `bigUNZ`, `blowUPS` (7 links), `localizationBANNER.jpg`, `samples`, `talentPIX`, `texturing.txt`, `thumbers` (7 links), `vidINT.jpg`
+- `/naughtydog/jak_N_dax/production/animators/` (23): `BillyNO.mov`, `BlendshapeLayout01.jpg`, `DaxterFaces01.jpg`, `Gambler_Reminder.mov`, `Icon`, `MayorFaces01.jpg`, `Mayor_Reminder.mov`, `Mayor_Resolution.mov`, `Teaser_Small.mov`, `Warrior_Intro.mov`, `animationINTERface.jpg`, `facial.mov`, `inbetween.mov`, `overlap.mov`, `pose.mov`, `pose01.mov`, `sculptor_task.mov`, `textureNS.mov`, `wireframeNS.mov`, `yacow-intro_farmer.mpg`, `yacow-intro_jason.mpg`, `yacow-resolution_farmer.mpg`, `yacow-resolution_jason.mpg`
+- `/naughtydog/jak_N_dax/production/animators/bigUNS/` (4): `BlendshapeLayout01.jpg` (2 links), `DaxterFaces01.jpg` (2 links), `MayorFaces01.jpg` (2 links), `animationINTERface.jpg` (2 links)
 - `/naughtydog/jak_N_dax/production/animators/blowUPS/` (1): `videoCLIPS01.html` (2 links)
-- `/naughtydog/jak_N_dax/production/animators/mov/` (14): `BillyNO.mov` (2 links), `Gambler_Reminder.mov` (2 links), `Icon`, `Mayor_Reminder.mov` (2 links), `Mayor_Resolution.mov` (2 links), `Teaser_Small.mov` (2 links), `Warrior_Intro.mov` (2 links), `inbetween.mov` (2 links), `pose01.mov` (2 links), `sculptor_task.mov` (2 links), `yacow-intro_farmer.mpg` (3 links), `yacow-intro_jason.mpg` (3 links), `yacow-resolution_farmer.mpg` (3 links), `yacow-resolution_jason.mpg` (3 links)
+- `/naughtydog/jak_N_dax/production/animators/mov/` (13): `BillyNO.mov`, `Gambler_Reminder.mov`, `Mayor_Reminder.mov`, `Mayor_Resolution.mov`, `Teaser_Small.mov`, `Warrior_Intro.mov`, `inbetween.mov`, `pose01.mov`, `sculptor_task.mov`, `yacow-intro_farmer.mpg` (2 links), `yacow-intro_jason.mpg` (2 links), `yacow-resolution_farmer.mpg` (2 links), `yacow-resolution_jason.mpg` (2 links)
 - `/naughtydog/jak_N_dax/production/animators/thumbers/` (4): `BlendshapeLayout01TN.jpg`, `DaxterFaces01TN.jpg`, `MayorFaces01TN.jpg`, `animationINTERfaceTN.jpg`
-- `/naughtydog/jak_N_dax/production/artists/` (1): `bigUNS`
 - `/naughtydog/jak_N_dax/production/enviro_lavaTUBE/bigUNS/` (10): `lava_collision.jpg`, `lava_complete_shaded_xray.jpg`, `lava_complete_smooth.jpg`, `lava_complete_textured.jpg`, `lava_complete_wireframe.jpg`, `lava_floor_wireframe.gif`, `lava_map.jpg`, `lava_prototypes.jpg`, `lava_splines.gif`, `lava_splines_top.gif`
-- `/naughtydog/jak_N_dax/production/hilite/` (1): `vidINT.jpg` (2 links)
+- `/naughtydog/jak_N_dax/production/hilite/` (1): `vidINT.jpg`
 - `/naughtydog/jak_N_dax/production/lighting/bigUNS/` (12): `village1Shaded01.jpg` (3 links), `village1_lit.jpg` (3 links), `village1_morning.jpg` (3 links), `village1_noon.jpg` (3 links), `village1_shaded.jpg` (3 links), `village1_sunrise.jpg` (3 links), `village1am-4screen.jpg` (3 links), `village1am-7screen.jpg` (3 links), `village1am-9screen.jpg` (3 links), `village1noonScreen.jpg` (3 links), `village1pm-11screen.jpg` (3 links), `village1pm-5screen.jpg` (3 links)
+- `/naughtydog/jak_N_dax/production/modeling_FLUT/` (1): `flut_model.gif`
 - `/naughtydog/jak_N_dax/production/sound/bigUNS/` (7): `Eddie_wzzard.jpg`, `Scea_tool.jpg`, `begin_adventure.jpg`, `magic_sfx.jpg`, `mt_chaos.jpg`, `mutao_river.jpg`, `warpGATE.jpg`
 - `/naughtydog/jak_N_dax/production/sound/samples/` (1): `babak`
 - `/naughtydog/jak_N_dax/production/sound/samples/daxter/` (3): `death-0182.ger.mp3` (2 links), `death-0182.ita.mp3` (2 links), `death-0182.spa.mp3` (2 links)
 - `/naughtydog/jak_N_dax/production/sound/samples/jak/` (5): `jack-fall11k.mp3`, `jak-attack1.mp3`, `jak-attack3.mp3`, `jak-grunt1.mp3`, `jak-ouch2.mp3`
 - `/naughtydog/jak_N_dax/production/sound/samples/kiera/` (5): `asstvb10.fre.mp3` (3 links), `asstvb10.ger.mp3` (3 links), `asstvb10.ita.mp3` (3 links), `asstvb10.jap.mp3` (3 links), `asstvb10.spa.mp3` (3 links)
 - `/naughtydog/jak_N_dax/production/sound/samples/miners/` (5): `min-lo01.fre.mp3` (2 links), `min-lo01.ger.mp3` (2 links), `min-lo01.ita.mp3` (2 links), `min-lo01.jap.mp3` (2 links), `min-lo01.spa.mp3` (2 links)
-- `/naughtydog/jak_N_dax/production/texturing_birdLADY/` (1): `CHARtexturing.txt` (2 links)
+- `/naughtydog/jak_N_dax/production/texturing_birdLADY/` (1): `CHARtexturing.txt`
 - `/naughtydog/jak_N_dax/production/texturing_birdLADY/bigUNS/` (6): `BLback_NoTex.jpg`, `BLback_TexAndShading.jpg`, `BLback_TexOnly.jpg`, `BLfront_NoTex.jpg`, `BLfront_TexAndShading.jpg`, `BLfront_TexOnly.jpg`
-- `/naughtydog/jak_N_dax/production/texturing_demo/` (1): `texturing.txt`
 - `/naughtydog/jak_N_dax/production/texturing_demo/bigUNS/` (3): `texPROG_4step.jpg`, `texPROG_8step.jpg`, `texepx04.jpg`
-- `/naughtydog/jak_N_dax/production/voiceOVERz/` (8): `DAX_Creeps.mov`, `DEE_DontWorry.mov`, `DEE_YesTheSilos.mov`, `DEE_YesTheSilosPSTR.mov` (3 links), `GOL_DontWorry.mov`, `GOL_YesTheSilos.mov`, `GOL_YesTheSilosPSTR.mov` (3 links), `MAX_Creeps.mov`
+- `/naughtydog/jak_N_dax/production/voiceOVERz/` (2): `DEE_YesTheSilosPSTR.mov` (2 links), `GOL_YesTheSilosPSTR.mov` (2 links)
 - `/naughtydog/jak_N_dax/production/voiceOVERz/talentPIX/` (17): `alanBLUMENFELD.jpg` (3 links), `annaGARDUNO.jpg` (3 links), `brianPECK.jpg` (3 links), `caroleRUGGIER.jpg` (3 links), `daveHERMAN.jpg` (3 links), `deeSNIDER.jpg` (3 links), `jackCARTER.jpg` (3 links), `jasonHARRIS.jpg` (3 links), `johnDICROSTA.jpg` (3 links), `kevinCONROY.jpg` (3 links), `lauriFRASER.jpg` (3 links), `lisaHAGOOD.jpg` (3 links), `markWORDEN.jpg` (3 links), `michaelGOLLOM.jpg` (3 links), `paulPARDUCCI.jpg` (3 links), `shermanHOWARD.jpg` (3 links), `warrenBURTON.jpg` (3 links)
 - `/naughtydog/jak_N_dax/random/` (27): `3dogBAR.jpg`, `HisNameIsRaymond.jpg`, `JoePaulLove.jpg`, `ambilLOVE.jpg`, `base2.jpg`, `beachDOG.jpg`, `donPERSONAL.jpg`, `eye01.jpg`, `eye02.jpg`, `eye03.jpg`, `eye04.jpg`, `eye05.jpg`, `eye06.jpg`, `eye07.jpg`, `joeBilly.jpg`, `joeDJ.jpg`, `party1.jpg`, `party2.jpg`, `robPATIO.jpg`, `robPATIO2.jpg`, `robPATIO3.jpg`, `robPATIO4.jpg`, `robPATIO5.jpg`, `robsBubbles1.jpg`, `robsBubbles2.jpg`, `secretAnimTools.jpg`, `weddingGROUP.jpg`
 - `/naughtydog/jak_N_dax/release/bigUNZ/desktops/` (4): `Cloth640_480.jpg` (5 links), `Energy640_480.jpg` (5 links), `Sunlight640_480.jpg` (5 links), `ZoomerOnBeach640_480.jpg` (5 links)
@@ -157,10 +157,11 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/crunch/bigUNZ/` (2): `work27.jpg` (3 links), `work28.jpg` (3 links)
 - `/naughtydog/jak_N_dax/development/bigUNZ/` (2): `citadelFull.jpg` (3 links), `village2SageInterior.jpg` (3 links)
 - `/naughtydog/jak_N_dax/earlydev/bigUNZ/` (4): `caveStonegrinders03.jpg` (3 links), `citadelInterior03.jpg` (3 links), `trainingLurkerDummy03.jpg` (3 links), `village3GondolaEngineRoom.jpg` (3 links)
+- `/naughtydog/jak_N_dax/production/` (1): `hiLITE` (7 links)
 - `/naughtydog/jak_N_dax/production/lighting/bigUNS/` (1): `village1pm-8screen.jpg` (3 links)
 - `/naughtydog/jak_N_dax/production/sound/samples/` (6): `cursorSOUNDS`, `daxter`, `launcher`, `magicECO`, `miners`, `mutato`
 - `/naughtydog/jak_N_dax/production/sound/samples/mutato/` (3): `movie-music-pt1.mp3`, `movie-music-pt2.mp3`, `movie-music-pt3.mp3`
-- `/naughtydog/jak_N_dax/production/voiceOVERz/` (2): `DEE_DontWorryPSTR.mov` (3 links), `GOL_DontWorryPSTR.mov` (3 links)
+- `/naughtydog/jak_N_dax/production/voiceOVERz/` (2): `DEE_DontWorryPSTR.mov` (2 links), `GOL_DontWorryPSTR.mov` (2 links)
 - `/naughtydog/jak_N_dax/release/bigUNZ/pressTOUR/` (5): `IMG_2558.jpg` (2 links), `IMG_2559.jpg` (2 links), `IMG_2566.jpg` (2 links), `IMG_2575.jpg` (2 links), `IMG_2579.jpg` (2 links)
 - `/naughtydog/jak_N_dax/team/` (1): `team_02_lavaTUBE`
 - `/naughtydog/jak_N_dax/team/team_02_lavaTUBE/bigUNS/` (1): `lava_map.jpg` (3 links)
@@ -205,12 +206,12 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/earlydev/thumbers/gadgets/` (18): `caveFloatingStonegrinderTN.jpg` (4 links), `caveStonegrinder01TN.jpg` (4 links), `caveStonegrinders02TN.jpg` (4 links), `caveStonespitterTN.jpg` (4 links), `citadelLurkerPlatformTN.jpg` (4 links), `citadelRobotGeneratorArmTN.jpg` (4 links), `jungleLogtrapTN.jpg` (4 links), `jungleLurkerMachine02TN.jpg` (4 links), `jungleLurkerMachineTN.jpg` (4 links), `mistyLoadingMachineTN.jpg` (4 links), `mistyLurkerBalloonTN.jpg` (4 links), `mistyLurkerForkliftTN.jpg` (4 links), `mistyLurkerShipPerspTN.jpg` (4 links), `mistyLurkerShipV02TN.jpg` (4 links), `mistyTeeterTotterTN.jpg` (4 links), `village3GondolaEngineRoomT.jpg` (4 links), `village3GondolaSupportsTN.jpg` (4 links), `village3MiningCartTN.jpg` (4 links)
 - `/naughtydog/jak_N_dax/earlydev/thumbers/interior/` (11): `caveWholeshot01TN.jpg` (4 links), `caveWholeshotTN.jpg` (4 links), `citadelInterior01TN.jpg` (4 links), `citadelInterior02TN.jpg` (4 links), `citadelInterior03TN.jpg` (4 links), `citadelInterior04TN.jpg` (4 links), `citadelInterior05TN.jpg` (4 links), `citadelInterior06TN.jpg` (4 links), `village1HutInterior01TN.jpg` (4 links), `village3MinersRoomTN.jpg` (4 links), `village3SagesInteriorTN.jpg` (4 links)
 - `/naughtydog/jak_N_dax/earlydev/thumbers/lurkers/` (5): `trainingLurkerDummy01TN.jpg` (3 links), `trainingLurkerDummy02TN.jpg` (3 links), `trainingLurkerDummy03TN.jpg` (3 links), `trainingLurkerDummy04TN.jpg` (3 links), `trainingLurkerDummy05TN.jpg` (3 links)
-- `/naughtydog/jak_N_dax/frameHolder/images/` (6): `development.gif` (140 links), `release.gif` (30 links), `thecrunch.gif` (104 links), `theteam.gif` (63 links), `tweak.gif` (61 links), `unveiling.gif` (85 links)
+- `/naughtydog/jak_N_dax/frameHolder/images/` (6): `development.gif` (140 links), `release.gif` (30 links), `thecrunch.gif` (104 links), `theteam.gif` (66 links), `tweak.gif` (62 links), `unveiling.gif` (85 links)
 - `/naughtydog/jak_N_dax/goofy/pix/` (4): `donPERSONAL.jpg` (3 links), `eye03.jpg` (3 links), `robPATIO5.jpg` (3 links), `secretAnimTools.jpg` (3 links)
 - `/naughtydog/jak_N_dax/iFACE/` (7): `GetWinMP.gif` (3 links), `back1.gif`, `back6.gif`, `comingSOONthumb.gif` (18 links), `nextLEVEL.gif` (5 links), `nextLEVELmo.gif`, `posterMOV.gif` (4 links)
 - `/naughtydog/jak_N_dax/production/animators/hiLITE/` (2): `animatorHEADING.gif` (5 links), `jason_resolution.jpg` (3 links)
-- `/naughtydog/jak_N_dax/production/animators/mov/` (5): `facial.mov` (5 links), `overlap.mov` (5 links), `pose.mov` (5 links), `textureNS.mov` (5 links), `wireframeNS.mov` (5 links)
-- `/naughtydog/jak_N_dax/production/artistHIREZ/` (1): `04_Final_Image.jpg` (4 links)
+- `/naughtydog/jak_N_dax/production/animators/mov/` (5): `facial.mov` (4 links), `overlap.mov` (4 links), `pose.mov` (4 links), `textureNS.mov` (4 links), `wireframeNS.mov` (4 links)
+- `/naughtydog/jak_N_dax/production/artistHIREZ/` (1): `04_Final_Image.jpg` (3 links)
 - `/naughtydog/jak_N_dax/production/lighting/bigUNS/` (7): `village1Wireframe01.jpg` (3 links), `village1_evening.jpg` (3 links), `village1_greensun.jpg` (3 links), `village1_litANDtex.jpg` (3 links), `village1_sunset.jpg` (3 links), `village1_wire.jpg` (3 links), `village1pm-3screen.jpg` (3 links)
 - `/naughtydog/jak_N_dax/production/lighting/hiLITE/` (1): `mayaLIGHT.jpg` (4 links)
 - `/naughtydog/jak_N_dax/production/lighting/thumbers/` (15): `village1Shaded01TN.jpg` (4 links), `village1_litTN.jpg` (4 links), `village1_morningTN.jpg` (4 links), `village1_noonTN.jpg` (4 links), `village1_shadedTN.jpg` (4 links), `village1_sunriseTN.jpg` (4 links), `village1_sunsetTN.jpg` (4 links), `village1_wireTN.jpg` (4 links), `village1am-4screenTN.jpg` (4 links), `village1am-7screenTN.jpg` (4 links), `village1am-9screenTN.jpg` (4 links), `village1noonScreenTN.jpg` (4 links), `village1pm-11screenTN.jpg` (4 links), `village1pm-3screenTN.jpg` (4 links), `village1pm-5screenTN.jpg` (4 links)
@@ -224,7 +225,7 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/production/sound/samples/miners/` (1): `min-lo01.eng.mp3` (2 links)
 - `/naughtydog/jak_N_dax/production/sound/samples/mutato/` (1): `click2downBAR.mov` (6 links)
 - `/naughtydog/jak_N_dax/production/texturing_demo/hiLITE/` (1): `texture.jpg` (3 links)
-- `/naughtydog/jak_N_dax/production/voiceOVERz/` (3): `DAX_CreepsPSTR.mov` (3 links), `MAX_CreepsPSTR.mov` (3 links), `adrBANNER.jpg` (4 links)
+- `/naughtydog/jak_N_dax/production/voiceOVERz/` (3): `DAX_CreepsPSTR.mov` (2 links), `MAX_CreepsPSTR.mov` (2 links), `adrBANNER.jpg` (3 links)
 - `/naughtydog/jak_N_dax/production/voiceOVERz/talentPIX/` (1): `maxCASELLA.jpg` (3 links)
 - `/naughtydog/jak_N_dax/release/bigUNZ/desktops/` (3): `Evil1024_768.jpg` (5 links), `Evil640_480.jpg` (5 links), `ZoomerOnBeach1024_768.jpg` (5 links)
 - `/naughtydog/jak_N_dax/release/bigUNZ/package/` (3): `JapaneseGameCover.jpg` (5 links), `PALGameCover.jpg` (5 links), `PrimaStrategyGuideCOVER.jpg` (4 links)
@@ -236,7 +237,7 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/release/thumber/` (6): `JDOfficialExplorationTN.jpg` (3 links), `JDOfficialPerfectGuideTN.jpg` (3 links), `JapaneseGameCoverTN.jpg` (4 links), `PALCoverPromoTN.jpg` (2 links), `PALGameCoverTN.jpg` (4 links), `PrimaStrategyGuideCOVERTN.jpg` (3 links)
 - `/naughtydog/jak_N_dax/sections/` (6): `crunch.jpg` (4 links), `development.jpg` (3 links), `production.jpg` (4 links), `team.jpg` (4 links), `tweak.jpg` (3 links), `unveiling.jpg` (4 links)
 - `/naughtydog/jak_N_dax/team/bigUNZ/` (3): `BlendshapeLayout01.jpg` (3 links), `DaxterFaces01.jpg` (3 links), `animationINTERface.jpg` (3 links)
-- `/naughtydog/jak_N_dax/team/hilite/` (1): `binary.jpg` (7 links)
+- `/naughtydog/jak_N_dax/team/hilite/` (1): `binary.jpg` (9 links)
 - `/naughtydog/jak_N_dax/team/mov/` (2): `yacow-intro_farmer.mpg` (3 links), `yacow-intro_jason.mpg` (3 links)
 - `/naughtydog/jak_N_dax/team/team_02_lavaTUBE/bigUNS/` (2): `lava_floor_wireframe.gif` (3 links), `lava_splines.gif` (3 links)
 - `/naughtydog/jak_N_dax/team/team_02_lavaTUBE/thumbers/` (1): `lava_floor_wireframe320.gif` (6 links)
@@ -244,8 +245,8 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/team/thumbers/` (3): `DaxterFaces01TN.jpg` (5 links), `MayorFaces01TN.jpg` (5 links), `animationINTERfaceTN.jpg` (5 links)
 - `/naughtydog/jak_N_dax/turnarounds/MOVs/` (3): `sculptorTURN01.mov` (5 links), `warriorTURN01.mov` (5 links), `yellowsageTURN01.mov` (5 links)
 - `/naughtydog/jak_N_dax/turnarounds/thumbies/` (11): `flutTN.gif` (4 links), `mayaTN.gif` (4 links), `minersTN.gif` (4 links), `ogreTN.gif` (4 links), `plantbossTN.gif` (4 links), `rammerTN.gif` (4 links), `redsageTN.gif` (4 links), `robotbossTN.gif` (4 links), `samosTN.gif` (4 links), `sandwormTN.gif` (4 links), `warriorTN.gif` (4 links)
-- `/naughtydog/jak_N_dax/tweaker/hilite/` (1): `vidGAMES.jpg` (3 links)
-- `/naughtydog/jak_N_dax/tweaker/thumbers/` (24): `actuallyTN.jpg`, `askingTN.jpg`, `blingTN.jpg`, `checkingTN.jpg`, `concentrateTN.jpg`, `damnTN.jpg`, `didsTN.jpg`, `focusedTN.jpg`, `gamefaceTN.jpg`, `gomiTN.jpg`, `hangoutTN.jpg`, `intoTN.jpg`, `jeezTN.jpg`, `magicTN.jpg`, `messyTN.jpg`, `morningTN.jpg`, `nojokeTN.jpg`, `seriousTN.jpg`, `sometimesTN.jpg`, `swearTN.jpg`, `thetwoTN.jpg`, `tiltTN.jpg`, `whewTN.jpg`, `willTN.jpg`
+- `/naughtydog/jak_N_dax/tweaker/hilite/` (1): `vidGAMES.jpg` (4 links)
+- `/naughtydog/jak_N_dax/tweaker/thumbers/` (24): `actuallyTN.jpg` (2 links), `askingTN.jpg` (2 links), `blingTN.jpg` (2 links), `checkingTN.jpg` (2 links), `concentrateTN.jpg` (2 links), `damnTN.jpg` (2 links), `didsTN.jpg` (2 links), `focusedTN.jpg` (2 links), `gamefaceTN.jpg` (2 links), `gomiTN.jpg` (2 links), `hangoutTN.jpg` (2 links), `intoTN.jpg` (2 links), `jeezTN.jpg` (2 links), `magicTN.jpg` (2 links), `messyTN.jpg` (2 links), `morningTN.jpg` (2 links), `nojokeTN.jpg` (2 links), `seriousTN.jpg` (2 links), `sometimesTN.jpg` (2 links), `swearTN.jpg` (2 links), `thetwoTN.jpg` (2 links), `tiltTN.jpg` (2 links), `whewTN.jpg` (2 links), `willTN.jpg` (2 links)
 - `/naughtydog/jak_N_dax/unveiling/bigUNS/` (3): `PALCoverPromo.jpg` (3 links), `tokyoDEMObak.jpg` (3 links), `tokyoDEMOfront.jpg` (3 links)
 - `/naughtydog/jak_N_dax/unveiling/bigUNS/press/` (10): `ConsolesMax_French_Sep01.jpg` (4 links), `JoypadCover.jpg` (3 links), `NGCover.jpg` (4 links), `OfficialPS2MagBag.jpg` (4 links), `OfficialPS2MagCover.jpg` (4 links), `OfficialPS2MagDemoDisk.jpg` (4 links), `OfficialPS2MagFrontCover.jpg` (3 links), `P2_UK.jpg` (3 links), `PS2-French_Aug01.jpg` (4 links), `PS2JapanCOVER.jpg` (3 links)
 - `/naughtydog/jak_N_dax/unveiling/hilite/` (2): `tokyoBOOTH.jpg` (2 links), `tokyoDEMOfront.jpg` (3 links)
@@ -274,10 +275,6 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/release/bigUNZ/pressTOUR/` (2): `IMG_2748.jpg` (2 links), `tourINTRO.jpg` (5 links)
 - `/naughtydog/jak_N_dax/release/mov/outtakes/` (1): `golOUTTAKE.mov` (3 links)
 - `/naughtydog/jak_N_dax/tweaker/hilite/` (1): `office.jpg` (4 links)
-
-### The Wayback Machine did not send the capture (an error, or a capture from a different time).
-
-- `/naughtydog/jak_N_dax/release/bigUNZ/pressTOUR/` (1): `IMG_2589.jpg` (2 links)
 
 ### The captures are not real pages (maintenance, error or empty pages).
 

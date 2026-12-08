@@ -1,0 +1,77 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	function sceneA() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SANDOVER VILLAGE</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Dit is Sandover Village waar Jak en Daxter wonen. Ook Samos, de wijsgeer woont er. Hij bestudeert er het Groene Eco en probeert de geheimen van de Voorlopers te ontrafelen. Hier kun je de haven zien waar de vissersboot afgemeerd ligt. En er zijn paden die naar het Forbidden Forest en het Sentinal Beach leiden, beide plekken staan er bekend om uitstekende vindplaatsen van Voorloper-bollen te zijn. Helaas barst het er ook van de Lurkers, de verschrikkelijke monsters die bezig zijn het eiland over te nemen, ga er niet dus niet alleen heen!</FONT>');
+	}
+
+	function sceneB() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>FORBIDDEN JUNGLE</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Midden in de Forbidden Jungle staat een eeuwenoude Voorloper-ruïne die bekend staat als de Forbidden Temple. Waarom het verboden is, mag ik niet zeggen! De wateren zitten er vol met vis, maar niet alle vissen willen opgegeten worden, dus kijk uit! Midden in de Forbidden Temple bevindt zich de energiebron van Sandover Village...</FONT>');
+	}
+
+	function sceneC() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ROCK VILLAGE</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Rock Village lijkt een idyllisch en vredig plekje, maar dat is schijn. Een enorm monster terroriseert de inwoners door ze met grote rotsblokken te bekogelen. Rock Village ligt niet ver van de stinkende wateren van het Boggy Swamp, een moeras en rattenparadijs, en het Voorloper Basin, waar je je A-Grav Zoomer in een aantal snelheidsproeven kunt testen. Als je mazzel hebt, ontdek je een verloren stad, diep in de oceaan. Het is er erg gevaarlijk en het zal niet makkelijk zijn om heelhuids naar buiten te komen, dus of je dat \'mazzel\' mag noemen...?</FONT>');
+	}
+
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>VOLCANO VILLAGE</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Over deze plek weet niemand iets meer behalve dan dat het Vulcano Village heet. Het is jaren geleden dat iemand zich zo ver noordelijk waagde. Praat met iedereen die je tegenkomt, je zult zeker geholpen worden. Men gelooft dat de grote tovenaar Gol Acheron en zijn zus hier lang geleden neerstreken, maar niemand heeft in tijden meer iets van hen vernomen...</FONT>');
+	}
+
+	var p = location.search.charAt(1);
+
+	switch(p) {
+		case '1':
+			sceneA();
+		break;
+
+		case '2':
+			sceneB();
+		break;
+
+		case '3':
+			sceneC();
+		break;
+
+		case '4':
+			sceneD();
+		break;
+
+		default:
+			alert("future_def_content.html?"+p);
+		break;
+	}
+
+// -->
+</SCRIPT>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

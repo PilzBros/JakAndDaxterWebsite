@@ -17,6 +17,7 @@
 #   7b. placeholders        a box for each image that was not archived (when enabled)
 #   8. banner               the archive notice on every page
 #   8b. frames              a thin notice row on frame sets; the pages in their frames hide the notice
+#   8c. compat              style fixes from [[compat]] for old browser code (when set)
 #   9. flash                Ruffle on the pages that have Flash
 #  10. link check           no broken internal link or anchor
 #  11. seo check            title, description and canonical on indexable pages
@@ -71,6 +72,7 @@ step "crosslinks"; "$PY" -m wsk.crosslinks "$SITE"
 step "placeholders"; "$PY" -m wsk.placeholders "$SITE"
 step "banner";     "$PY" -m wsk.banner "$SITE"
 step "frames";     "$PY" -m wsk.frames "$SITE"
+step "compat";     "$PY" -m wsk.compat "$SITE"
 step "flash";      "$PY" -m wsk.flash "$SITE"
 step "link check"; "$PY" -m wsk.linkcheck "$SITE"
 step "seo check";  "$PY" -m wsk.seo_check "$SITE"

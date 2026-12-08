@@ -173,6 +173,7 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | 7b | `placeholders` | Shows a box with the alt text for each image that was not archived. Only when `[placeholders] enabled = true`. |
 | 8 | `banner` | Adds the archive notice to each page. |
 | 8b | `frames` | Adds a thin archive notice row to each frame set. A page in a frame of our frame set hides its notice and its PAGE HISTORY bar. See [Frame sets](#frame-sets). |
+| 8c | `compat` | Adds the style sheets of `[[compat]]` to the pages that they select. |
 | 9 | `flash` | Adds the Ruffle Flash player to the pages that have Flash, and to the pages with a Flash detection script (for example `MM_FlashDispatch`). |
 | 10 | `linkcheck` | Fails when an internal link or an anchor is broken. |
 | 11 | `seo_check` | Fails when an indexable page has no title, description or canonical address, or when the sitemap is not correct. |
@@ -231,7 +232,24 @@ Many old sites use frame sets with small frames of a fixed size and no scroll ba
 
 - Each frame set gets one more row at the top, 26 pixels high (`[frames] height`). This row has the label of the archive notice, a link to the full notice, and PAGE HISTORY links for the frame set and for each frame that has older versions. The links open in the full window.
 - A page in a frame of our frame set hides its notice and its bar. When the page opens alone, or with no JavaScript, it shows the full notice and bar.
+- A frame set in `[[frames.fixed]]` keeps its old size in a large window. It shows in the middle, below the notice row, with the `[frames] fill` colour around it. Use this for frame sets that the old site opened in a small pop-up window, for example:
+
+  ```toml
+  [[frames.fixed]]
+  regex = "(^|/)(past|future)\\.html$"
+  width = 700
+  height = 500
+  ```
+
 - The archived files do not change. Set `[frames] enabled = false` to keep the frame sets as they are.
+
+### Pop-up windows
+
+Set `[localize] popups = "same-window"` to open the pop-up windows of the old site (`window.open`) in the full window. When the page has a frame with the name of the pop-up, the address opens in that frame. Pop-up blockers stop many old pop-ups, so this is often the better choice.
+
+### Old versions and `<base>`
+
+An old version in `/history/` is not in the folder of its original address. Thus it gets `<base href>`, so that its relative links still work. Its links to its own anchors (`href="#"`, `href="#top"`) get the address of the file, because with `<base>` the browser sends `#` to the base folder. The latest version of a page is in the folder of its original address, so it gets no `<base>`.
 
 ## Files, query pages and old servers
 
@@ -408,7 +426,9 @@ Each site has its settings in `sites/<site>/site.toml`. The template from `new_s
 | `[versions]` | Version limit, session-code patterns, markers of captures that are not real. |
 | `[placeholders]` | On or off, and the colours of the boxes for images that were not archived. |
 | `[flash]` | Address of the Ruffle script. |
-| `[frames]` | `enabled` and `height` of the notice row of frame sets. |
+| `[localize]` | `wayback_hosts` for files on other hosts; `popups = "same-window"` to open pop-up windows in the full window. |
+| `[frames]` | `enabled` and `height` of the notice row of frame sets; `fill` and `[[frames.fixed]]` for frame sets of a fixed size. |
+| `[[compat]]` | Style sheets for pages whose old scripts (for Internet Explorer 4 or Netscape 4) do not run in modern browsers, for example to show hidden text. See `wsk/compat.py`. |
 | `[charset]` | The charset of pages that declare none: `default` (Windows-1252), and `prefixes` for folders, for example `{ "/korea/" = "cp949" }`. A page that declares a charset is read with it. |
 | `[checks]` | File limit and extra issue-name patterns. |
 | `[gaps]` | Path parts of server programs, for the `gaps` tool. |

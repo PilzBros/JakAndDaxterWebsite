@@ -2,6 +2,120 @@
  "generator": "WaybackSiteKit place",
  "note": "Files in static/ that the place tool wrote: original address, capture time and SHA-256. 'queries' maps a page and its query string to a file. 'history_files' maps the files of old versions.",
  "files": {
+  "/en/future_def_content.html__1.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_def_content.html?1",
+   "ts": "20020729004318",
+   "sha256": "248749e30ddbbaac9760de0e863511615683305e0caa7e49d154c1294e1971e2",
+   "wayback": "https://web.archive.org/web/20020729004318id_/http://www.jakanddaxterlegend.com:80/en/future_def_content.html?1"
+  },
+  "/en/future_who_here.html__-11.html": {
+   "original": "http://www.jakanddaxterlegend.com/en/future_who_here.html?-11",
+   "ts": "20140104225657",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20140104225657id_/http://www.jakanddaxterlegend.com/en/future_who_here.html?-11"
+  },
+  "/en/future_who_here.html__11.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?11",
+   "ts": "20021222053152",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222053152id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?11"
+  },
+  "/en/future_who_here.html__12.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?12",
+   "ts": "20021222053109",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222053109id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?12"
+  },
+  "/en/future_who_here.html__13.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?13",
+   "ts": "20030222115625",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20030222115625id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?13"
+  },
+  "/en/future_who_here.html__14.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?14",
+   "ts": "20021222052535",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222052535id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?14"
+  },
+  "/en/future_who_here.html__21.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?21",
+   "ts": "20021222044038",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222044038id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?21"
+  },
+  "/en/future_who_here.html__22.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?22",
+   "ts": "20021222044604",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222044604id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?22"
+  },
+  "/en/future_who_here.html__23.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?23",
+   "ts": "20021222045657",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222045657id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?23"
+  },
+  "/en/future_who_here.html__24.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?24",
+   "ts": "20030222121529",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20030222121529id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?24"
+  },
+  "/en/future_who_here.html__25.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?25",
+   "ts": "20021222044943",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222044943id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?25"
+  },
+  "/en/future_who_here.html__31.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?31",
+   "ts": "20021222045740",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222045740id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?31"
+  },
+  "/en/future_who_here.html__32.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?32",
+   "ts": "20021222044423",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222044423id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?32"
+  },
+  "/en/future_who_here.html__33.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?33",
+   "ts": "20021222045724",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222045724id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?33"
+  },
+  "/en/future_who_here.html__34.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?34",
+   "ts": "20021222050807",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222050807id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?34"
+  },
+  "/en/future_who_here.html__41.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?41",
+   "ts": "20030427233821",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20030427233821id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?41"
+  },
+  "/en/future_who_here.html__42.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?42",
+   "ts": "20030225214029",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20030225214029id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?42"
+  },
+  "/en/future_who_here.html__43.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?43",
+   "ts": "20021222050501",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222050501id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?43"
+  },
+  "/en/future_who_here.html__44.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/en/future_who_here.html?44",
+   "ts": "20021222052425",
+   "sha256": "1167fe28611e77386457e103295daa77ffb5bbc40b117373d31685781d985014",
+   "wayback": "https://web.archive.org/web/20021222052425id_/http://www.jakanddaxterlegend.com:80/en/future_who_here.html?44"
+  },
   "/en/images/future/bottom_frame_img.gif": {
    "original": "http://www.jakanddaxterlegend.com:80/en/images/future/bottom_frame_img.gif",
    "ts": "20040318103040",
@@ -13,6 +127,120 @@
    "ts": "20120701031506",
    "sha256": "db4427ebaa437b10d37919f59f5b22f910d19034bd47d675dd2b6c9bacf90655",
    "wayback": "https://web.archive.org/web/20120701031506id_/http://www.jakanddaxterlegend.com/en/images/past/preoff.gif"
+  },
+  "/es/future_def_content.html__1.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_def_content.html?1",
+   "ts": "20020123184346",
+   "sha256": "ac154e440ca99622568081a298cc03272552fbf82eecbc42e7b635f679505f7a",
+   "wayback": "https://web.archive.org/web/20020123184346id_/http://www.jakanddaxterlegend.com:80/es/future_def_content.html?1"
+  },
+  "/es/future_def_content.html__4.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_def_content.html?4",
+   "ts": "20080822000530",
+   "sha256": "ac154e440ca99622568081a298cc03272552fbf82eecbc42e7b635f679505f7a",
+   "wayback": "https://web.archive.org/web/20080822000530id_/http://www.jakanddaxterlegend.com:80/es/future_def_content.html?4"
+  },
+  "/es/future_who_here.html__11.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?11",
+   "ts": "20040701080130",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20040701080130id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?11"
+  },
+  "/es/future_who_here.html__12.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?12",
+   "ts": "20030824221149",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824221149id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?12"
+  },
+  "/es/future_who_here.html__13.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?13",
+   "ts": "20040701075115",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20040701075115id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?13"
+  },
+  "/es/future_who_here.html__14.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?14",
+   "ts": "20030824221041",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824221041id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?14"
+  },
+  "/es/future_who_here.html__21.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?21",
+   "ts": "20040701075925",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20040701075925id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?21"
+  },
+  "/es/future_who_here.html__22.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?22",
+   "ts": "20030918024843",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030918024843id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?22"
+  },
+  "/es/future_who_here.html__23.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?23",
+   "ts": "20030824221134",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824221134id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?23"
+  },
+  "/es/future_who_here.html__24.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?24",
+   "ts": "20030824220809",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824220809id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?24"
+  },
+  "/es/future_who_here.html__25.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?25",
+   "ts": "20040701075929",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20040701075929id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?25"
+  },
+  "/es/future_who_here.html__31.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?31",
+   "ts": "20030824222638",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824222638id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?31"
+  },
+  "/es/future_who_here.html__32.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?32",
+   "ts": "20030824222857",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824222857id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?32"
+  },
+  "/es/future_who_here.html__33.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?33",
+   "ts": "20030824221325",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824221325id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?33"
+  },
+  "/es/future_who_here.html__34.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?34",
+   "ts": "20030824221230",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824221230id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?34"
+  },
+  "/es/future_who_here.html__41.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?41",
+   "ts": "20030824220453",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824220453id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?41"
+  },
+  "/es/future_who_here.html__42.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?42",
+   "ts": "20040701074544",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20040701074544id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?42"
+  },
+  "/es/future_who_here.html__43.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?43",
+   "ts": "20040701075426",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20040701075426id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?43"
+  },
+  "/es/future_who_here.html__44.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/es/future_who_here.html?44",
+   "ts": "20030824223516",
+   "sha256": "6ede81a33bc4e5c1ba8b91e4913281404f00ce6dbded6a629f67292c67a1296b",
+   "wayback": "https://web.archive.org/web/20030824223516id_/http://www.jakanddaxterlegend.com:80/es/future_who_here.html?44"
   },
   "/es/images/front/lbot.gif": {
    "original": "http://www.jakanddaxterlegend.com:80/es/images/front/lbot.gif",
@@ -50,6 +278,96 @@
    "sha256": "5daeaf552e1e57a85b92abe885b98d30ea4ebccffb05f56b0ecdef1ae46b2f0b",
    "wayback": "https://web.archive.org/web/20211019121107id_/http://www.jakanddaxterlegend.com/feed.xml"
   },
+  "/fi/future_def_content.html__1.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_def_content.html?1",
+   "ts": "20031104133153",
+   "sha256": "2d58b1fdbb6264ec22a5a3b4d6cab9db6c32d94115d646463edce86f3cee11b3",
+   "wayback": "https://web.archive.org/web/20031104133153id_/http://www.jakanddaxterlegend.com:80/fi/future_def_content.html?1"
+  },
+  "/fi/future_who_here.html__11.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?11",
+   "ts": "20031106022327",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022327id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?11"
+  },
+  "/fi/future_who_here.html__12.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?12",
+   "ts": "20031106022757",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022757id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?12"
+  },
+  "/fi/future_who_here.html__13.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?13",
+   "ts": "20031106022512",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022512id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?13"
+  },
+  "/fi/future_who_here.html__14.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?14",
+   "ts": "20031106022438",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022438id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?14"
+  },
+  "/fi/future_who_here.html__21.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?21",
+   "ts": "20031106022249",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022249id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?21"
+  },
+  "/fi/future_who_here.html__22.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?22",
+   "ts": "20031106023041",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106023041id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?22"
+  },
+  "/fi/future_who_here.html__23.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?23",
+   "ts": "20031106022147",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022147id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?23"
+  },
+  "/fi/future_who_here.html__25.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?25",
+   "ts": "20031106022430",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022430id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?25"
+  },
+  "/fi/future_who_here.html__31.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?31",
+   "ts": "20031106022410",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022410id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?31"
+  },
+  "/fi/future_who_here.html__32.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?32",
+   "ts": "20031106022300",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022300id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?32"
+  },
+  "/fi/future_who_here.html__33.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?33",
+   "ts": "20031106022513",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022513id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?33"
+  },
+  "/fi/future_who_here.html__34.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?34",
+   "ts": "20031106022459",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022459id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?34"
+  },
+  "/fi/future_who_here.html__41.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?41",
+   "ts": "20031106022802",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022802id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?41"
+  },
+  "/fi/future_who_here.html__43.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?43",
+   "ts": "20031106022206",
+   "sha256": "fd8644ee049b24c7aa65f8f59fe20d51d86f68b00a4c98c02a1ecaabffe5434f",
+   "wayback": "https://web.archive.org/web/20031106022206id_/http://www.jakanddaxterlegend.com:80/fi/future_who_here.html?43"
+  },
   "/fi/images/front/lbot.gif": {
    "original": "http://www.jakanddaxterlegend.com:80/fi/images/front/lbot.gif",
    "ts": "20070222040312",
@@ -61,6 +379,114 @@
    "ts": "20070222040510",
    "sha256": "695102a217f28174d4b73a824b830e36f8f58a2a49bdc960fce3d2e9b896a638",
    "wayback": "https://web.archive.org/web/20070222040510id_/http://www.jakanddaxterlegend.com:80/fi/images/front/rtop.gif"
+  },
+  "/fr/future_def_content.html__1.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_def_content.html?1",
+   "ts": "20021105070245",
+   "sha256": "890e025a26f87c46174b517dbd6186ea1feb0324fdd4c29495ca4b440cfaa57f",
+   "wayback": "https://web.archive.org/web/20021105070245id_/http://www.jakanddaxterlegend.com:80/fr/future_def_content.html?1"
+  },
+  "/fr/future_who_here.html__11.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?11",
+   "ts": "20030103212744",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103212744id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?11"
+  },
+  "/fr/future_who_here.html__12.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?12",
+   "ts": "20030103213033",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103213033id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?12"
+  },
+  "/fr/future_who_here.html__13.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?13",
+   "ts": "20030103212905",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103212905id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?13"
+  },
+  "/fr/future_who_here.html__14.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?14",
+   "ts": "20030103213431",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103213431id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?14"
+  },
+  "/fr/future_who_here.html__21.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?21",
+   "ts": "20040621110125",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20040621110125id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?21"
+  },
+  "/fr/future_who_here.html__22.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?22",
+   "ts": "20030103204401",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103204401id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?22"
+  },
+  "/fr/future_who_here.html__23.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?23",
+   "ts": "20030103205512",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103205512id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?23"
+  },
+  "/fr/future_who_here.html__24.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?24",
+   "ts": "20030923230300",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030923230300id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?24"
+  },
+  "/fr/future_who_here.html__25.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?25",
+   "ts": "20030103211616",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103211616id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?25"
+  },
+  "/fr/future_who_here.html__31.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?31",
+   "ts": "20030923230735",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030923230735id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?31"
+  },
+  "/fr/future_who_here.html__32.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?32",
+   "ts": "20030103210920",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103210920id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?32"
+  },
+  "/fr/future_who_here.html__33.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?33",
+   "ts": "20030103211455",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103211455id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?33"
+  },
+  "/fr/future_who_here.html__34.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?34",
+   "ts": "20030103211348",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103211348id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?34"
+  },
+  "/fr/future_who_here.html__41.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?41",
+   "ts": "20030103212233",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103212233id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?41"
+  },
+  "/fr/future_who_here.html__42.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?42",
+   "ts": "20030103213451",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103213451id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?42"
+  },
+  "/fr/future_who_here.html__43.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?43",
+   "ts": "20030103212710",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030103212710id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?43"
+  },
+  "/fr/future_who_here.html__44.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?44",
+   "ts": "20030923225622",
+   "sha256": "94dc5324a684a5343757553d585d22418cfb6dd509f93fcb1465945b1555fd72",
+   "wayback": "https://web.archive.org/web/20030923225622id_/http://www.jakanddaxterlegend.com:80/fr/future_who_here.html?44"
   },
   "/fr/images/front/lbot.gif": {
    "original": "http://www.jakanddaxterlegend.com:80/fr/images/front/lbot.gif",
@@ -427,6 +853,132 @@
    "ts": "20130826150457",
    "sha256": "11a274e2ced6bf11bab7274b4506457e199857baa9fdd7d6070d2dea27cdf954",
    "wayback": "https://web.archive.org/web/20130826150457id_/http://www.jakanddaxterlegend.com/images/trans/px2.gif"
+  },
+  "/it/future_def_content.html__1.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_def_content.html?1",
+   "ts": "20040901232408",
+   "sha256": "f2c65beccf41b2c54f483d830bb91134e81de95fb06d9ce671cdcae359ad6ecf",
+   "wayback": "https://web.archive.org/web/20040901232408id_/http://www.jakanddaxterlegend.com:80/it/future_def_content.html?1"
+  },
+  "/it/future_def_content.html__2.html": {
+   "original": "http://www.jakanddaxterlegend.com/it/future_def_content.html?2",
+   "ts": "20130826150345",
+   "sha256": "f2c65beccf41b2c54f483d830bb91134e81de95fb06d9ce671cdcae359ad6ecf",
+   "wayback": "https://web.archive.org/web/20130826150345id_/http://www.jakanddaxterlegend.com/it/future_def_content.html?2"
+  },
+  "/it/future_def_content.html__3.html": {
+   "original": "http://www.jakanddaxterlegend.com/it/future_def_content.html?3",
+   "ts": "20130826150342",
+   "sha256": "f2c65beccf41b2c54f483d830bb91134e81de95fb06d9ce671cdcae359ad6ecf",
+   "wayback": "https://web.archive.org/web/20130826150342id_/http://www.jakanddaxterlegend.com/it/future_def_content.html?3"
+  },
+  "/it/future_def_content.html__4.html": {
+   "original": "http://www.jakanddaxterlegend.com/it/future_def_content.html?4",
+   "ts": "20130826150339",
+   "sha256": "f2c65beccf41b2c54f483d830bb91134e81de95fb06d9ce671cdcae359ad6ecf",
+   "wayback": "https://web.archive.org/web/20130826150339id_/http://www.jakanddaxterlegend.com/it/future_def_content.html?4"
+  },
+  "/it/future_who_here.html__11.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?11",
+   "ts": "20040902103747",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103747id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?11"
+  },
+  "/it/future_who_here.html__12.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?12",
+   "ts": "20040902103823",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103823id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?12"
+  },
+  "/it/future_who_here.html__13.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?13",
+   "ts": "20040902103814",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103814id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?13"
+  },
+  "/it/future_who_here.html__14.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?14",
+   "ts": "20040902103751",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103751id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?14"
+  },
+  "/it/future_who_here.html__21.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?21",
+   "ts": "20040902103924",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103924id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?21"
+  },
+  "/it/future_who_here.html__22.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?22",
+   "ts": "20040902103851",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103851id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?22"
+  },
+  "/it/future_who_here.html__23.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?23",
+   "ts": "20040902103817",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103817id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?23"
+  },
+  "/it/future_who_here.html__24.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?24",
+   "ts": "20040902103931",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103931id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?24"
+  },
+  "/it/future_who_here.html__25.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?25",
+   "ts": "20040902103942",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103942id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?25"
+  },
+  "/it/future_who_here.html__31.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?31",
+   "ts": "20040902104020",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902104020id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?31"
+  },
+  "/it/future_who_here.html__32.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?32",
+   "ts": "20040902104037",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902104037id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?32"
+  },
+  "/it/future_who_here.html__33.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?33",
+   "ts": "20040902103854",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103854id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?33"
+  },
+  "/it/future_who_here.html__34.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?34",
+   "ts": "20040902103757",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103757id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?34"
+  },
+  "/it/future_who_here.html__41.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?41",
+   "ts": "20040902103927",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103927id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?41"
+  },
+  "/it/future_who_here.html__42.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?42",
+   "ts": "20040902104046",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902104046id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?42"
+  },
+  "/it/future_who_here.html__43.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?43",
+   "ts": "20040902103725",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103725id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?43"
+  },
+  "/it/future_who_here.html__44.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/it/future_who_here.html?44",
+   "ts": "20040902103947",
+   "sha256": "89479b128003f6191022a51f3fb3559947708e98dc0819081886c999cf76cb5d",
+   "wayback": "https://web.archive.org/web/20040902103947id_/http://www.jakanddaxterlegend.com:80/it/future_who_here.html?44"
   },
   "/it/images/future/bottom_frame_img.gif": {
    "original": "http://www.jakanddaxterlegend.com/it/images/future/bottom_frame_img.gif",
@@ -1820,6 +2372,12 @@
    "sha256": "c3fd370c753fbc26b832cda0d300ba570d9aaca7620927312f7ea98e74469f36",
    "wayback": "https://web.archive.org/web/20070720115449id_/http://www.naughtydog.com/jak1/release/bigUNZ/pressTOUR/IMG_2560.jpg"
   },
+  "/naughtydog/jak_N_dax/release/bigUNZ/pressTOUR/IMG_2589.jpg": {
+   "original": "http://www.naughtydog.com/jak1/release/bigUNZ/pressTOUR/IMG_2589.jpg",
+   "ts": "20070720115507",
+   "sha256": "c97cab64021a0133d784a9e786538e7b80df79f2743dd3297603fb040f7bd16b",
+   "wayback": "https://web.archive.org/web/20070720115507id_/http://www.naughtydog.com/jak1/release/bigUNZ/pressTOUR/IMG_2589.jpg"
+  },
   "/naughtydog/jak_N_dax/release/bigUNZ/pressTOUR/IMG_2631.jpg": {
    "original": "http://www.naughtydog.com/jak1/release/bigUNZ/pressTOUR/IMG_2631.jpg",
    "ts": "20070720115510",
@@ -2174,11 +2732,227 @@
    "sha256": "6f12dbb62452c3a6f58dcc7a56b3b36e4cceb746d8f43ef8fb04527728b2c7c1",
    "wayback": "https://web.archive.org/web/20040708212508id_/http://www.jakanddaxterlegend.com:80/newvideo/newvideo.gif"
   },
+  "/nl/future_def_content.html__1.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_def_content.html?1",
+   "ts": "20030420155524",
+   "sha256": "2428d0e1893da5f4f39b3b3be392d3b351afab2a10ac8eac1f2b04ac812939ae",
+   "wayback": "https://web.archive.org/web/20030420155524id_/http://www.jakanddaxterlegend.com:80/nl/future_def_content.html?1"
+  },
+  "/nl/future_who_here.html__11.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?11",
+   "ts": "20030112085959",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112085959id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?11"
+  },
+  "/nl/future_who_here.html__12.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?12",
+   "ts": "20030112085456",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112085456id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?12"
+  },
+  "/nl/future_who_here.html__13.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?13",
+   "ts": "20030112090339",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112090339id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?13"
+  },
+  "/nl/future_who_here.html__14.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?14",
+   "ts": "20030112083558",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112083558id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?14"
+  },
+  "/nl/future_who_here.html__21.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?21",
+   "ts": "20030112084750",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112084750id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?21"
+  },
+  "/nl/future_who_here.html__22.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?22",
+   "ts": "20030112083542",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112083542id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?22"
+  },
+  "/nl/future_who_here.html__23.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?23",
+   "ts": "20030112085451",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112085451id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?23"
+  },
+  "/nl/future_who_here.html__24.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?24",
+   "ts": "20030421035956",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030421035956id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?24"
+  },
+  "/nl/future_who_here.html__25.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?25",
+   "ts": "20030112083408",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112083408id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?25"
+  },
+  "/nl/future_who_here.html__31.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?31",
+   "ts": "20030112084154",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112084154id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?31"
+  },
+  "/nl/future_who_here.html__32.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?32",
+   "ts": "20030421041253",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030421041253id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?32"
+  },
+  "/nl/future_who_here.html__33.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?33",
+   "ts": "20030421041151",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030421041151id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?33"
+  },
+  "/nl/future_who_here.html__34.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?34",
+   "ts": "20030112090517",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112090517id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?34"
+  },
+  "/nl/future_who_here.html__41.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?41",
+   "ts": "20030112084215",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112084215id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?41"
+  },
+  "/nl/future_who_here.html__42.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?42",
+   "ts": "20030112084821",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112084821id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?42"
+  },
+  "/nl/future_who_here.html__43.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?43",
+   "ts": "20030112082947",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112082947id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?43"
+  },
+  "/nl/future_who_here.html__44.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?44",
+   "ts": "20030112083613",
+   "sha256": "44a26eda78768629f0b0bc923783ed2809d99cf6f63e64f2717b2da9abd984d3",
+   "wayback": "https://web.archive.org/web/20030112083613id_/http://www.jakanddaxterlegend.com:80/nl/future_who_here.html?44"
+  },
   "/nl/images/future/bottom_frame_img.gif": {
    "original": "http://www.jakanddaxterlegend.com:80/nl/images/future/bottom_frame_img.gif",
    "ts": "20030424224137",
    "sha256": "a8ef8b6c58c36978cdf1b4eb4253e65af9b42c0f45639bc01c7407abf39b090d",
    "wayback": "https://web.archive.org/web/20030424224137id_/http://www.jakanddaxterlegend.com:80/nl/images/future/bottom_frame_img.gif"
+  },
+  "/no/future_def_content.html__1.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_def_content.html?1",
+   "ts": "20021016222212",
+   "sha256": "05ebe4260d953939a23465b446cba56862d7e2aa4d14befd2a1e00881e2f00d7",
+   "wayback": "https://web.archive.org/web/20021016222212id_/http://www.jakanddaxterlegend.com:80/no/future_def_content.html?1"
+  },
+  "/no/future_who_here.html__11.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?11",
+   "ts": "20030102202745",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102202745id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?11"
+  },
+  "/no/future_who_here.html__12.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?12",
+   "ts": "20030102201524",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102201524id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?12"
+  },
+  "/no/future_who_here.html__13.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?13",
+   "ts": "20030102202332",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102202332id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?13"
+  },
+  "/no/future_who_here.html__14.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?14",
+   "ts": "20030102203034",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102203034id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?14"
+  },
+  "/no/future_who_here.html__21.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?21",
+   "ts": "20030102190036",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102190036id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?21"
+  },
+  "/no/future_who_here.html__22.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?22",
+   "ts": "20030102190309",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102190309id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?22"
+  },
+  "/no/future_who_here.html__23.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?23",
+   "ts": "20030102190643",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102190643id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?23"
+  },
+  "/no/future_who_here.html__24.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?24",
+   "ts": "20030102191406",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102191406id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?24"
+  },
+  "/no/future_who_here.html__25.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?25",
+   "ts": "20030102191457",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102191457id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?25"
+  },
+  "/no/future_who_here.html__31.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?31",
+   "ts": "20030102201538",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102201538id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?31"
+  },
+  "/no/future_who_here.html__32.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?32",
+   "ts": "20030102201401",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102201401id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?32"
+  },
+  "/no/future_who_here.html__33.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?33",
+   "ts": "20030102203044",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102203044id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?33"
+  },
+  "/no/future_who_here.html__34.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?34",
+   "ts": "20030102202441",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102202441id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?34"
+  },
+  "/no/future_who_here.html__41.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?41",
+   "ts": "20030102202903",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102202903id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?41"
+  },
+  "/no/future_who_here.html__42.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?42",
+   "ts": "20030102203906",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102203906id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?42"
+  },
+  "/no/future_who_here.html__43.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?43",
+   "ts": "20030102190703",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102190703id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?43"
+  },
+  "/no/future_who_here.html__44.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/no/future_who_here.html?44",
+   "ts": "20030102190640",
+   "sha256": "ebfdbc1601ef0eadefa618c5ca8bd41a289e9f957ae1c4b3962dfdb6ef087682",
+   "wayback": "https://web.archive.org/web/20030102190640id_/http://www.jakanddaxterlegend.com:80/no/future_who_here.html?44"
   },
   "/no/images/front/lbot.gif": {
    "original": "http://www.jakanddaxterlegend.com:80/no/images/front/lbot.gif",
@@ -2216,6 +2990,102 @@
    "sha256": "6f70cfd8a254d970f65f86c69aa2033771905459f1b850c7d066faa66e4bfb3b",
    "wayback": "https://web.archive.org/web/20040422082609id_/http://www.jakanddaxterlegend.com:80/no/images/past/preon.gif"
   },
+  "/pt/future_def_content.html__1.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_def_content.html?1",
+   "ts": "20030906154428",
+   "sha256": "9e6fe6c60856dbafe08af46391eea31b6da8712af5f6f571c436ac1673796fc7",
+   "wayback": "https://web.archive.org/web/20030906154428id_/http://www.jakanddaxterlegend.com:80/pt/future_def_content.html?1"
+  },
+  "/pt/future_who_here.html__11.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?11",
+   "ts": "20030911110504",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911110504id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?11"
+  },
+  "/pt/future_who_here.html__13.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?13",
+   "ts": "20030911104312",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911104312id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?13"
+  },
+  "/pt/future_who_here.html__14.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?14",
+   "ts": "20030911104308",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911104308id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?14"
+  },
+  "/pt/future_who_here.html__21.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?21",
+   "ts": "20030911105045",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911105045id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?21"
+  },
+  "/pt/future_who_here.html__22.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?22",
+   "ts": "20030911104311",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911104311id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?22"
+  },
+  "/pt/future_who_here.html__23.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?23",
+   "ts": "20030911105143",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911105143id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?23"
+  },
+  "/pt/future_who_here.html__24.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?24",
+   "ts": "20031216044640",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20031216044640id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?24"
+  },
+  "/pt/future_who_here.html__31.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?31",
+   "ts": "20030911110018",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911110018id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?31"
+  },
+  "/pt/future_who_here.html__32.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?32",
+   "ts": "20030911111058",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911111058id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?32"
+  },
+  "/pt/future_who_here.html__33.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?33",
+   "ts": "20030911105831",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911105831id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?33"
+  },
+  "/pt/future_who_here.html__34.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?34",
+   "ts": "20030911110000",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911110000id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?34"
+  },
+  "/pt/future_who_here.html__41.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?41",
+   "ts": "20030911110613",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911110613id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?41"
+  },
+  "/pt/future_who_here.html__42.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?42",
+   "ts": "20030911110413",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911110413id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?42"
+  },
+  "/pt/future_who_here.html__43.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?43",
+   "ts": "20030911111142",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911111142id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?43"
+  },
+  "/pt/future_who_here.html__44.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?44",
+   "ts": "20030911110431",
+   "sha256": "5f2b46bb39673ec4a219b88ccb26ef19d95608baa3b8be2334836df5e72e64b9",
+   "wayback": "https://web.archive.org/web/20030911110431id_/http://www.jakanddaxterlegend.com:80/pt/future_who_here.html?44"
+  },
   "/px.js": {
    "original": "http://jakanddaxterlegend.com/px.js?ch=1",
    "ts": "20160112032902",
@@ -2227,6 +3097,12 @@
    "ts": "20130716105819",
    "sha256": "fcf0a480123ee5bd58bf9edfbcf3b6e2a70d5ec616b618edfe3e25f381475060",
    "wayback": "https://web.archive.org/web/20130716105819id_/http://jakanddaxterlegend.com/robots.txt"
+  },
+  "/se/future_def_content.html__1.html": {
+   "original": "http://www.jakanddaxterlegend.com:80/se/future_def_content.html?1",
+   "ts": "20020131072754",
+   "sha256": "1b60ccf777c74e1ff826fa503dad88e30bdf9fa00ad18b1d9932ceb2d7fbd348",
+   "wayback": "https://web.archive.org/web/20020131072754id_/http://www.jakanddaxterlegend.com:80/se/future_def_content.html?1"
   },
   "/wp-content/plugins/contact-form-email/css/button.css": {
    "original": "http://jakanddaxterlegend.com/wp-content/plugins/contact-form-email/css/button.css?ver=4.5.4",
@@ -2884,10 +3760,624 @@
   }
  },
  "queries": {
+  "/en/future_def_content.html": {
+   "1": {
+    "file": "/en/future_def_content.html__1.html",
+    "ts": "20020729004318"
+   }
+  },
+  "/en/future_who_here.html": {
+   "-11": {
+    "file": "/en/future_who_here.html__-11.html",
+    "ts": "20140104225657"
+   },
+   "11": {
+    "file": "/en/future_who_here.html__11.html",
+    "ts": "20021222053152"
+   },
+   "12": {
+    "file": "/en/future_who_here.html__12.html",
+    "ts": "20021222053109"
+   },
+   "13": {
+    "file": "/en/future_who_here.html__13.html",
+    "ts": "20030222115625"
+   },
+   "14": {
+    "file": "/en/future_who_here.html__14.html",
+    "ts": "20021222052535"
+   },
+   "21": {
+    "file": "/en/future_who_here.html__21.html",
+    "ts": "20021222044038"
+   },
+   "22": {
+    "file": "/en/future_who_here.html__22.html",
+    "ts": "20021222044604"
+   },
+   "23": {
+    "file": "/en/future_who_here.html__23.html",
+    "ts": "20021222045657"
+   },
+   "24": {
+    "file": "/en/future_who_here.html__24.html",
+    "ts": "20030222121529"
+   },
+   "25": {
+    "file": "/en/future_who_here.html__25.html",
+    "ts": "20021222044943"
+   },
+   "31": {
+    "file": "/en/future_who_here.html__31.html",
+    "ts": "20021222045740"
+   },
+   "32": {
+    "file": "/en/future_who_here.html__32.html",
+    "ts": "20021222044423"
+   },
+   "33": {
+    "file": "/en/future_who_here.html__33.html",
+    "ts": "20021222045724"
+   },
+   "34": {
+    "file": "/en/future_who_here.html__34.html",
+    "ts": "20021222050807"
+   },
+   "41": {
+    "file": "/en/future_who_here.html__41.html",
+    "ts": "20030427233821"
+   },
+   "42": {
+    "file": "/en/future_who_here.html__42.html",
+    "ts": "20030225214029"
+   },
+   "43": {
+    "file": "/en/future_who_here.html__43.html",
+    "ts": "20021222050501"
+   },
+   "44": {
+    "file": "/en/future_who_here.html__44.html",
+    "ts": "20021222052425"
+   }
+  },
   "/es/": {
    "&nbsp": {
     "file": "/es/index.html__nbsp~0bda558e28.html",
     "ts": "20030824221813"
+   }
+  },
+  "/es/future_def_content.html": {
+   "1": {
+    "file": "/es/future_def_content.html__1.html",
+    "ts": "20020123184346"
+   },
+   "4": {
+    "file": "/es/future_def_content.html__4.html",
+    "ts": "20080822000530"
+   }
+  },
+  "/es/future_who_here.html": {
+   "11": {
+    "file": "/es/future_who_here.html__11.html",
+    "ts": "20040701080130"
+   },
+   "12": {
+    "file": "/es/future_who_here.html__12.html",
+    "ts": "20030824221149"
+   },
+   "13": {
+    "file": "/es/future_who_here.html__13.html",
+    "ts": "20040701075115"
+   },
+   "14": {
+    "file": "/es/future_who_here.html__14.html",
+    "ts": "20030824221041"
+   },
+   "21": {
+    "file": "/es/future_who_here.html__21.html",
+    "ts": "20040701075925"
+   },
+   "22": {
+    "file": "/es/future_who_here.html__22.html",
+    "ts": "20030918024843"
+   },
+   "23": {
+    "file": "/es/future_who_here.html__23.html",
+    "ts": "20030824221134"
+   },
+   "24": {
+    "file": "/es/future_who_here.html__24.html",
+    "ts": "20030824220809"
+   },
+   "25": {
+    "file": "/es/future_who_here.html__25.html",
+    "ts": "20040701075929"
+   },
+   "31": {
+    "file": "/es/future_who_here.html__31.html",
+    "ts": "20030824222638"
+   },
+   "32": {
+    "file": "/es/future_who_here.html__32.html",
+    "ts": "20030824222857"
+   },
+   "33": {
+    "file": "/es/future_who_here.html__33.html",
+    "ts": "20030824221325"
+   },
+   "34": {
+    "file": "/es/future_who_here.html__34.html",
+    "ts": "20030824221230"
+   },
+   "41": {
+    "file": "/es/future_who_here.html__41.html",
+    "ts": "20030824220453"
+   },
+   "42": {
+    "file": "/es/future_who_here.html__42.html",
+    "ts": "20040701074544"
+   },
+   "43": {
+    "file": "/es/future_who_here.html__43.html",
+    "ts": "20040701075426"
+   },
+   "44": {
+    "file": "/es/future_who_here.html__44.html",
+    "ts": "20030824223516"
+   }
+  },
+  "/fi/future_def_content.html": {
+   "1": {
+    "file": "/fi/future_def_content.html__1.html",
+    "ts": "20031104133153"
+   }
+  },
+  "/fi/future_who_here.html": {
+   "11": {
+    "file": "/fi/future_who_here.html__11.html",
+    "ts": "20031106022327"
+   },
+   "12": {
+    "file": "/fi/future_who_here.html__12.html",
+    "ts": "20031106022757"
+   },
+   "13": {
+    "file": "/fi/future_who_here.html__13.html",
+    "ts": "20031106022512"
+   },
+   "14": {
+    "file": "/fi/future_who_here.html__14.html",
+    "ts": "20031106022438"
+   },
+   "21": {
+    "file": "/fi/future_who_here.html__21.html",
+    "ts": "20031106022249"
+   },
+   "22": {
+    "file": "/fi/future_who_here.html__22.html",
+    "ts": "20031106023041"
+   },
+   "23": {
+    "file": "/fi/future_who_here.html__23.html",
+    "ts": "20031106022147"
+   },
+   "25": {
+    "file": "/fi/future_who_here.html__25.html",
+    "ts": "20031106022430"
+   },
+   "31": {
+    "file": "/fi/future_who_here.html__31.html",
+    "ts": "20031106022410"
+   },
+   "32": {
+    "file": "/fi/future_who_here.html__32.html",
+    "ts": "20031106022300"
+   },
+   "33": {
+    "file": "/fi/future_who_here.html__33.html",
+    "ts": "20031106022513"
+   },
+   "34": {
+    "file": "/fi/future_who_here.html__34.html",
+    "ts": "20031106022459"
+   },
+   "41": {
+    "file": "/fi/future_who_here.html__41.html",
+    "ts": "20031106022802"
+   },
+   "43": {
+    "file": "/fi/future_who_here.html__43.html",
+    "ts": "20031106022206"
+   }
+  },
+  "/fr/future_def_content.html": {
+   "1": {
+    "file": "/fr/future_def_content.html__1.html",
+    "ts": "20021105070245"
+   }
+  },
+  "/fr/future_who_here.html": {
+   "11": {
+    "file": "/fr/future_who_here.html__11.html",
+    "ts": "20030103212744"
+   },
+   "12": {
+    "file": "/fr/future_who_here.html__12.html",
+    "ts": "20030103213033"
+   },
+   "13": {
+    "file": "/fr/future_who_here.html__13.html",
+    "ts": "20030103212905"
+   },
+   "14": {
+    "file": "/fr/future_who_here.html__14.html",
+    "ts": "20030103213431"
+   },
+   "21": {
+    "file": "/fr/future_who_here.html__21.html",
+    "ts": "20040621110125"
+   },
+   "22": {
+    "file": "/fr/future_who_here.html__22.html",
+    "ts": "20030103204401"
+   },
+   "23": {
+    "file": "/fr/future_who_here.html__23.html",
+    "ts": "20030103205512"
+   },
+   "24": {
+    "file": "/fr/future_who_here.html__24.html",
+    "ts": "20030923230300"
+   },
+   "25": {
+    "file": "/fr/future_who_here.html__25.html",
+    "ts": "20030103211616"
+   },
+   "31": {
+    "file": "/fr/future_who_here.html__31.html",
+    "ts": "20030923230735"
+   },
+   "32": {
+    "file": "/fr/future_who_here.html__32.html",
+    "ts": "20030103210920"
+   },
+   "33": {
+    "file": "/fr/future_who_here.html__33.html",
+    "ts": "20030103211455"
+   },
+   "34": {
+    "file": "/fr/future_who_here.html__34.html",
+    "ts": "20030103211348"
+   },
+   "41": {
+    "file": "/fr/future_who_here.html__41.html",
+    "ts": "20030103212233"
+   },
+   "42": {
+    "file": "/fr/future_who_here.html__42.html",
+    "ts": "20030103213451"
+   },
+   "43": {
+    "file": "/fr/future_who_here.html__43.html",
+    "ts": "20030103212710"
+   },
+   "44": {
+    "file": "/fr/future_who_here.html__44.html",
+    "ts": "20030923225622"
+   }
+  },
+  "/it/future_def_content.html": {
+   "1": {
+    "file": "/it/future_def_content.html__1.html",
+    "ts": "20040901232408"
+   },
+   "2": {
+    "file": "/it/future_def_content.html__2.html",
+    "ts": "20130826150345"
+   },
+   "3": {
+    "file": "/it/future_def_content.html__3.html",
+    "ts": "20130826150342"
+   },
+   "4": {
+    "file": "/it/future_def_content.html__4.html",
+    "ts": "20130826150339"
+   }
+  },
+  "/it/future_who_here.html": {
+   "11": {
+    "file": "/it/future_who_here.html__11.html",
+    "ts": "20040902103747"
+   },
+   "12": {
+    "file": "/it/future_who_here.html__12.html",
+    "ts": "20040902103823"
+   },
+   "13": {
+    "file": "/it/future_who_here.html__13.html",
+    "ts": "20040902103814"
+   },
+   "14": {
+    "file": "/it/future_who_here.html__14.html",
+    "ts": "20040902103751"
+   },
+   "21": {
+    "file": "/it/future_who_here.html__21.html",
+    "ts": "20040902103924"
+   },
+   "22": {
+    "file": "/it/future_who_here.html__22.html",
+    "ts": "20040902103851"
+   },
+   "23": {
+    "file": "/it/future_who_here.html__23.html",
+    "ts": "20040902103817"
+   },
+   "24": {
+    "file": "/it/future_who_here.html__24.html",
+    "ts": "20040902103931"
+   },
+   "25": {
+    "file": "/it/future_who_here.html__25.html",
+    "ts": "20040902103942"
+   },
+   "31": {
+    "file": "/it/future_who_here.html__31.html",
+    "ts": "20040902104020"
+   },
+   "32": {
+    "file": "/it/future_who_here.html__32.html",
+    "ts": "20040902104037"
+   },
+   "33": {
+    "file": "/it/future_who_here.html__33.html",
+    "ts": "20040902103854"
+   },
+   "34": {
+    "file": "/it/future_who_here.html__34.html",
+    "ts": "20040902103757"
+   },
+   "41": {
+    "file": "/it/future_who_here.html__41.html",
+    "ts": "20040902103927"
+   },
+   "42": {
+    "file": "/it/future_who_here.html__42.html",
+    "ts": "20040902104046"
+   },
+   "43": {
+    "file": "/it/future_who_here.html__43.html",
+    "ts": "20040902103725"
+   },
+   "44": {
+    "file": "/it/future_who_here.html__44.html",
+    "ts": "20040902103947"
+   }
+  },
+  "/nl/future_def_content.html": {
+   "1": {
+    "file": "/nl/future_def_content.html__1.html",
+    "ts": "20030420155524"
+   }
+  },
+  "/nl/future_who_here.html": {
+   "11": {
+    "file": "/nl/future_who_here.html__11.html",
+    "ts": "20030112085959"
+   },
+   "12": {
+    "file": "/nl/future_who_here.html__12.html",
+    "ts": "20030112085456"
+   },
+   "13": {
+    "file": "/nl/future_who_here.html__13.html",
+    "ts": "20030112090339"
+   },
+   "14": {
+    "file": "/nl/future_who_here.html__14.html",
+    "ts": "20030112083558"
+   },
+   "21": {
+    "file": "/nl/future_who_here.html__21.html",
+    "ts": "20030112084750"
+   },
+   "22": {
+    "file": "/nl/future_who_here.html__22.html",
+    "ts": "20030112083542"
+   },
+   "23": {
+    "file": "/nl/future_who_here.html__23.html",
+    "ts": "20030112085451"
+   },
+   "24": {
+    "file": "/nl/future_who_here.html__24.html",
+    "ts": "20030421035956"
+   },
+   "25": {
+    "file": "/nl/future_who_here.html__25.html",
+    "ts": "20030112083408"
+   },
+   "31": {
+    "file": "/nl/future_who_here.html__31.html",
+    "ts": "20030112084154"
+   },
+   "32": {
+    "file": "/nl/future_who_here.html__32.html",
+    "ts": "20030421041253"
+   },
+   "33": {
+    "file": "/nl/future_who_here.html__33.html",
+    "ts": "20030421041151"
+   },
+   "34": {
+    "file": "/nl/future_who_here.html__34.html",
+    "ts": "20030112090517"
+   },
+   "41": {
+    "file": "/nl/future_who_here.html__41.html",
+    "ts": "20030112084215"
+   },
+   "42": {
+    "file": "/nl/future_who_here.html__42.html",
+    "ts": "20030112084821"
+   },
+   "43": {
+    "file": "/nl/future_who_here.html__43.html",
+    "ts": "20030112082947"
+   },
+   "44": {
+    "file": "/nl/future_who_here.html__44.html",
+    "ts": "20030112083613"
+   }
+  },
+  "/no/future_def_content.html": {
+   "1": {
+    "file": "/no/future_def_content.html__1.html",
+    "ts": "20021016222212"
+   }
+  },
+  "/no/future_who_here.html": {
+   "11": {
+    "file": "/no/future_who_here.html__11.html",
+    "ts": "20030102202745"
+   },
+   "12": {
+    "file": "/no/future_who_here.html__12.html",
+    "ts": "20030102201524"
+   },
+   "13": {
+    "file": "/no/future_who_here.html__13.html",
+    "ts": "20030102202332"
+   },
+   "14": {
+    "file": "/no/future_who_here.html__14.html",
+    "ts": "20030102203034"
+   },
+   "21": {
+    "file": "/no/future_who_here.html__21.html",
+    "ts": "20030102190036"
+   },
+   "22": {
+    "file": "/no/future_who_here.html__22.html",
+    "ts": "20030102190309"
+   },
+   "23": {
+    "file": "/no/future_who_here.html__23.html",
+    "ts": "20030102190643"
+   },
+   "24": {
+    "file": "/no/future_who_here.html__24.html",
+    "ts": "20030102191406"
+   },
+   "25": {
+    "file": "/no/future_who_here.html__25.html",
+    "ts": "20030102191457"
+   },
+   "31": {
+    "file": "/no/future_who_here.html__31.html",
+    "ts": "20030102201538"
+   },
+   "32": {
+    "file": "/no/future_who_here.html__32.html",
+    "ts": "20030102201401"
+   },
+   "33": {
+    "file": "/no/future_who_here.html__33.html",
+    "ts": "20030102203044"
+   },
+   "34": {
+    "file": "/no/future_who_here.html__34.html",
+    "ts": "20030102202441"
+   },
+   "41": {
+    "file": "/no/future_who_here.html__41.html",
+    "ts": "20030102202903"
+   },
+   "42": {
+    "file": "/no/future_who_here.html__42.html",
+    "ts": "20030102203906"
+   },
+   "43": {
+    "file": "/no/future_who_here.html__43.html",
+    "ts": "20030102190703"
+   },
+   "44": {
+    "file": "/no/future_who_here.html__44.html",
+    "ts": "20030102190640"
+   }
+  },
+  "/pt/future_def_content.html": {
+   "1": {
+    "file": "/pt/future_def_content.html__1.html",
+    "ts": "20030906154428"
+   }
+  },
+  "/pt/future_who_here.html": {
+   "11": {
+    "file": "/pt/future_who_here.html__11.html",
+    "ts": "20030911110504"
+   },
+   "13": {
+    "file": "/pt/future_who_here.html__13.html",
+    "ts": "20030911104312"
+   },
+   "14": {
+    "file": "/pt/future_who_here.html__14.html",
+    "ts": "20030911104308"
+   },
+   "21": {
+    "file": "/pt/future_who_here.html__21.html",
+    "ts": "20030911105045"
+   },
+   "22": {
+    "file": "/pt/future_who_here.html__22.html",
+    "ts": "20030911104311"
+   },
+   "23": {
+    "file": "/pt/future_who_here.html__23.html",
+    "ts": "20030911105143"
+   },
+   "24": {
+    "file": "/pt/future_who_here.html__24.html",
+    "ts": "20031216044640"
+   },
+   "31": {
+    "file": "/pt/future_who_here.html__31.html",
+    "ts": "20030911110018"
+   },
+   "32": {
+    "file": "/pt/future_who_here.html__32.html",
+    "ts": "20030911111058"
+   },
+   "33": {
+    "file": "/pt/future_who_here.html__33.html",
+    "ts": "20030911105831"
+   },
+   "34": {
+    "file": "/pt/future_who_here.html__34.html",
+    "ts": "20030911110000"
+   },
+   "41": {
+    "file": "/pt/future_who_here.html__41.html",
+    "ts": "20030911110613"
+   },
+   "42": {
+    "file": "/pt/future_who_here.html__42.html",
+    "ts": "20030911110413"
+   },
+   "43": {
+    "file": "/pt/future_who_here.html__43.html",
+    "ts": "20030911111142"
+   },
+   "44": {
+    "file": "/pt/future_who_here.html__44.html",
+    "ts": "20030911110431"
+   }
+  },
+  "/se/future_def_content.html": {
+   "1": {
+    "file": "/se/future_def_content.html__1.html",
+    "ts": "20020131072754"
    }
   }
  },
@@ -4220,6 +5710,9 @@
   },
   "history/naughtydog-jak_N_dax-tweaker-tweak_02_htm/20020327090204.html": {
    "/naughtydog/jak_N_dax/textstylie.css": "/history/_files/20020214220204/naughtydog/jak_N_dax/textstylie.css"
+  },
+  "history/naughtydog-jak_N_dax-tweaker-tweak_02_htm/20030219194630.html": {
+   "/naughtydog/jak_N_dax/textstylie.css": "/history/_files/20020804063756/naughtydog/jak_N_dax/textstylie.css"
   },
   "history/naughtydog-jak_N_dax-tweaker-tweak_03_htm/20020327091624.html": {
    "/naughtydog/jak_N_dax/textstylie.css": "/history/_files/20020214220204/naughtydog/jak_N_dax/textstylie.css"

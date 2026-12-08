@@ -95,9 +95,10 @@ DEFAULTS = {
     "flash": {
         "ruffle_url": "https://unpkg.com/@ruffle-rs/ruffle",
     },
-    "localize": {"wayback_hosts": []},
-    "frames": {"enabled": True, "height": 26},
+    "localize": {"wayback_hosts": [], "popups": "keep"},
+    "frames": {"enabled": True, "height": 26, "fill": "#000000", "fixed": []},
     "charset": {"default": "cp1252", "prefixes": {}},
+    "compat": [],
     "crosslinks": {"enabled": True, "live": []},
     "contents": {"enabled": False, "path": "/contents/", "banner_link": True,
                  "sections": [], "labels": {}, "intro": ""},

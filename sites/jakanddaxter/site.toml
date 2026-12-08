@@ -145,6 +145,22 @@ redirects_are_pages = true             # false: a page that only redirects at on
 exclude = []                          # path prefixes with no history (forums)
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
 
+[frames]
+fill = "#000000"                      # the black page of the European site
+
+# The "past" and "future" frame sets were pop-up windows of 700 x 500 pixels.
+[[frames.fixed]]
+regex = "(^|[/-])(past|future)[._]html$"   # the page and its old versions in /history/
+width = 700
+height = 500
+
+# The text boxes of the European site show their text with a script for
+# Internet Explorer 4 and Netscape 4 only. Modern browsers do not run it, so
+# the text stays hidden. These styles show the text in a box that scrolls.
+[[compat]]
+contains = "clScroll"
+css = ".clScroll{visibility:visible!important;position:static!important}#divCont{overflow-y:auto!important;clip:auto!important}#scrollbutton1,#scrollbutton2{display:none!important}"
+
 [charset]
 # The Korean pages use the Korean charset. Some of them declare no charset.
 default = "cp1252"
@@ -155,6 +171,7 @@ ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
 
 [localize]
 wayback_hosts = []                    # links to files on these hosts go to their capture (see the requisites tool, --external)
+popups = "same-window"                # "past" and "future" opened in pop-ups; they open in the same window
 
 [crosslinks]
 enabled = true

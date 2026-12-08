@@ -29,7 +29,12 @@ change. It runs after versions and before sitemap. For each page:
      original host, so that "/img/a.gif" goes to "/<folder>/img/a.gif".
      This is also so when we do not have the file, so that the gap lists
      have the address on our site.
- 10. A link to a file on a host in [localize] wayback_hosts (for example the
+ 10. With [localize] popups = "same-window", a page that opens pop-up
+     windows (window.open) gets a small script first in its <head>. The
+     script opens the address in the full window, or in the frame of that
+     name when the page has such a frame. Pop-up blockers stop many old
+     pop-ups, and visitors expect the site to stay in one window.
+ 11. A link to a file on a host in [localize] wayback_hosts (for example the
      downloads on download.microsoft.com) goes to a capture of that file in
      cdx/external.cdx (the "id_" address, which gives the file): the latest
      capture at or before the time of the page, else the first one after it.
@@ -67,6 +72,13 @@ HIST_RE = re.compile(r"^history/.+/(\d{14})\.html$")
 LINK_TAGS = {"a", "area", "form", "frame", "iframe"}
 INERT = ("#", "mailto:", "javascript:", "data:", "about:", "tel:", "news:", "ftp:", "fscommand:")
 QR_BLOCK = block_re("query-redirect")
+POPUP_BLOCK = block_re("popup-window")
+POPUP_RE = re.compile(r"\bwindow\.open\s*\(|\bopen\s*\(\s*[\"']", re.IGNORECASE)
+POPUP_JS = ("<!-- popup-window:start --><script>(function(){var t=window.top;"
+            "window.open=function(u,n){try{if(n&&t.frames[n]&&t.frames[n]!==window){"
+            "t.frames[n].location.href=new URL(u,document.baseURI).href;return t.frames[n];}}catch(e){}"
+            "if(u){t.location.href=new URL(u,document.baseURI).href;}return t;};})();</script>"
+            "<!-- popup-window:end -->\n")
 HEADER_START = "# localize:start"
 HEADER_END = "# localize:end"
 
@@ -115,7 +127,8 @@ class Localizer:
             caps.sort()
         own = site["site"]["host"].lower()
         self.live = [e for e in crosslinks.live_entries(site, crosslinks.load_map()) if e["to"] != own]
-        self.stats = {"local": 0, "query": 0, "wayback": 0, "history file": 0, "script path": 0,
+        self.popups = site.cfg.get("localize", {}).get("popups", "keep")
+        self.stats = {"pop-up pages": 0, "local": 0, "query": 0, "wayback": 0, "history file": 0, "script path": 0,
                       "wayback file": 0, "wayback ftp": 0, "missing, same form": 0}
 
     # ---- helpers ---------------------------------------------------------
@@ -248,6 +261,15 @@ class Localizer:
         new = META_TAG_RE.sub(lambda mm: self._fix_refresh(mm, base_url, rel), new)
         if self.sp.ci:
             new = STR_RE.sub(lambda mm: self._fix_string(mm, base_url), new)
+        if self.popups == "same-window":
+            new = POPUP_BLOCK.sub("", new)
+            if POPUP_RE.search(new):
+                hm = HEAD_RE.search(new)
+                if hm:
+                    new = new[:hm.end()] + "\n" + POPUP_JS + new[hm.end():]
+                else:
+                    new = POPUP_JS + new
+                self.stats["pop-up pages"] += 1
         qblock = self.query_block(rel)
         if qblock:
             new = QR_BLOCK.sub("", new)

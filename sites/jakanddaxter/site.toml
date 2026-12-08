@@ -6,7 +6,7 @@
 id = "jakanddaxter"
 name = "Jak and Daxter: The Precursor Legacy Archive"               # site name for search engines
 game = "Jak and Daxter: The Precursor Legacy"                       # game name in the banner and the JSON-LD
-host = "jakanddaxter.pilzbros.com"                       # our host
+host = "jak.pilzbros.com"                               # our host
 original_hosts = ["jakanddaxterlegend.com"]   # the European site, at the root
 host_prefix = { "naughtydog.com" = "/naughtydog", "jnd.scek.co.kr" = "/korea" }   # the other two sites, in folders
 host_origin = { "jnd.scek.co.kr" = "http://jnd.scek.co.kr" }

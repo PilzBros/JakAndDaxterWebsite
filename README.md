@@ -4,7 +4,7 @@ This repo has an unofficial recreation of the websites for *Jak and Daxter: The 
 
 | Site | Host | Original sites | Official dates |
 | --- | --- | --- | --- |
-| `jakanddaxter` | [jakanddaxter.pilzbros.com](https://jakanddaxter.pilzbros.com) | `jakanddaxterlegend.com` (Europe, 11 languages), `naughtydog.com/jak_n_dax/` (Naughty Dog), `jnd.scek.co.kr` (Korea) | December 2001 to 2004 (online with no change until 2015) |
+| `jakanddaxter` | [jak.pilzbros.com](https://jak.pilzbros.com) | `jakanddaxterlegend.com` (Europe, 11 languages), `naughtydog.com/jak_n_dax/` (Naughty Dog), `jnd.scek.co.kr` (Korea) | December 2001 to 2004 (online with no change until 2015) |
 
 Naughty Dog developed the game. Sony Computer Entertainment published it. Sony Computer Entertainment and Naughty Dog do not host or endorse this archive.
 

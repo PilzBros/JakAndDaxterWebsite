@@ -1,0 +1,189 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=ks_c_5601-1987">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<link rel="stylesheet" type="text/css" href="../style.css">
+<title>잭&덱스터 홈페이지에 오신 것을 환영합니다.</title>
+<script language="JavaScript">
+<!--
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+// -->
+
+function MM_findObj(n, d) { //v4.0
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && document.getElementById) x=document.getElementById(n); return x;
+}
+
+function MM_showHideLayers() { //v3.0
+  var i,p,v,obj,args=MM_showHideLayers.arguments;
+  for (i=0; i<(args.length-2); i+=3) if ((obj=MM_findObj(args[i]))!=null) { v=args[i+2];
+    if (obj.style) { obj=obj.style; v=(v=='show')?'visible':(v='hide')?'hidden':v; }
+    obj.visibility=v; }
+}
+
+
+//***************************************************
+// 스케쥴 감추기 함수
+//***************************************************
+var zindex=100 ;
+function show_help(num,whichone) { 
+	themenu=whichone ;
+		
+	if(num==1){
+		movx=152;	movy=113;
+	}
+	else if(num==2){
+		movx=16;	movy=91;
+	}
+	else if(num==3){
+		movx=-122;	movy=120;
+	}
+	else if(num==4){
+		movx=-251;	movy=91;
+	}
+	else if(num==5){
+		movx=132;	movy=-5;
+	}
+	else if(num==6){
+		movx=171;	movy=-85;
+	}
+	if (document.all){ 
+		themenu.style.left=document.body.scrollLeft+event.clientX-event.offsetX+movx
+		themenu.style.top=document.body.scrollTop+event.clientY-event.offsetY +movy
+		if (themenu.style.visibility=="hidden"){ 
+			themenu.style.visibility="visible" 
+			themenu.style.zIndex=zindex++ 
+		}
+	} 
+} 
+//***************************************************
+// 스케쥴 보이기 함수
+//***************************************************
+function hide_help(whichone){ 
+	if (window.themenu) 
+		themenu.style.visibility="hidden" 
+} 
+
+//-->
+</script>
+</head>
+
+
+<body bgcolor="#DAB274" topmargin=0 leftmargin=0 marginwidth=0 marginheight=0>
+
+<center>
+<div id="div_help1" style="position:absolute; visibility:hidden"><img src="img/ac11.gif" width="416" height="242" ></div>
+<div id="div_help2" style="position:absolute; visibility:hidden"><img src="img/ac22.gif" width="361" height="269" ></div>
+<div id="div_help3" style="position:absolute; visibility:hidden"><img src="img/ac33.gif" width="407" height="238" ></div>
+<div id="div_help4" style="position:absolute; visibility:hidden"><img src="img/ac44.gif" width="409" height="269" ></div>
+<div id="div_help5" style="position:absolute; visibility:hidden"><img src="img/ac55.gif" width="414" height="269" ></div>
+<div id="div_help6" style="position:absolute; visibility:hidden"><img src="img/ac66.gif" width="346" height="269" ></div>
+
+<table border="0" width="805" cellspacing="0" cellpadding="0" height=100%>
+<tr>
+  <td>
+    <table border="0" width="805" cellspacing="0" cellpadding="0">	
+		
+      <tr>
+        <center>
+          <td width="205" valign="top">
+          <table border="0" width="100%" cellspacing="0" cellpadding="0">
+            <tr>
+              <td width="100%"><object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0" width="205" height="365">
+              <param name=movie value="img/menu.swf">
+              <param name=quality value=high>
+              <embed src="img/menu.swf" quality=high pluginspage="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" type="application/x-shockwave-flash" width="205" height="365">
+              </embed> 
+            </object>
+           </td>
+            </tr>
+            <tr>
+              <td width="100%"><img border="0" src="img/left.gif" width="205" height="255"></td>
+            </tr>
+          </table>
+          </td>
+          </center><td width="532" valign="top"><table border="0" width="100%" cellspacing="0" cellpadding="0">
+          <center>
+            <tr>
+              <td width="100%"><img border="0" src="img/top2.gif" width="532" height="116"></td>
+            </tr>
+            <tr>
+              <td width="100%"><img border="0" src="img/title3.gif" width="532" height="55"></td>
+            </tr>
+            <tr>
+              <td width="100%">
+                <table border="0" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+						<td width="25%"><img border="0" src="img/ac1.gif" onmouseover="show_help(1,div_help1);" onmouseout="hide_help(div_help1);" width="140" height="96" ></td>
+						<td width="25%"><img border="0" src="img/ac2.gif" onmouseover="show_help(2,div_help2);" onmouseout="hide_help(div_help2);" width="132" height="96" ></td>
+						<td width="25%"><img border="0" src="img/ac3.gif" onmouseover="show_help(3,div_help3);" onmouseout="hide_help(div_help3);" width="131" height="96" ></td>
+						<td width="25%"><img border="0" src="img/ac4.gif" onmouseover="show_help(4,div_help4);" onmouseout="hide_help(div_help4);" width="129" height="96" ></td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td width="100%" valign="top">
+				<table border="0" width="100%" cellspacing="0" cellpadding="0">
+				  <tr>
+						<td width="140"><img border="0" src="img/ac5.gif" onmouseover="show_help(5,div_help5);" onmouseout="hide_help(div_help5);" width="140" height="81" ></td>
+						<td width="392" rowspan="3" background='img/ac_bg.gif'></td>
+				  </tr>
+				  <tr>
+				      <td width="140"><img border="0" src="img/ac6.gif" onmouseover="show_help(6,div_help6);" onmouseout="hide_help(div_help6);" width="140" height="83" ></td>
+				  </tr>
+				  <tr>
+				    <td width="140"><img border="0" src="img/ac7.gif" width="140" height="141"></td>
+				  </tr>
+				</table>
+              </td>
+            </tr>
+			  <tr>
+			  <td width="100%">
+                <table border="0" width="100%" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td width="20%"><img border="0" src="img/bottom2.gif" width="7" height="36"></td>
+                    <td width="20%"><a href="http://www.scek.co.kr" target="_blank"><img border="0" src="../img/banner1.gif"></a></td>
+                    <td width="20%"><a href="http://www.scek.co.kr" target="_blank"><img border="0" src="../img/banner2.gif"></a></td>
+                    <td width="20%"><a href="http://www.naughtydog.com/" target="_blank"><img border="0" src="../img/banner3.gif"></a></td>
+                    <td width="20%"><a href="http://www.naughtydog.com/" target="_blank"><img border="0" src="img/bottom4.gif"></a></td>
+                  </tr>
+</center>
+                <tr>
+                  <td width="80%" colspan="4">
+                    <p align="right"><font type=arial size="1" color="#782727">Copyright (c) 2002 Sony Conputer Entertainment Korea Inc.All rights reserved.</font></td> 
+<center>
+<td width="20%"></td>
+                  </tr>
+                </table>
+             </td>
+            </tr>
+
+          </table>
+          </td>
+          <td width="68">
+            <img border="0" src="img/right2.gif" width="68" height="620">
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</center>
+<script>
+document.writeln(document.body.scrollLeft);
+</script>
+</body>
+
+</html>

@@ -1,0 +1,172 @@
+<HTML>
+<HEAD>
+</HEAD>
+<BODY BGCOLOR=#000000 TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0>
+
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+
+	var isNav4, isIE4, SX, SY, layerRef, styleRef, imgLocRef, imgBaseRef, imgEndRef, POSX, CNT, SWAP, AGE;
+
+	//	detect the users browser type and setup the dhtml
+	if(parseInt(navigator.appVersion) >= 4) {
+		isNav4 = (navigator.appName == "Netscape")
+    	isIE4 = (navigator.appName.indexOf("Microsoft") != -1)
+	}
+
+	if(isNav4 || isIE4) {
+
+		if(isNav4) {
+			POSX = SX = self.innerWidth;
+			SY = self.innerHeight;
+		}
+
+		if(isIE4) {
+			POSX = SX = document.body.clientWidth;
+			SY = document.body.clientHeight;
+		}
+
+		if(document.layers) {
+			layerRef="document.layers.";
+			styleRef="";
+    	}else if(document.all) {
+			layerRef="";
+			styleRef=".style";
+    	}
+
+    	imgLocRef = "'./images/trans/px";
+    	imgBaseRef = "window.document.";
+    	imgEndRef = ".gif'";
+	}
+
+	//	the random number generator
+	function rand(m) {
+		return ((Math.round(m*Math.random()))%m);
+	}
+
+	function animate() {
+
+		eval(layerRef+"trans"+styleRef+'.left='+POSX);
+		POSX -= 80;
+		CNT--;
+		if(CNT <= 0) {
+			for(var i = 0; i < 40; i++) {
+				eval(imgBaseRef+"CELL"+i+'.src = '+imgLocRef+rand(3)+imgEndRef);
+			}
+			CNT = 3;
+		}
+
+		if(POSX < (SX/2)-80) {
+			eval(layerRef+"new_f1"+styleRef+'.left=-200');
+			eval(layerRef+"new_f2"+styleRef+'.left=-200');
+			AGE = 0;
+		}
+
+
+		if(SWAP == 1 && AGE == 1) {
+			eval(layerRef+"new_f1"+styleRef+'.left=-200');
+			eval(layerRef+"new_f2"+styleRef+'.left='+((SX/2)-30));
+			SWAP = 0;
+		} else if(SWAP == 0 && AGE == 1) {
+			eval(layerRef+"new_f1"+styleRef+'.left='+((SX/2)-30));
+			eval(layerRef+"new_f2"+styleRef+'.left=-200');
+			SWAP = 1;
+		}
+
+		if(SWAP == 1 && AGE == 0) {
+			eval(layerRef+"old_f1"+styleRef+'.left=-200');
+			eval(layerRef+"old_f2"+styleRef+'.left='+((SX/2)-28));
+			SWAP = 0;
+		} else if(SWAP == 0 && AGE == 0) {
+			eval(layerRef+"old_f1"+styleRef+'.left='+((SX/2)-28));
+			eval(layerRef+"old_f2"+styleRef+'.left=-200');
+			SWAP = 1;
+		}
+
+		if(POSX > -(80*4))
+			setTimeout("animate()",100);
+		else
+			top.close();
+	}
+
+	function init() {
+
+		//	setup the animation
+		eval(layerRef+"trans"+styleRef+'.left='+SX);
+		eval(layerRef+"trans"+styleRef+'.top=0');
+
+		eval(layerRef+"new_f1"+styleRef+'.left='+((SX/2)-30));
+		eval(layerRef+"new_f1"+styleRef+'.top='+((SY/2)-45));
+		eval(layerRef+"new_f2"+styleRef+'.top='+((SY/2)-45));
+
+		eval(layerRef+"old_f1"+styleRef+'.top='+((SY/2)-36));
+		eval(layerRef+"old_f2"+styleRef+'.top='+((SY/2)-36));
+
+		CNT = 3;
+		AGE = SWAP = 1;
+
+		//	start the animation
+		new animate();
+	}
+
+	onload=init
+
+	if(isNav4) {
+		document.write('<LAYER NAME="trans" LEFT="1900">\n');
+		document.write('<TABLE CELLPADDING=0 CELLSPACING=0 BORDER=0 WIDTH=2000 HEIGHT=100%>');
+		document.write('<TR>');
+		document.write('	<TD>');
+		document.write('		<TABLE CELLPADDING=0 CELLSPACING=0 BORDER=0>');
+
+		for(var i = 0; i < 40; i++) {
+			document.write('		<TR>');
+			document.write('			<TD><IMG SRC=./images/trans/px'+rand(3)+'.gif NAME=CELL'+i+' WIDTH=79 HEIGHT=76 BORDER=0></TD>');
+			document.write('			<TD><IMG SRC=./images/trans/px'+rand(3)+'.gif NAME=CELL'+i+' WIDTH=79 HEIGHT=76 BORDER=0></TD>');
+			document.write('			<TD><IMG SRC=./images/trans/px'+rand(3)+'.gif NAME=CELL'+i+' WIDTH=79 HEIGHT=76 BORDER=0></TD>');
+			document.write('		</TR>');
+		}
+
+		document.write('		</TABLE>');
+		document.write('	</TD>');
+		document.write('	<TD BGCOLOR=#CC0000 WIDTH=100% HEIGHT=100%><IMG SRC=./images/trans/px1.gif WIDTH=100% HEIGHT=100% BORDER=0></TD>');
+		document.write('</TR>');
+		document.write('</TABLE>');
+		document.write('</LAYER>');
+		document.write('<layer name="old_f1" LEFT="-200">\n<IMG NAME="icongif" SRC="./images/trans/old_f1.gif" WIDTH=56 HEIGHT=72 BORDER="0">\n</layer>');
+		document.write('<layer name="old_f2" LEFT="-200">\n<IMG NAME="icongif" SRC="./images/trans/old_f2.gif" WIDTH=56 HEIGHT=72 BORDER="0">\n</layer>');
+		document.write('<layer name="new_f1" LEFT="-200">\n<IMG NAME="icongif" SRC="./images/trans/new_f1.gif" WIDTH=60 HEIGHT=90 BORDER="0">\n</layer>');
+		document.write('<layer name="new_f2" LEFT="-200">\n<IMG NAME="icongif" SRC="./images/trans/new_f2.gif" WIDTH=60 HEIGHT=90 BORDER="0">\n</layer>');
+	}
+
+	if(isIE4) {
+		document.writeln('<DIV id="trans" style="position:absolute; left:1900px;">');
+		document.writeln('<TABLE CELLPADDING=0 CELLSPACING=0 BORDER=0 WIDTH=2000 HEIGHT=100%>');
+		document.writeln('<TR>');
+		document.writeln('	<TD>');
+		document.writeln('		<TABLE CELLPADDING=0 CELLSPACING=0 BORDER=0>');
+
+		for(var i = 0; i < 40; i++) {
+			document.writeln('		<TR>');
+			document.writeln('			<TD><IMG SRC=./images/trans/px'+rand(3)+'.gif NAME=CELL'+i+' WIDTH=79 HEIGHT=76 BORDER=0></TD>');
+			document.writeln('			<TD><IMG SRC=./images/trans/px'+rand(3)+'.gif NAME=CELL'+i+' WIDTH=79 HEIGHT=76 BORDER=0></TD>');
+			document.writeln('			<TD><IMG SRC=./images/trans/px'+rand(3)+'.gif NAME=CELL'+i+' WIDTH=79 HEIGHT=76 BORDER=0></TD>');
+			document.writeln('		</TR>');
+		}
+
+		document.writeln('		</TABLE>');
+		document.writeln('	</TD>');
+		document.writeln('	<TD BGCOLOR=#CC0000 WIDTH=100% HEIGHT=100%><IMG SRC=./images/trans/px1.gif WIDTH=100% HEIGHT=100% BORDER=0></TD>');
+		document.writeln('</TR>');
+		document.writeln('</TABLE>');
+		document.writeln('</DIV>');
+		document.writeln('<DIV id="old_f1" style="position:absolute; left:-200px;"><IMG NAME="icongif" SRC="./images/trans/old_f1.gif" WIDTH=56 HEIGHT=72 BORDER="0"></DIV>');
+		document.writeln('<DIV id="old_f2" style="position:absolute; left:-200px;"><IMG NAME="icongif" SRC="./images/trans/old_f2.gif" WIDTH=56 HEIGHT=72 BORDER="0"></DIV>');
+		document.writeln('<DIV id="new_f1" style="position:absolute; left:-200px;"><IMG NAME="icongif" SRC="./images/trans/new_f1.gif" WIDTH=60 HEIGHT=90 BORDER="0"></DIV>');
+		document.writeln('<DIV id="new_f2" style="position:absolute; left:-200px;"><IMG NAME="icongif" SRC="./images/trans/new_f2.gif" WIDTH=60 HEIGHT=90 BORDER="0"></DIV>');
+	}
+
+// -->
+</SCRIPT>
+
+</BODY>
+</HTML>

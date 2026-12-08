@@ -1,0 +1,77 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	function sceneA() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>VILLAGE DES SABLES</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>C\'est le Village des Sables où Jak et Daxter vivent, tout comme Samos, le Sage qui a étudié l\'Eco Vert et qui a tenté de comprendre les mystères de la civilisation des Précurseurs. De là, vous pouvez voir le port, où le bateau du pêcheur est amarré et les chemins qui mènent vers la Forêt Interdite et La Plage Sentinelle, excellents endroits dit-on pour trouver des globes des Précurseurs. Malheureusement, on y croise plein de Lurkers, ces monstres hideux qui envahissent petit à petit les îles avoisinantes. Il vaut mieux ne pas y aller tout seul !</FONT>');
+	}
+
+	function sceneB() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>JUNGLE INTERDITE</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>La Jungle Interdite encercle une ancienne relique Précurseur connue sous le nom du Temple Interdit. Pourquoi est-il interdit - ça je n\'ai pas le droit de vous le dire ! Les eaux sont riches en poisson - mais certains ne vont pas se laisser attraper comme cela, méfiez-vous ! Au cœur du Temple Interdit se trouve la source d\'énergie qui alimente le Village des Sables...</FONT>');
+	}
+
+	function sceneC() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>LE VILLAGE DU ROCHER</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Le Village du Rocher est un lieu aux apparences idylliques, mais loin d\'être tranquille en réalité. Un énorme monstre terrorise la population, bombardant les gens avec des blocs de pierre. Le Village du Rocher ne se trouve pas très loin des eaux putrides du Marécage, infestées de rat, et du Bassin des Précurseurs, où vous pourrez tester votre Zoomer Anti-Grav dans des courses de vitesse. Si vous avez de la chance, vous pourrez même trouver la cité perdue, au fond de l\'océan. Maintenant, vu les dangers à traverser et la difficulté à trouver le chemin de la sortie, on ne pas vraiment parler de \"chance\"...</FONT>');
+	}
+
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>LE VILLAGE DU VOLCAN</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>On ne connaît rien sur le Village du Volcan mis à part son nom. Ca fait bien des années que personne ne s\'est aventuré aussi loin au Nord. Parlez à tous ceux que vous croiserez là- haut- ils vous seront d\'une aide précieuse ! On dit que le Grand Sage Gol Acheron et sa sœur sont venus il y a des années de cela, mais personne n\'a entendu parler d\'eux depuis un certain temps...</FONT>');
+	}
+
+	var p = location.search.charAt(1);
+
+	switch(p) {
+		case '1':
+			sceneA();
+		break;
+
+		case '2':
+			sceneB();
+		break;
+
+		case '3':
+			sceneC();
+		break;
+
+		case '4':
+			sceneD();
+		break;
+
+		default:
+			alert("future_def_content.html?"+p);
+		break;
+	}
+
+// -->
+</SCRIPT>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

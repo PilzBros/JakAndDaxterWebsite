@@ -1,0 +1,78 @@
+Jak & Daxter Sound Development Adventure
+
+I've always wanted to be a K9 secret agent every since I was a little pup. Here are the Highlights of how I actual Save The World !  Just like Jak & Daxter
+There are also relics from the adventure to download
+
+The Mission Impossible - "Welcome to the Dog House"
+K9 Secret Agent : Orpheus Soundstation 
+Breed: Boxer 
+Goal: Fertilize the entire world & FAST 
+
+I'll never forget the day when Tommy T told me about the secret bone. 
+
+Chief Naughty Dog's hidden bone: There was a smell ...I began to dig....& there it was.....A SECRET AGENT BONE!!! There were paw marks......<Naughty dog logo>...and a secret message...
+
+ Hi I'm Jason R "Welcome to the Dog house, your new identity -- K9 Agent Sound Guy,
+I don't have time to play fetch, so I'll just give this bone to ya straight : You have less than 150 days to get the girl poodle & save the world!!
+P.S. This bone will self destruct in 5..4..3..2...well you get the picture.
+
+At last like Jak & Daxter & all the other valiant agent hero types I needed training, a fancy weapon & trusty horse, & I needed them FAST: 
+
+-  The SCEA Sound Sword (thank ..you ...Buzz) (  -1st I sought the great and powerful wizard Buzz B. He melted down zeros & ones & poured the bits & bytes, & hammered them into a mighty tool.
+He certainly had every Playstation 2 sound hero seeking his wisdom for short cuts & upgrades being a few months till Christmas; & like all great & powerful wizards he made time to help
+me Save The World !
+
+- The "Goal" Beast   This beast was greater & more powerful than any other OS of burden before it , and to wield it, I had to seek the wisdom of the "Naughty" Wizards who had created it. 
+A surround mixed world, with tons of audio channels, midi streams, movie streams, everything & the kitchen sink, but man she was very hard to tame.
+Sir Eddie E a brilliant wizard/night caste a spell on the beast giving me access to ride. He also calmed the large creature when an upgrade for the SCEA tool was requested a few months 
+before the journey's end,(Warning:::do not try this at home, some OS of burden may become ill or dizzy, causing the End Of The World, but these "Naughty wizards were professionals )    
+
+The Adventure Begins
+
+Climbing the Mt.of Chaos (from which the last hot dog, had not returned) 
+
+Task 1 : Collect over 800 lost English files. Then when you reach the top there will be (5) other foreign languages synced & waiting for you to collect:( 4000 plus files)
+
+Adventure : Off I went to be a secret agent hero like my pals Jak & Daxter,,,& yes collecting the English files was definitely an up hill battle all the way.-Most had not been recorded, 
+& some hadn't even been written. Little did I know the little naming lurker was casting spells on the file names created by myself, the animators, the programmers & the guys over at WB
+Which would later make it hard to match with the foreign files, which all had to have the same names. Some files were split into several little peaces, and needed to be put back together.
+And the French, German, Italian, Japanese, & Spanish languages were not waiting, nor were they synced. All recorded at different levels, different formats)
+Plus 130 or so files had to merged & synced with Foley tracks from WB, mastered, & converted to Playstation 2 format (parle vous fracias ?) neither do I.
+
+Fortunately at the bottom of the mountain lived Three beautiful fairies.
+Kimberly H, Ammie P, & Christine H, they helped with all the ins & outs of gathering the over 4000 lost files on Mt. Chaos.
+Also there was the chief of the Naughty Wizards, Andy G & Evan W Lord of Gatherings & Design,
+Nevertheless we all prevailed & together we collected all the little lost speeches and put them where the belonged.
+
+Here are samples of the little speeches:
+<Daxter> 	{English} {French {German} {Italian} {Japanese} {Spanish} 
+<Kierra> 	{English} {French {German} {Italian} {Japanese} {Spanish} 
+<Sage> 	{English} {French {German} {Italian} {Japanese} {Spanish} 
+<Miners> 	{English} {French {German} {Italian} {Japanese} {Spanish} 
+
+Feeding the Hungry Sea Piranha 
+
+Task 2 : Feed The Sound Effects to all the Grumpy Piranha   (Where all 500 piranha fed from a boat no larger than a floppy disk of space)  
+
+Adventure: There were animation piranha  ,particle piranhas, ambient piranhas, menu piranhas, & piranha I'd never even heard of. 
+The infamous WB agreed to supply the feed, & off we went. All of sudden the floppy boat began to sink. The files were way too big, & killing the fish
+After Downsizing I was able to continue forward. Bruce S, Michael G & myself wielded all the magic we could muster and produced SFX for all the hungry fish.
+& trust me the sea was a bottomless pit with so many finicky fish, I can't believe we fed as many as we did.
+
+Taste some of the SFX samples fed to the Sea Piranha
+
+Lurkers 		<Babak>    
+Magic Eco	
+Launcher 	
+
+The Mutotu River  
+
+Eastward beyond the valley's edge there was a small village named Mutato. In the this village there lived an young apprentice Josh M (a super cool cat)
+The natives of this villages were know for their cool music. I must say it was nice to get to their village & just watch them do there thing. Josh you are the man !)
+
+Here are some samples of Mutatos music:
+
+Finally everything would find its way into game. With a little help with the normal (two weeks to go, hurry hurry, hi stress, pressure, work work work, crunch crunch, sleepless, all nighter mode)
+that every great game development adventure deserves. you see like Jak & Daxter I too was able to Save The World!! K9 Agent Soundstation out....  The End
+
+

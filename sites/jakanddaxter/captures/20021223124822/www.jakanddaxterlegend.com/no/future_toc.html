@@ -1,0 +1,86 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE>
+
+.nav1  {
+	color:#FFFFFF;
+	font-family:arial;
+	font-size : 12px;
+	font-weight: bold;
+}
+
+a.nav1:link		{ color:#FFFFFF; text-decoration:none; }
+a.nav1:visited	{ color:#FFFFFF; text-decoration:none; }
+a.nav1:active	{ color:#FFFFFF; text-decoration:underline; }
+a.nav1:hover	{ color:#FFFFFF; text-decoration:underline; }
+
+</STYLE>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+	var rfa, rfb, tloc, sig;
+	sig = 0;
+	rfa = 1;
+	rfb = 0;
+	tloc = -1;
+
+	function whereami() {
+		if(rfa == 1) {
+			var where = parent.top_frame.getloc();
+			if(tloc != where || sig == 1) {
+				sig = 0;
+				tloc = where;
+				parent.txt_content.location.href = "future_def_content.html?"+where;
+			}
+			setTimeout("whereami()", 100);
+		}
+	}
+
+	function whohere() {
+		if(rfb == 1) {
+			var where = parent.top_frame.getloc();
+			if(tloc != where || sig == 1) {
+				sig = 0;
+				tloc = where;
+				parent.txt_content.location.href = "future_who_here.html?"+where+"1";
+			}
+			setTimeout("whohere()", 100);
+		}
+	}
+
+	onload=new whereami
+
+// -->
+</SCRIPT>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 ALINK=#CC0000 VLINK=#CC0000 LINK=#CC0000>
+<TABLE CELLPADDING=0 CELLSPACING=0 BORDER=0 HEIGHT=100%>
+<TR>
+	<TD WIDTH=20></TD>
+	<TD HEIGHT=20 VALIGN=MIDDLE><A HREF="#" class="nav1" onClick="parent.top_frame.killMovie();sig=rfa=1;whereami();">HVOR ER JEG?</A></TD>
+</TR>
+<TR>
+	<TD WIDTH=20></TD>
+	<TD HEIGHT=20 VALIGN=MIDDLE><A HREF="#" class="nav1" onClick="rfa=0;sig=rfb=1;whohere();">HVEM FINNES HER?</A></TD>
+</TR>
+<TR>
+	<TD WIDTH=20></TD>
+	<TD HEIGHT=20 VALIGN=MIDDLE><A HREF="./future_tips.html" class="nav1" TARGET="txt_content" onClick="parent.top_frame.killMovie();sig=rfb=rfa=0;">TIPS</A></TD>
+</TR>
+<TR>
+	<TD WIDTH=20></TD>
+	<TD HEIGHT=20 VALIGN=MIDDLE><A HREF="./future_features.html" class="nav1" TARGET="txt_content" onClick="parent.top_frame.killMovie();sig=rfb=rfa=0;">SPILL INFO</A></TD>
+</TR>
+<TR>
+	<TD WIDTH=20></TD>
+	<TD HEIGHT=20 VALIGN=MIDDLE><A HREF="./future_downloads.html" class="nav1" TARGET="txt_content" onClick="parent.top_frame.killMovie();sig=rfb=rfa=0;">NEDLASTNINGER</A></TD>
+</TR>
+<TR>
+	<TD HEIGHT=24 COLSPAN=2>&nbsp;</TD>
+</TR>
+<TR>
+	<TD COLSPAN=2 VALIGN=BOTTOM><IMG SRC="../images/future/toc.gif" WIDTH=158 HEIGHT=56 BORDER=0></TD>
+</TR>
+</TABLE>
+</BODY>
+</HTML>

@@ -1,0 +1,339 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<FORM NAME=myform ACTION=# METHOD=POST>
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	//	refresh the content when we hit a selected index that isn't null
+	function reroute(where) {
+		url=where.options[where.options.selectedIndex].value;
+		if(url.length)
+			location.href=url;
+	}
+
+	// start the SANDOVER VILLAGE
+	function sceneA() {
+		parent.top_frame.speak("\" Vilka var Föregångarna? Vart tog de vägen? Varför byggde de allt detta skräp... Vem bryr sig? Jag är förvandlad till råtta!!!\"");
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SANDOVER VILLAGE [SANDIGBY] - VEM ÄR HÄR?&nbsp;&nbsp;</B></FONT>');
+		document.write('<SELECT NAME=BINGO ONCHANGE="reroute(this);" STYLE="color:#ffffff;font-family:Arial;font-weight:bold;font-size:12px;background-color:#990000;">');
+		document.write('<OPTION VALUE="">Select here</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?11">SAMOS</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?12">KIERA</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?13">FÅGELKVINNAN</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?14">BORGMÄSTAREN</OPTION>');
+		document.write('</SELECT>');
+	}
+
+	function sceneAA() {
+		parent.top_frame.fireMovie(1);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SAMOS</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Jag har vigt mitt liv åt att finna de svar som min fader och hans fader förgäves sökt. Vilka var Föregångarna? Vart tog de vägen? Varför byggde de alla dessa underbara tempel här på öarna? Jag har frågat växterna, jag har frågat stenarna, de minns icke. Det tycks mig som att svaret inte står att finna genom noggranna efterforskningar… utan genom en liten smula olydnad. Jag visste att ni två pojkar skulle leda oss till sanningen..."</FONT>');
+	}
+
+	function sceneAB() {
+		parent.top_frame.fireMovie(2);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>KIERA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Hej, eftersom ni ändå hjälper min farsa Samos, varför inte hjälpa mig med? Jag håller på med den här nya flygmaskinen - en A-Grav Zoomer. Om ni hittar tillräckligt med kraftceller åt mig, så kan jag bygga en värmesköld så ni kan korsa Fire Canyon [Eldsklyftan] utan risk!"</FONT>');
+	}
+
+	function sceneAC() {
+		parent.top_frame.fireMovie(3);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>FÅGELKVINNAN</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Hör ni, igår såg jag några hemskt vildsinta varelser fånga en Flut-Flutmamma nära stranden. Nu ligger ett stackars litet föräldralöst ägg i redet längst upp på klippan och jag kommer inte åt det. Om ni kunde klättra upp dit och knuffa ner det, så har jag staplat upp litet hö vid foten så det landar mjukt. Gör en gammal dam den tjänsten så ger jag er en kraftcell.</FONT>');
+	}
+
+	function sceneAD() {
+		parent.top_frame.fireMovie(4);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>BORGMÄSTAREN</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Vad skall jag ta mig till? Ecostrålen från djungeln har blockerats av något och nu finns det ingen kraftkälla i byn. Alla har hört talas om monstren i den Förbjudna djungeln och ingen är dum… jag menar MODIG nog att gå ut dit och lösa problemet. Som om min återvalskampanj inte gav mig nog med gråa hår!"</FONT>');
+	}
+
+	//	end the SANDOVER VILLAGE
+
+// -----------------------------------
+
+	//	start FORBIDDEN JUNGLE
+	function sceneB() {
+		parent.top_frame.speak("\"Det finns inga Ormsmygare här omkring va? Jag H.A.T.A.R. ormsmygare!\"");
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>FORBIDDEN JUNGLE - VEM ÄR HÄR?&nbsp;&nbsp;</B></FONT>');
+		document.write('<SELECT NAME=BINGO ONCHANGE="reroute(this);" STYLE="color:#ffffff;font-family:Arial;font-weight:bold;font-size:12px;background-color:#990000;">');
+		document.write('<OPTION VALUE="">Select here</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?21">JAKS FARBROR, UPPTÄCKTSRESANDEN</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?22">BONDE</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?23">FISKARE</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?24">SKULPTÖR</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?25">A-GRAV ZOOMER</OPTION>');
+		document.write('</SELECT>');
+	}
+
+	function sceneBA() {
+		parent.top_frame.fireMovie(5);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>JAKS FARBROR, UPPTÄCKTSRESANDEN</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Ah, Jak - min unge brorson! Och vad är detta? Har du hittat ett nytt husdjur? Han blir säkert bättre sällskap än den där fule pojken som du brukar hänga med. Det var säkert han som stal mina föregångarkulor. Jag behöver dem så jag kan resa. Var nu en snäll pojke och hjälp mig att hitta några fler, kan du det?"</FONT>');
+	}
+
+	function sceneBB() {
+		parent.top_frame.fireMovie(6);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>BONDE</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Mmm, måste mjölka jakorna... måste mjölka jakorna... Åh, är det du... Ahh, vilar bara mina trötta ben. Har försökt få tebaks de där jakorna i fållan hela da\'n. Nåra konstiga varelser försökte stjäla dem förut. Tror du att du skulle kunna hjälpa en gammal man att få tebaks dem i hagen?"</FONT>');
+	}
+
+	function sceneBC() {
+		parent.top_frame.fireMovie(7);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>FISKARE</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Di dära monstrena som patrullerar havet tog sig en munsbit ur min fiskerigg, å nu käkar di upp fångsten för mig. Hur jag än gör verkar\'t inte som att jag lyckas fånga en enaste fiskuschling i floden hära. Kan du göra\'t bättre, tro? Försök håva upp fisken i floden med det hära lilla nätet. Du får en Kraftcell av mig om du kan fånga sisådär en 100 kilo utav kräkena å sen får du å räkan hära låna min rajserbåt te Misty Island [Dimön]. Törs ni på utmaningen, gossar?"</FONT>');
+	}
+
+	function sceneBD() {
+		parent.top_frame.fireMovie(8);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SKULPTÖR</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Tjena lilla pälspolarn. Ähh, jag trodde du var min musa ett ögonblick där. Har\'u aldrig sett en musa va? Det är en liten självlysande ekorre ungefär i din storlek, full i fan och tokig som en utter. Alltså, utan min musa kan jag bara inte skapa. Men när hon är här, då är allt bara skönhet, hajar\'u? Som det är skulle jag inte kunna mejsla loss en rödbeta ens. Jag tror hon stack iväg till den där Misty Island [Dimön]. (suck) Hoppas bara hon är okej. Det vore värt en Kraftcell om du hämtade hit\'na igen."</FONT>');
+	}
+
+	function sceneBE() {
+		parent.top_frame.fireMovie(9);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>A-GRAV ZOOMER</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Kieras fantastiska svävarcykel. Med dess hjälp kan du snabbt täcka långa sträckor eller komma utom räckhåll med lite skicklighet och gott omdöme. Men var försiktig, skölden skyddar bara Zoomaren tills den når 500 grader, så försök hålla henne kall. Om du flyger över öppen lava kommer du definitivt att snabbt bli het. Kommer du till 500 grader är det KÖRT.</FONT>');
+	}
+
+	//	end FORBIDDEN JUNGLE
+
+// -----------------------------------
+
+	//	start ROCK VILLAGE
+	function sceneC() {
+		parent.top_frame.speak("\"Inga problem här, vi är grabbarna med klös, eller va, Jak? \"");
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ROCK VILLAGE - VEM ÄR HÄR?&nbsp;&nbsp;</B></FONT>');
+		document.write('<SELECT NAME=BINGO ONCHANGE="reroute(this);" STYLE="color:#ffffff;font-family:Arial;font-weight:bold;font-size:12px;background-color:#990000;">');
+		document.write('<OPTION VALUE="">Select here</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?31">BAYOU BILLY</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?32">SPELARE</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?33">FORSKARE (tidigare känd som geologen)</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?34">KRIGARE</OPTION>');
+		document.write('</SELECT>');
+	}
+
+	function sceneCA() {
+		parent.top_frame.fireMovie(10);
+		parent.top_frame.speak("\"Hörru Billy - har du nånsin hört talas om att bada?? Fy bubblan!!\"");
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>BAYOU BILLY</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Verkar som att nåra lusiga otäckingar te Smygare drular omkring här å snor allt di kan lägga sina skitiga små tassar på å skrämmer dän min kelgris Farthy. Ja\' har satt ut hanses favoritmat, men di dära Sumpråtterna bara snor\'t hela tiden. Om du kunde hålla di dära attans kräken borta länge nog, så vet ja\' att Farthy kommer å få vittring på go\'bitarna å komma tebaks. Kan ni inte hjälpa mig va?"</FONT>');
+	}
+
+	function sceneCB() {
+		parent.top_frame.fireMovie(11);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SPELARE</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Åh nej, inte en hjälte till! Jag förlorade skjortan på fajten mellan vår lokale mästare och monstret där uppe (tro mig, ni gör klokt i att hålla på monstret). Det där vadet gjorde mig nästan black. Men jag funderar allt på att sätta en slant på en av de där kappkörningarna nere i Dead Man\'s Gorge [Död Mans Svalg] i Precursor Basin [Föregångarbassängen]. Slår vad om att jag kommer att tjäna en tjusig hacka på det!"</FONT>');
+	}
+
+	function sceneCC() {
+		parent.top_frame.fireMovie(12);
+		parent.top_frame.speak("\"Vad är det med de här typerna? Det är ju vi som behöver hjälp!!\"");
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>FORSKARE (tidigare känd som geologen)</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Ni två ser ut som ett par rediga karlar. Jag har ett forskningsprojekt på gång, och kanske ni kunde hjälpa mig. Eller kanske vi kan hjälpa varandra. Jag har studerat grävvanorna hos blixtmullvadarna i Precursor Basin [Föregångarbassängen] i åratal. Men nu har de där förskräckliga Smygarna skrämt upp alla mullvadarna till ytan, och eftersom de är helt blinda hittar de inte tillbaka under jorden. Om ni kunde fösa tillbaka dem till sina tunnlar skulle ni kunna rädda livet på dem."</FONT>');
+	}
+
+	function sceneCD() {
+		parent.top_frame.fireMovie(13);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>KRIGARE</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Åhhh, mitt stackars huvud. Visst, jag var hård en gång, kanske hårdast av alla. I nästan ett år försvarade jag ensam den här byn mot de där fasansfulla varelserna. Sen kom det där hemska monstret och började sitt klippblocksbombardemang. Så vid gott mod och med skinande rustning klättrade jag upp för kullen för att ta mig an honom. Men han bultade mig mör som om jag varit en jako-stek. Efter mitt sista bedövande misslyckande täppte han igen passagen till sitt näste med ett 30-tons klippblock, så nu kommer ingen mer åt att utmana honom. Vår vise man, en mästare på blått eco och ett mekaniskt geni, byggde en apparat för att lyfta undan klippblocket... Men ack, han försvann innan vi fick en chans att slå på den... och han tog med alla sina kraftceller! <SNYFT>"</FONT>');
+	}
+
+	//	start ROCK VILLAGE
+
+// -----------------------------------
+
+	//	start VOLCANO VILLAGE
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>VOLCANO VILLAGE [VULKANBYN] - VEM ÄR HÄR?&nbsp;&nbsp;</B></FONT>');
+		document.write('<SELECT NAME=BINGO ONCHANGE="reroute(this);" STYLE="color:#ffffff;font-family:Arial;font-weight:bold;font-size:12px;background-color:#990000;">');
+		document.write('<OPTION VALUE="">Select here</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?41">WILLARD</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?42">GORDY</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?43">MAIA ACHERON</OPTION>');
+		document.write('<OPTION VALUE="future_who_here.html?44">GOL ACHERON</OPTION>');
+		document.write('</SELECT>');
+	}
+
+	function sceneDA() {
+		parent.top_frame.fireMovie(14);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>WILLARD</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Psst... grabbar... Vi hitta en grotta med fin orange metall. Den är jättebra gömd bakom nåra trän i snöiga bergen. Ja sa till Gordy, men han ba skrek åt mig för att ja\'nte grävde."</FONT>');
+	}
+
+	function sceneDB() {
+		parent.top_frame.fireMovie(15);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>GORDY</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Kan inte ni två hitta på nåt vettigt att göra? Det är Smygare som hållt på med utgrävningar i de mörka grottorna där borta. Verkar som om de letar efter artefakter från Föregångarna."</FONT>');
+	}
+
+	function sceneDC() {
+		parent.top_frame.fireMovie(16);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>MAIA ACHERON</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Ni har visat er synnerligen besvärliga. Jag kanske skulle avdela ytterligare några Smygare för att ta hand om er..."</FONT>');
+	}
+
+	function sceneDD() {
+		parent.top_frame.fireMovie(17);
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>GOL ACHERON</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>"Jag måste se till att ni inte kommer för nära våra Nordliga operationer... Saker och ting är allt för känsliga för att spolieras av ett par bråkstakar som ni!"</FONT>');
+	}
+
+	//	end VOLCANO VILLAGE
+
+	var p = location.search.charAt(1);
+	var pt = location.search.charAt(2);
+
+
+	switch(p) {
+		case '1':
+			sceneA();
+			switch(pt) {
+				case '1':
+					sceneAA();
+				break;
+
+				case '2':
+					sceneAB();
+				break;
+
+				case '3':
+					sceneAC();
+				break;
+
+				case '4':
+					sceneAD();
+				break;
+			}
+		break;
+
+		case '2':
+			sceneB();
+			switch(pt) {
+				case '1':
+					sceneBA();
+				break;
+
+				case '2':
+					sceneBB();
+				break;
+
+				case '3':
+					sceneBC();
+				break;
+
+				case '4':
+					sceneBD();
+				break;
+
+				case '5':
+					sceneBE();
+				break;
+			}
+		break;
+
+		case '3':
+			sceneC();
+			switch(pt) {
+				case '1':
+					sceneCA();
+				break;
+
+				case '2':
+					sceneCB();
+				break;
+
+				case '3':
+					sceneCC();
+				break;
+
+				case '4':
+					sceneCD();
+				break;
+			}
+		break;
+
+		case '4':
+			sceneD();
+			switch(pt) {
+				case '1':
+					sceneDA();
+				break;
+
+				case '2':
+					sceneDB();
+				break;
+
+				case '3':
+					sceneDC();
+				break;
+
+				case '4':
+					sceneDD();
+				break;
+			}
+		break;
+
+		default:
+		break;
+	}
+
+// -->
+</SCRIPT>
+</FORM>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

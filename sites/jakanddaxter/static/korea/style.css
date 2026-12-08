@@ -1,0 +1,8 @@
+BODY, table, tr, td{font-family:±¼¸²; font-size: 9pt; color:#7F4517; line-height: 13pt; }
+.l-12 { line-height: 12pt }
+.l-16 { line-height: 16pt }
+SELECT,TEXTAREA{background-color:#ffffff;border:1 solid #000000} {font-size:9pt}
+ A:link    {font:9pt ±¼¸²; color:#4d4d4d; text-decoration:none;}
+ A:visited {font:9pt ±¼¸²; color:#888888; text-decoration:none;}
+ A:active  {font:9pt ±¼¸²; color:#0099cc; text-decoration:none;}
+ A:hover  {font:9pt ±¼¸²; color:#FF8000; text-decoration:underline;}

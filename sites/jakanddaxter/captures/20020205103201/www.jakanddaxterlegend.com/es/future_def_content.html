@@ -1,0 +1,77 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	function sceneA() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ALDEA DE SANDOVER</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Ésta es la aldea de Sandover, donde viven Jak y Daxter. Es también el hogar de Samos el sabio, que ha pasado su vida estudiando el Eco Oscuro [2] y tratando de descubrir los misterios de los Precursors. [2] Aquí puedes ver el Puerto, donde yace la barca del pescador, y los caminos te llevan a la Jungla Prohibida y la Playa del Centinela, conocidas por ser excelentes lugares para encontrar esferas de precursor. Lamentablemente, también están poblados de [3], los horribles monstruos que han comenzado a tomar las islas, ¡no vayas tú solo!Ésta es la aldea de Sandover, donde viven Jak y Daxter. Es también el hogar de Samos el sabio, que ha pasado su vida estudiando el Eco Oscuro [2] y tratando de descubrir los misterios de los Precursors. [2] Aquí puedes ver el Puerto, donde yace la barca del pescador, y los caminos te llevan a la Jungla Prohibida y la Playa del Centinela, conocidas por ser excelentes lugares para encontrar esferas de precursor. Lamentablemente, también están poblados de [3], los horribles monstruos que han comenzado a tomar las islas, ¡no vayas tú solo!</FONT>');
+	}
+
+	function sceneB() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>JUNGLA PROHIBIDA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>La Jungla Prohibida rodea una antigua reliquia Precursor conocida como el Templo Prohibido. ¿Que por qué es prohibido? - ¡No puedo decírtelo! Las aguas del lugar son ricas en pescado, pero no todos son comestibles, así que ¡cuidado! En el corazón del templo Prohibido se encuentra la fuente de energía de la Aldea de Sandover...</FONT>');
+	}
+
+	function sceneC() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ALDEA DE PIEDRA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>La Aldea de Piedra parece un lugar paradisíaco, pero en realidad dista mucho de ser un lugar tranquilo. Un inmenso monstruo tiene aterrorizados a los aldeanos, lanzándoles grandes peñascos llameantes. La Aldea de Piedra no está muy lejos de las aguas hediondas del Pantano Cenagoso, un lodazal infestado de ratas, y la Cuenca de Precursor, en el que puedes poner a prueba tu habilidad con el Zoomer a-Grav en varias pruebas de velocidad. Si tienes suerte, puede que te tropieces con la ciudad perdida, en las profundidades del océano. Pero entonces, a medida que los peligros se multiplican, y la ruta más segura para escapar es difícil de encontrar, todo dependerá de tu definición de la palabra "suerte"...</FONT>');
+	}
+
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ALDEA VOLCÁNICA</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>No se sabe mucho acerca de la Aldea Volcánica además de su nombre. Han pasado muchos años desde que alguien había llegado tan al norte. Asegúrate de hablar con todo el mundo por aquí - ¡seguro que resultan ser de gran ayuda! Parece ser que el gran mago Gol y su hermana vinieron aquí hace muchos, muchos años, pero nadie ha oído nade sobre ellos desde hace bastante...</FONT>');
+	}
+
+	var p = location.search.charAt(1);
+
+	switch(p) {
+		case '1':
+			sceneA();
+		break;
+
+		case '2':
+			sceneB();
+		break;
+
+		case '3':
+			sceneC();
+		break;
+
+		case '4':
+			sceneD();
+		break;
+
+		default:
+			alert("future_def_content.html?"+p);
+		break;
+	}
+
+// -->
+</SCRIPT>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

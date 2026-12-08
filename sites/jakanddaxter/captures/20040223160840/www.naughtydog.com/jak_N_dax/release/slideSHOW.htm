@@ -1,0 +1,177 @@
+<html>
+<head>
+<title>slideSHOW</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Begin
+var rotate_delay = 3000; // delay in milliseconds (5000 = 5 secs)
+current = 0;
+function next() {
+if (document.slideform.slide[current+1]) {
+document.images.show.src = document.slideform.slide[current+1].value;
+document.slideform.slide.selectedIndex = ++current;
+   }
+else first();
+}
+function previous() {
+if (current-1 >= 0) {
+document.images.show.src = document.slideform.slide[current-1].value;
+document.slideform.slide.selectedIndex = --current;
+   }
+else last();
+}
+function first() {
+current = 0;
+document.images.show.src = document.slideform.slide[0].value;
+document.slideform.slide.selectedIndex = 0;
+}
+function last() {
+current = document.slideform.slide.length-1;
+document.images.show.src = document.slideform.slide[current].value;
+document.slideform.slide.selectedIndex = current;
+}
+function ap(text) {
+document.slideform.slidebutton.value = (text == "Stop") ? "Start" : "Stop";
+rotate();
+}
+function change() {
+current = document.slideform.slide.selectedIndex;
+document.images.show.src = document.slideform.slide[current].value;
+}
+function rotate() {
+if (document.slideform.slidebutton.value == "Stop") {
+current = (current == document.slideform.slide.length-1) ? 0 : current+1;
+document.images.show.src = document.slideform.slide[current].value;
+document.slideform.slide.selectedIndex = current;
+window.setTimeout("rotate()", rotate_delay);
+   }
+}
+//  End -->
+</script>
+<style type="text/css">
+<!--
+.buts1 {  font-family: Arial, Helvetica, sans-serif; color: #FFCC00; background-color: #FF6600; font-weight: bold}
+.pullDOWN { font-family: Arial, Helvetica, sans-serif; color: #FFCC00; background-color: #FF6600; border: #FFCC00; border-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px ; font-weight: bold}
+.buts2 { font-family: Arial, Helvetica, sans-serif; color: #FF6600; background-color: #990000; font-weight: bold}
+-->
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" text="#000000" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<p>&nbsp;</p>
+<center>
+<form name=slideform>
+    <table cellspacing=5 cellpadding=2>
+      <tr> 
+        <td bgcolor="#330000"> 
+          <select name="slide" onChange="change();" class="pullDOWN">
+            <option value="../release/bigUNZ/pressTOUR/tourINTRO.jpg" selected>Choose From This List</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2501.jpg">IMG_00</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2511.jpg">IMG_01</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2512.jpg">IMG_02</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2525.jpg">IMG_03</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2527.jpg">IMG_04</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2528.jpg">IMG_05</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2530.jpg">IMG_06</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2533.jpg">IMG_07</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2534.jpg">IMG_08</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2535.jpg">IMG_09</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2536.jpg">IMG_10</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2537.jpg">IMG_11</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2540.jpg">IMG_12</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2542.jpg">IMG_13</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2544.jpg">IMG_14</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2547.jpg">IMG_15</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2553.jpg">IMG_16</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2556.jpg">IMG_17</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2557.jpg">IMG_18</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2558.jpg">IMG_19</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2559.jpg">IMG_20</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2560.jpg">IMG_21</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2566.jpg">IMG_22</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2572.jpg">IMG_23</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2573.jpg">IMG_24</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2575.jpg">IMG_25</option>
+            <option value="../release/bigUNZ/pressTOUR/IMG_2579.jpg">IMG_26</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2589.jpg">IMG_27</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2602.jpg">IMG_28</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2606.jpg">IMG_29</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2615.jpg">IMG_30</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2616.jpg">IMG_31</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2618.jpg">IMG_32</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2619.jpg">IMG_33</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2620.jpg">IMG_34</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2621.jpg">IMG_35</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2622.jpg">IMG_36</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2623.jpg">IMG_37</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2624.jpg">IMG_38</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2625.jpg">IMG_39</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2629.jpg">IMG_40</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2630.jpg">IMG_41</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2631.jpg">IMG_42</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2678.jpg">IMG_43</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2686.jpg">IMG_44</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2693.jpg">IMG_45</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2695.jpg">IMG_46</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2698.jpg">IMG_47</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2700.jpg">IMG_48</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2703.jpg">IMG_49</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2707.jpg">IMG_50</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2709.jpg">IMG_51</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2710.jpg">IMG_52</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2712.jpg">IMG_53</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2713.jpg">IMG_54</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2714.jpg">IMG_55</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2715.jpg">IMG_56</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2716.jpg">IMG_57</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2717.jpg">IMG_58</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2719.jpg">IMG_59</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2721.jpg">IMG_60</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2723.jpg">IMG_61</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2726.jpg">IMG_62</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2729.jpg">IMG_63</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2732.jpg">IMG_64</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2733.jpg">IMG_65</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2734.jpg">IMG_66</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2735.jpg">IMG_67</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2736.jpg">IMG_68</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2737.jpg">IMG_69</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2738.jpg">IMG_70</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2739.jpg">IMG_71</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2742.jpg">IMG_72</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2743.jpg">IMG_73</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2744.jpg">IMG_74</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2745.jpg">IMG_75</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2746.jpg">IMG_76</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2747.jpg">IMG_77</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2748.jpg">IMG_78</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2749.jpg">IMG_79</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2750.jpg">IMG_80</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2751.jpg">IMG_81</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2752.jpg">IMG_82</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2753.jpg">IMG_83</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2756.jpg">IMG_84</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2760.jpg">IMG_85</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2761.jpg">IMG_86</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2762.jpg">IMG_87</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2763.jpg">IMG_88</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2764.jpg">IMG_89</option>
+			<option value="../release/bigUNZ/pressTOUR/IMG_2765.jpg">IMG_90</option>
+          </select>
+        </td>
+        <td align=left bgcolor="#330000" width="490"> 
+          <input type=button onClick="first();" value="FIRST" title="Beginning" class="buts2" name="button">
+          <input type=button onClick="previous();" value="BACKWARD" title="Previous" class="buts1" name="button2">
+          <input type=button name="slidebutton" onClick="ap(this.value);" value="AUTO" title="AutoPlay" class="buts2">
+          <input type=button onClick="next();" value="FORWARD" title="Next" class="buts1" name="button2">
+          <input type=button onClick="last();" value="LAST" title="End" class="buts2" name="button2">
+        </td>
+      </tr>
+      <tr> 
+        <td align=center colspan="2"><img src="bigUNZ/pressTOUR/tourINTRO.jpg" name="show"></td>
+      </tr>
+    </table>
+</form>
+</center>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	function sceneA() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SANDLANDSBYEN</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Dette er Sandlandsbyen, hvor Jak og Daxter bor. Dette er også Samos hjem, vismannen som har studert Grønn Eco og forsøkt å komme til bunns i mysteriene om Forløperne. Her finner du havnen hvor fiskerens båt ligger, og stier som leder til Den Forbudte Skogen og Utkikksstranden, som begge regnes som utmerkede steder for å finne forhistoriske egg. Det triste er at de også plages av Lurkere, disse fryktelige monstrene som har begynt å ta over øyene - så dra aldri på egen hånd!</FONT>');
+	}
+
+	function sceneB() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>DEN FORBUDTE JUNGEL</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Den Forbudte Jungelen omkranser en eldgammel levning fra Forløperne kjent som det Forbudte Tempel. Grunnen til at det er forbudt - har jeg ikke lov til å fortelle deg! Dammene her er fulle av fisk - men ikke alle har lyst til å bli spist, så vær forsiktig! Innerst inne i hjertet av tempelet ligger strømkilden som holder Sandlandsbyen i gang...</FONT>');
+	}
+
+	function sceneC() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>STEINLANDSBYEN</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Steinlandsbyen er et tilsynelatende idyllisk sted, men det er langt ifra fredfullt. Et stort monster terroriser folkene der og bombarderer dem med kampesteiner. Steinlandsbyen ligger ikke langt fra de stinkende pyttene i den Myraktige Sumpen, en hengemyr hvor det myldrer av rotter, og det Forhistoriske Bassenget, hvor du kan teste deg som a-Grav Zoomer i en rekke med fartsutfordringer. Hvis du er heldig, kan det til og med hende at du snubler over en tapt by, dypt under havet. Men da, siden farene der er mange, og en trygg rute er vanskelig å finne, kommer det an på deg hva du legger i ordet \"heldig\"...</FONT>');
+	}
+
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>VULKANLANDSBYEN</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Vi vet ingenting om Vulkanlandsbyen, bortsett fra dens navn. Det er mange år siden noen dro så langt nord. Pass på å snakke med alle du møter her - de blir garantert til god hjelp! Det sies at den store vismannen Gol Acheron og hans søster kom hit for mange år siden, men det er evigheter siden noen hørte fra dem...</FONT>');
+	}
+
+	var p = location.search.charAt(1);
+
+	switch(p) {
+		case '1':
+			sceneA();
+		break;
+
+		case '2':
+			sceneB();
+		break;
+
+		case '3':
+			sceneC();
+		break;
+
+		case '4':
+			sceneD();
+		break;
+
+		default:
+			alert("future_def_content.html?"+p);
+		break;
+	}
+
+// -->
+</SCRIPT>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

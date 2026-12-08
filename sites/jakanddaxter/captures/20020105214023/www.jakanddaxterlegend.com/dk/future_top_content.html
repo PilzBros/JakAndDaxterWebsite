@@ -1,0 +1,59 @@
+<HTML>
+<HEAD>
+<TITLE>JAK OG DAXTER - THE PRECURSOR LEGACY</TITLE>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+
+	var status, loc;
+	status = -1;
+	loc = -1;
+
+	function updateMovie() {
+		var Flash = (navigator.appName.indexOf ("Microsoft") !=-1)? window.scrWorld : document.scrWorld;
+		Flash.SetVariable("characterNum", status);
+	}
+
+	function setloc(l) {
+		loc = l;
+	}
+
+	function getloc() {
+		return loc;
+	}
+
+	function setStatus(s) {
+		if(s != status) {
+			status = s;
+			updateMovie();
+		}
+	}
+
+	function getStatus() {
+		return status;
+	}
+
+	function fireMovie(bingo) {
+		setStatus(bingo);
+	}
+	function killMovie() {
+		var Flash = (navigator.appName.indexOf ("Microsoft") !=-1)? window.scrWorld : document.scrWorld;
+		Flash.SetVariable("characterNum", 30);
+	}
+
+	function speak(text) {
+		var Flash = (navigator.appName.indexOf ("Microsoft") !=-1)? window.scrWorld : document.scrWorld;
+		Flash.SetVariable("characterText", text);
+	}
+
+//-->
+</SCRIPT>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000>
+<OBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
+ codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0"
+ WIDTH=700 HEIGHT=229 ID=scrWorld>
+ <PARAM NAME="movie" VALUE="../images/flash/playstationtest.swf"> <PARAM NAME=name VALUE="scrWorld"><PARAM NAME=quality VALUE=high> <PARAM NAME=bgcolor VALUE=#003333>
+ <EMBED NAME="scrWorld" swLiveConnect="true" src="../images/flash/playstationtest.swf" quality=high bgcolor=#003333  WIDTH=700 HEIGHT=229 TYPE="application/x-shockwave-flash" PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash"></EMBED>
+</OBJECT>
+</BODY>
+</HTML>

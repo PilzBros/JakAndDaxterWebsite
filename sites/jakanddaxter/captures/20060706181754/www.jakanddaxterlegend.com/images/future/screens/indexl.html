@@ -1,0 +1,39 @@
+<HTML>
+<HEAD>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#000000>
+<SCRIPT LANGUAGE="JavaScript">
+<!--
+
+	var p = location.search.charAt(1);
+	var pt = location.search.charAt(2);
+	var val = 0, val2 =0;
+
+	if(pt == "")
+	{
+		val = p;
+		val++;
+		document.write('<a href="indexl.html?'+val+'"><IMG SRC="next2.gif" width="370" height=14 border=0></a>\n');
+	}
+	else
+	{
+		val = p;
+		val = val *10;
+		val2 =eval(pt);
+		val +=  val2;
+		val++;
+		if(val>27)
+			val=24;
+		document.write('<a href="indexl.html?'+val+'"><IMG SRC="next2.gif" width="370" height=14 border=0></a>\n');
+
+	}
+
+	if(pt == "")
+		document.write('<IMG SRC="./000'+p+'.jpg" WIDTH=371 HEIGHT=500 BORDER=0>\n');
+	else
+		document.write('<IMG SRC="./000'+p+pt+'.jpg" WIDTH=371 HEIGHT=500 BORDER=0>\n');
+
+// -->
+</SCRIPT>
+</BODY>
+</HTML>

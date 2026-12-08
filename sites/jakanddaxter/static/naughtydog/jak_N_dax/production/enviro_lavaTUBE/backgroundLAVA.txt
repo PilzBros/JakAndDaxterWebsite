@@ -1,0 +1,27 @@
+1. Dan and Evan, the desingers, provide a carefully plotted map which shows
+not only the general shape of the level, but also the placement of enemies,
+obstacles, powerups, etc. (lava_map.jpg)
+
+2. Using the map as a template, basic spline paths are drawn to outline the
+major features from the top down. Areas of higher or lower elevation are
+lifted and dropped accordingly. (lava_splines_top.jpg, or lava_splines.jpg)
+
+3. Now the map can be hidden, and working from the new splines, a
+rudimentary floor can be modeled. This will eventually be replaced by more
+detailed geometry. For now, we just want to be able to run the player around
+to check basic gameplay like jump distances. (lava_floor_wireframe.jpg)
+
+4. Next begins the process of creating the protoype files, which will be
+instanced all over the level. These create the illusion of great detail and
+size, without the memory cost of having an all-custom level. Texture artists
+usually begin painting the texture maps for the geometry at this point.
+(lava_prototypes.jpg)
+
+5. When the prototype files are finished and placed, the level begins to
+take form. (lava_complete_wireframe.jpg, lava_complete_shaded_xray.jpg,
+lava_complete_shaded.jpg, lava_complete_smooth1.jpg)
+
+6. Low-res collision geometry is created to provide walking/driving
+surfaces, and walls to enclose the player in the level. This geometry can
+also be used to "kill" Jak when he falls into lava, fire, etc.
+(lava_collision.jpg)

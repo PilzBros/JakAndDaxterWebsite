@@ -1,0 +1,77 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	function sceneA() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SANDOVER VILLAGE [SANDIGBY]</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Detta är Sandover Village [Sandigby], där Jak and Daxter bor. Den är även hemvist för Samos, den vise mannen som har studerat det Gröna Eco och försökt utforska Föregångarnas mysterier. Här ser du hamnen, där fiskarens båt ligger, och stigar leder bort mot den Förbjudna djungeln och Sentinel Beach [Vaktstranden], som båda är berömda för den mängd föregångarkulor man kan finna här. Dessvärre är de också hemsökta av Smygare, förfärliga monster som börjat ta över öarna, så gå inte dit ensam!</FONT>');
+	}
+
+	function sceneB() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>FÖRBJUDNA DJUNGELN</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Den Förbjudna djungeln omger en uråldrig Föregångar-relik känd som det Förbjudna templet. Varför det är Förbjudet - får jag inte tala om för dig! Vattnen här omkring är rika på fisk - men det är inte alla av dem som vill bli uppätna, så se upp! I hjärtat av det Förbjudna templet finns kraftkällan som håller Sandover Village [Sandigby] igång...</FONT>');
+	}
+
+	function sceneC() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>ROCK VILLAGE [ROCK VILLAGE [STENBY]]</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Rock Village [Stenby] ser ut som en idyllisk plats, men den är långt ifrån fridfull. Ett jättemonster har terroriserat byborna här och bombarderat dem med klippblock. Rock Village [Stenby] ligger inte långt från Boggy Swamps [Sumpträskets] stinkande bakvatten, en råttbelupen kärrmark, och Precursor Basin [Föregångarbassängen], där du kan prova din A-Grav Zoomer i några olika hastighetstest. Om du har tur kanske du till och med snubblar över en glömd stad, djupt under havet. Å andra sidan, eftersom farorna där är många, och en säker väg ut är svår att hitta, beror det kanske på hur man definierar ordet \"tur\"...</FONT>');
+	}
+
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>VOLCANO VILLAGE [VULKANBYN]</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Man vet inget mer om Volcano Village [Vulkanbyn] än namnet. Det är många år sen sist någon vågade sig så här långt norrut. Se till att tala med alla du stöter på här - de kommer att vara till stor nytta! Det sägs att den store vise mannen Gol Acheron och hans syster kom hit för många år sen, men ingen har hört av dem på rätt länge nu...</FONT>');
+	}
+
+	var p = location.search.charAt(1);
+
+	switch(p) {
+		case '1':
+			sceneA();
+		break;
+
+		case '2':
+			sceneB();
+		break;
+
+		case '3':
+			sceneC();
+		break;
+
+		case '4':
+			sceneD();
+		break;
+
+		default:
+			alert("future_def_content.html?"+p);
+		break;
+	}
+
+// -->
+</SCRIPT>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

@@ -1,0 +1,77 @@
+<HTML>
+<HEAD>
+<TITLE>JAK AND DAXTER - THE PRECURSOR LEGACY</TITLE>
+<STYLE type="text/css">
+#divCont{position:absolute; left: 0px; top: 4px; width: 443px; height: 199px; z-index: 200}
+.clScroll{position:absolute; top:0; font-size:8pt; left:0; font-family:arial; visibility:hidden;z-index:20}
+#divScroll1{}
+</STYLE>
+</HEAD>
+<BODY TOPMARGIN=0 LEFTMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0 BGCOLOR=#990000 TEXT#FFFFFF>
+<DIV id="scrollbutton1" style="position:absolute; left:22px; top:3px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_up.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="scrollbutton2" style="position:absolute; left:22px; top:206px; width:11; height:16; z-index:250"><A href="#" onMouseOver="scroll(-scrspeed);return document.MM_returnValue" onMouseOut="noScroll()" onFocus="blur()"><img src="../images/future/scroll_down.gif" width="11" height="16" border="0"></A></DIV>
+<DIV id="divCont" style="left: 58px; top: 7px;width: 443px; height: 199px; z-index: 200">
+<DIV id="divScroll1" class="clScroll" style="left: 0px; top: 0px">
+<SCRIPT language="JavaScript">
+<!--
+
+	// key:
+	//	sceneA = SANDOVER VILLAGE
+	//	sceneB = FORBIDDEN JUNGLE
+	//	sceneC = ROCK VILLAGE
+	//	sceneD = VOLCANO VILLAGE
+
+	function sceneA() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>SANDOVER-KYLÄ</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Tämä on Sandover-kylä, jossa Jak ja Daxter asuvat. Se on myös Samosin, viisaan tietäjän, koti. Hän on tutkinut Vihreää Ecoa ja yrittänyt paljastaa Precursor-Edelläkävijöiden salaisuudet. Tässä näet sataman, jossa kalastajan vene on, ja josta polut johtavat kohti Kiellettyä Metsää ja Vartiorantaa. Molemmat ovat tunnettuja siitä syystä, että ne ovat erinomaisia paikkoja munanmuotoisten Precursor-pallojen löytämiseen. Ikävä kyllä ne ovat myös täynnä lurkereita, kamalia hirviöitä, jotka yrittävät vallata saaret. Joten älä mene sinne yksin!</FONT>');
+	}
+
+	function sceneB() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>KIELLETTY VIIDAKKO</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Kielletty Viidakko ympäröi tunnettua Precursor-muinaisjäännettä, joka tunnetaan nimellä Kielletty Temppeli. En saa kertoa teille, miksi temppeli on kielletty! Näissä vesissä on paljon kaloja, mutta kaikki niistä eivät halua tulla syödyiksi, joten varokaa vain! Kielletyn Temppelin sydämessä on voimanlähde, joka tuottaa energian Sandover-kylälle...</FONT>');
+	}
+
+	function sceneC() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>KALLIOKYLÄ</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Kalliokylä näyttää idylliseltä paikalta, mutta se ei ole niin rauhallinen kuin miltä näyttää. Valtava hirviö on pitänyt ihmisiä kauhun vallassa pommittamalla heitä kivenlohkareilla. Kalliokylä ei ole kaukana pahanhajuisesta suosta, rottia täynnä olevasta liejumaasta ja Precursor-altaasta, jossa voit erilaisissa testeissä kokeilla osaatko ajaa A-Grav Zoomeria. Jos olet onnekas, saatat törmätä kadonneeseen kaupunkiin, joka on syvällä meren alla. Mutta toisaalta, koska siellä on kovin vaarallista ja turvallista reittiä ulos ei ole helppo löytää, se onko kyseessä sittenkään onnenpotku riippuu kyllä siitä, miten määrittelet \"onnekkaan\"...</FONT>');
+	}
+
+	function sceneD() {
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF SIZE=3><B>TULIVUORIKYLÄ</B></FONT>');
+		document.write('<P>');
+		document.write('<FONT STYLE="ARIAL,HELVETICA" COLOR=#FFFFFF>Tulivuorikylästä ei tiedetä mitään muuta kuin sen nimi. Vuosikausiin kukaan ei ole rohjennut näin pohjoiseen. Muista puhua kaikille, jotka näet täällä. Heistä on varmasti paljon apua! Uskotaan, että suuri tietäjä Gol Acheron ja hänen sisarensa tulivat tänne vuosia sitten, mutta kukaan ei ole kuullut heistä pitkään aikaan...</FONT>');
+	}
+
+	var p = location.search.charAt(1);
+
+	switch(p) {
+		case '1':
+			sceneA();
+		break;
+
+		case '2':
+			sceneB();
+		break;
+
+		case '3':
+			sceneC();
+		break;
+
+		case '4':
+			sceneD();
+		break;
+
+		default:
+			alert("future_def_content.html?"+p);
+		break;
+	}
+
+// -->
+</SCRIPT>
+</DIV></DIV>
+<SCRIPT language="JavaScript" SRC="../js/scroll.js"></SCRIPT>
+</BODY>
+</HTML>

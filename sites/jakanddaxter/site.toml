@@ -71,7 +71,7 @@ wayback = "https://web.archive.org/web/2002/http://jnd.scek.co.kr/"
 [seo]
 site_name = ""                        # default: [site] name
 title_suffix = " | Jak and Daxter: The Precursor Legacy Archive"
-image = ""                            # share image, for example "/images/share.png"
+image = "/social-preview.png"         # share image: the art of the European home page
 home_description = "Unofficial archive of the European website for Jak and Daxter: The Precursor Legacy (2001), in 11 languages, with the Naughty Dog \"making of\" site and the Korean site. Rebuilt from Internet Archive captures."
 default_description = "Archived page from the websites for Jak and Daxter: The Precursor Legacy (2001), from the Internet Archive."
 noindex = ["404.html"]

@@ -23,12 +23,15 @@ The three original sites are on one host:
 - The pages keep their original addresses. The pages of the Naughty Dog site and the Korean site are in their folders. The build changes their links to match.
 - The language versions of each European page link to each other with `hreflang` tags.
 - Flash files play with Ruffle, an open-source Flash player.
+- The European "past" and "future" windows and the Naughty Dog site are frame sets. Each frame set has a thin archive notice row at the top. The pages in its frames do not show their own notice, so that the small frames stay readable. When you open such a page alone, it shows the full notice and the PAGE HISTORY bar.
+- The European site stayed online with no change until 2015. Some pages have captures only from 2005 or later. Thus the site uses the captures until 2015. The domain was spam from 2016.
 - [MISSING.md](sites/jakanddaxter/MISSING.md) lists the content that we could not recover.
 
 ## Repo layout
 
 ```
 .commit-identity         the allowed commit author
+social-preview.png       repo picture and share image (1280 x 640), from the art of the European home page
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/
   jakanddaxter/

@@ -32,7 +32,6 @@ The three original sites are on one host:
 ## Repo layout
 
 ```
-.commit-identity         the allowed commit author
 social-preview.png       repo picture and share image (1280 x 640), from the art of the European home page
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/

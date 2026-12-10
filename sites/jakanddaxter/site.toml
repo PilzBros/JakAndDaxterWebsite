@@ -7,9 +7,25 @@ id = "jakanddaxter"
 name = "Jak and Daxter: The Precursor Legacy Archive"               # site name for search engines
 game = "Jak and Daxter: The Precursor Legacy"                       # game name in the banner and the JSON-LD
 host = "jak.pilzbros.com"                               # our host
-original_hosts = ["jakanddaxterlegend.com"]   # the European site, at the root
+original_hosts = ["jakanddaxterlegend.com", "boardsus.playstation.com"]   # the European site, at the root; the Sony US message boards
 host_prefix = { "naughtydog.com" = "/naughtydog", "jnd.scek.co.kr" = "/korea" }   # the other two sites, in folders
-host_origin = { "jnd.scek.co.kr" = "http://jnd.scek.co.kr" }
+host_origin = { "jnd.scek.co.kr" = "http://jnd.scek.co.kr", "boardsus.playstation.com" = "http://boardsus.playstation.com" }
+# The Sony US message boards of the four Jak games go to /forums/<board>/.
+# The server used a fixed order of query parameters.
+url_map = [
+  ['/playstation/board\?board\.id=(jak\w*)', '/forums/\1/'],
+  ['/playstation/board\?board\.id=(jak\w*)&page=(\d+)', '/forums/\1/page/\2/'],
+  ['/playstation/board/message\?board\.id=(jak\w*)&message\.id=(\d+)(&highlight=[^&]*)?', '/forums/\1/message/\2/'],
+  ['/playstation/board/message\?board\.id=(jak\w*)&message\.id=(\d+)&page=(\d+)', '/forums/\1/message/\2/page/\3/'],
+  ['/playstation/board/message\?board\.id=(jak\w*)&view=by_date_ascending&message\.id=(\d+)', '/forums/\1/message/\2/oldest-first/'],
+  ['/playstation/board/message\?board\.id=(jak\w*)&message\.id=(\d+)&view=by_date_ascending&page=(\d+)', '/forums/\1/message/\2/oldest-first/page/\3/'],
+  ['/playstation/board/message\?board\.id=(jak\w*)&thread\.id=(\d+)', '/forums/\1/thread/\2/'],
+  ['/playstation/board/message\?board\.id=(jak\w*)&thread\.id=(\d+)&page=(\d+)', '/forums/\1/thread/\2/page/\3/'],
+  ['/playstation/board/message\?board\.id=(jak\w*)&thread\.id=(\d+)&view=by_date_ascending&page=(\d+)', '/forums/\1/thread/\2/oldest-first/page/\3/'],
+  ['/playstation/board/print\?board\.id=(jak\w*)&message\.id=(\d+)', '/forums/\1/print/\2/'],
+  ['/playstation/crawl_boards\?board\.id=(jak\w*)', '/forums/\1/crawl/'],
+  ['/playstation/board/wireless/board\.xhtml\?board\.id=(jak\w*)', '/forums/\1/mobile/'],
+]
 path_alias = [["naughtydog.com/jak1/", "/jak_N_dax/"]]   # the 2004 copy of the Naughty Dog site: its captures are versions of the same pages
 language = "en"
 hugo = true                           # false: copy static/ only, no Hugo
@@ -25,6 +41,11 @@ start = "2001-11-01"
 # change until 2015 (the home page has the same bytes from 2002 to 2015). Some
 # pages have captures only from those years. The domain was spam from 2016.
 end = "2015-12-31"
+# The Sony US message boards of the Jak games (first post 2002, last capture 2010).
+[[official.sections]]
+prefix = "/forums/"
+start = "2002-01-01"
+end = "2010-12-31"
 
 [paths]
 versions = "versions.json"
@@ -61,6 +82,13 @@ prefix = "/naughtydog/"
 host = "naughtydog.com/jak_n_dax/"
 era = "2002 to 2004"
 wayback = "https://web.archive.org/web/2003/http://www.naughtydog.com/jak_N_dax/"
+
+[[banner.sections]]
+prefix = "/forums/"
+host = "boardsus.playstation.com"
+era = "2002 to 2010"
+wayback = "https://web.archive.org/web/2007/http://boardsus.playstation.com/playstation/board?board.id=jakanddaxter"
+text = "This page is an unofficial copy of the PlayStation.com message boards (<b>boardsus.playstation.com</b>) for the Jak and Daxter games, as they were in 2002 to 2010. We rebuilt it from captures in the {wayback_link}. Sony Computer Entertainment and Naughty Dog do not host or endorse this site. Players wrote the posts. You cannot sign in, post or reply. The original board content is &copy; Sony Computer Entertainment."
 
 [[banner.sections]]
 prefix = "/korea/"
@@ -204,6 +232,16 @@ issue_ref_patterns = []
 dynamic = ["/cgi-bin/", "/servlet/", "/servlets/"]   # path parts of server programs (forms, chat, search)
 
 [download]
-scope = ["jakanddaxterlegend.com", "naughtydog.com/jak_n_dax", "naughtydog.com/jak1", "jnd.scek.co.kr"]
+scope = ["jakanddaxterlegend.com", "naughtydog.com/jak_n_dax", "naughtydog.com/jak1", "jnd.scek.co.kr", "boardsus.playstation.com/playstation/board", "boardsus.playstation.com/playstation/crawl_boards"]
 match_type = "domain"
-exclude = []                          # regex of original URLs to skip
+# The other Sony boards are not part of this site: their links go to the Wayback Machine.
+exclude = ['[?&]board\.id=(?!jak)']   # regex of original URLs to skip
+more_stores = ["jakanddaxter-forums"]  # the message board pages, downloaded into their own folder
+
+[unlink]
+# Many links on the message boards go to threads that the Internet Archive did not keep.
+prefixes = ["/forums/"]
+
+[[seo.descriptions]]
+prefix = "forums/"
+text = "Archived message from the Sony PlayStation.com message boards for the Jak and Daxter games, from the Internet Archive."

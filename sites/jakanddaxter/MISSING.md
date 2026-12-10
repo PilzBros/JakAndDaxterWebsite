@@ -19,20 +19,194 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 
 | Reason | Pages | Images | Flash | Other files | Links |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Internet Archive did not capture this address. | 48 | 809 | 13 | 102 | 2009 |
-| The Internet Archive has only redirect captures of this address. | 17 | 33 | 0 | 6 | 170 |
-| The Internet Archive has only error captures (for example "not found") of this address. | 0 | 412 | 0 | 31 | 2004 |
-| The Internet Archive has only redirect captures and error captures of this address. | 1 | 26 | 0 | 1 | 84 |
-| The captures are not real pages (maintenance, error or empty pages). | 2 | 1 | 0 | 0 | 5 |
+| The Internet Archive did not capture this address. | 139 | 834 | 13 | 139 | 6062 |
+| The Internet Archive has only redirect captures of this address. | 25 | 35 | 0 | 10 | 766 |
+| The Internet Archive has only error captures (for example "not found") of this address. | 0 | 429 | 0 | 31 | 2199 |
+| The Internet Archive has only redirect captures and error captures of this address. | 1 | 29 | 0 | 1 | 96 |
+| The captures are not real pages (maintenance, error or empty pages). | 2 | 3 | 0 | 0 | 13 |
+| The capture of the page does not have this anchor. | | | | | 12 |
 
 ### The Internet Archive did not capture this address.
 
 - `/` (1): `precursor_font.zip` (9 links)
+- `/customers/playstation/i/assets/images/NAV1/` (1): `nav1_onlinegaming.gif` (4 links)
 - `/de/` (3): `past_lost.html`, `past_origins.html`, `past_precursor.html`
 - `/es/images/past/` (1): `preoff.gif`
 - `/fi/` (1): `future_downloads.html`
 - `/fi/images/future/` (1): `bottom_frame_img.gif`
 - `/fi/images/past/` (2): `bottom_frame_img.gif`, `preoff.gif`
+- `/forums/jak2/message/16053/` (1): `uh.jpg`
+- `/forums/jak2/message/16053/oldest-first/` (1): `uh.jpg`
+- `/forums/jak2/message/2712/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/2719/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/2722/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/2725/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/2745/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/2777/oldest-first/` (1): `uh.jpg`
+- `/forums/jak2/message/2818/oldest-first/` (1): `uh.jpg`
+- `/forums/jak2/message/2845/oldest-first/` (1): `uh.jpg`
+- `/forums/jak2/message/2941/oldest-first/` (1): `uh.jpg`
+- `/forums/jak2/message/2998/oldest-first/` (1): `uh.jpg`
+- `/forums/jak2/message/3007/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/3065/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/message/3065/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/3157/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/3159/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/message/3159/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/3201/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3202/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3202/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3206/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3207/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3217/oldest-first/` (1): `uh.jpg`
+- `/forums/jak2/message/3269/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3271/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3272/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3273/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3277/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3278/oldest-first/` (1): `www.xnclan.com`
+- `/forums/jak2/message/3315/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/3357/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/3361/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/3368/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/3392/oldest-first/[img]http:/hostmysi...` (1): `img]`
+- `/forums/jak2/message/3472/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/message/3523/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/message/3525/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/message/3936/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/message/45287/` (1): `www.backbreaker.tk` (4 links)
+- `/forums/jak2/message/4560/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/message/4561/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/message/4955/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/message/5023/[img]http:/hostmysig.com/data/so...` (1): `img]`
+- `/forums/jak2/thread/1430/oldest-first/page/6/` (1): `uh.jpg`
+- `/forums/jak2/thread/3154/oldest-first/page/5/[img]http:/ho...` (1): `img]`
+- `/forums/jak2/thread/3169/oldest-first/page/2/` (1): `www.xnclan.com`
+- `/forums/jak2/thread/52281/page/1/www.myspace.com/` (1): `enbii` (2 links)
+- `/forums/jak3/message/102392/oldest-first/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/1/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/18/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/2/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/3/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/4/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/5/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/6/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/7/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/8/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102392/page/9/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102395/oldest-first/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102463/oldest-first/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102472/oldest-first/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/102494/oldest-first/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/103120/oldest-first/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/103159/oldest-first/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/107850/` (1): `www.google.ca`
+- `/forums/jak3/message/107853/` (1): `www.google.ca`
+- `/forums/jak3/message/108186/page/1/` (1): `url` (2 links)
+- `/forums/jak3/message/108549/page/2/` (1): `url`
+- `/forums/jak3/message/108575/` (1): `url`
+- `/forums/jak3/message/108734/page/2/` (1): `www.google.ca`
+- `/forums/jak3/message/108824/page/2/` (1): `url`
+- `/forums/jak3/message/108876/` (1): `url`
+- `/forums/jak3/message/108898/` (1): `url`
+- `/forums/jak3/message/109082/` (1): `www.google.ca`
+- `/forums/jak3/message/109218/` (1): `url`
+- `/forums/jak3/message/109218/page/1/` (1): `url`
+- `/forums/jak3/message/109977/page/1/` (1): `url` (2 links)
+- `/forums/jak3/message/110359/` (1): `www.google.ca`
+- `/forums/jak3/message/110483/page/1/` (1): `url`
+- `/forums/jak3/message/111213/page/2/` (1): `url`
+- `/forums/jak3/message/117131/www.freewebs.com/` (1): `bwb-jakanddaxter`
+- `/forums/jak3/message/118388/www.freewebs.com/` (1): `bwb-jakanddaxter` (2 links)
+- `/forums/jak3/message/118456/www.freewebs.com/` (1): `bwb-jakanddaxter`
+- `/forums/jak3/message/118472/www.freewebs.com/` (1): `bwb-jakanddaxter` (2 links)
+- `/forums/jak3/message/118489/www.freewebs.com/` (1): `bwb-jakanddaxter` (2 links)
+- `/forums/jak3/message/118498/www.freewebs.com/` (1): `bwb-jakanddaxter`
+- `/forums/jak3/message/118526/www.freewebs.com/` (1): `bwb-jakanddaxter`
+- `/forums/jak3/message/118620/oldest-first/www.freewebs.com/` (1): `bwb-jakanddaxter` (4 links)
+- `/forums/jak3/message/118976/` (1): `www.ebgames.com`
+- `/forums/jak3/message/122410/` (1): `animeniacboard.tz4.com`
+- `/forums/jak3/message/129911/oldest-first/%5BIMG%5Dhttp:/i1...` (1): `IMG%5D`
+- `/forums/jak3/message/129911/oldest-first/[IMG]http:/i168.p...` (1): `IMG]`
+- `/forums/jak3/message/129939/oldest-first/%5BIMG%5Dhttp:/i1...` (1): `IMG%5D`
+- `/forums/jak3/message/129939/oldest-first/[IMG]http:/i168.p...` (1): `IMG]`
+- `/forums/jak3/message/129962/oldest-first/%5BIMG%5Dhttp:/i1...` (1): `IMG%5D`
+- `/forums/jak3/message/129962/oldest-first/[IMG]http:/i168.p...` (1): `IMG]`
+- `/forums/jak3/message/130360/oldest-first/%5BIMG%5Dhttp:/i1...` (1): `IMG%5D`
+- `/forums/jak3/message/130360/oldest-first/[IMG]http:/i168.p...` (1): `IMG]`
+- `/forums/jak3/message/130408/oldest-first/%5BIMG%5Dhttp:/i1...` (1): `IMG%5D`
+- `/forums/jak3/message/130408/oldest-first/[IMG]http:/i168.p...` (1): `IMG]`
+- `/forums/jak3/message/130431/oldest-first/%5BIMG%5Dhttp:/i1...` (1): `IMG%5D`
+- `/forums/jak3/message/130431/oldest-first/[IMG]http:/i168.p...` (1): `IMG]`
+- `/forums/jak3/message/131225/[IMG]http:/i17.tinypic.com/4zv...` (1): `IMG]`
+- `/forums/jak3/message/131237/oldest-first/[IMG]http:/i17.ti...` (1): `IMG]`
+- `/forums/jak3/message/139603/` (1): `C:\Documents and Settings\Compaq_Owner\Local Settings\`
+- `/forums/jak3/message/18121/oldest-first/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/message/19602/www.myspace.com/` (1): `enbii` (2 links)
+- `/forums/jak3/message/52342/` (1): `URL`
+- `/forums/jak3/message/52344/` (1): `URL`
+- `/forums/jak3/message/53921/` (1): `URL`
+- `/forums/jak3/thread/102392/oldest-first/page/13/mailto<img...` (1): `16x16_smiley-very-happy.gif' width=16 height=16 border=0 ...` (2 links)
+- `/forums/jak3/thread/102392/oldest-first/page/6/www.myspace...` (1): `enbii`
+- `/forums/jak3/thread/105143/oldest-first/page/2/www.myspace...` (1): `enbii`
+- `/forums/jak3/thread/114750/oldest-first/page/3/www.freeweb...` (1): `bwb-jakanddaxter`
+- `/forums/jak3/thread/118507/oldest-first/page/3/www.freeweb...` (1): `bwb-jakanddaxter` (2 links)
+- `/forums/jak3/thread/118507/oldest-first/page/4/www.freeweb...` (1): `bwb-jakanddaxter` (2 links)
+- `/forums/jak3/thread/118514/oldest-first/page/2/www.freeweb...` (1): `bwb-jakanddaxter` (3 links)
+- `/forums/jak3/thread/125508/oldest-first/page/10/` (1): `C:\Documents and Settings\Caren\My Documents\My Videos\my...`
+- `/forums/jak3/thread/129911/%5BIMG%5Dhttp:/i168.photobucket...` (1): `IMG%5D`
+- `/forums/jak3/thread/129911/[IMG]http:/i168.photobucket.com...` (1): `IMG]`
+- `/forums/jak3/thread/13648/www.myspace.com/` (1): `enbii`
+- `/forums/jak3/thread/139186/i/global/` (1): `post_insert-image.gif`
+- `/forums/jak3/thread/139547/page/2/` (1): `C:\Documents and Settings\Compaq_Owner\Local Settings\`
+- `/forums/jak3/thread/17225/page/1/www.myspace.com/` (1): `enbii` (2 links)
+- `/forums/jak3/thread/48487/oldest-first/page/5/` (1): `URL`
+- `/forums/jakanddaxter/message/12/` (1): `aim:goim`
+- `/forums/jakanddaxter/message/12/oldest-first/` (1): `aim:goim`
+- `/forums/jakanddaxter/message/4815/assets/images/level2/` (1): `topNav_btmLine.gif`
+- `/forums/jakanddaxter/message/4844/assets/images/level2/` (1): `topNav_btmLine.gif`
+- `/forums/jakanddaxter/message/4846/assets/images/level2/` (1): `topNav_btmLine.gif`
+- `/forums/jakanddaxter/message/4856/assets/images/level2/` (1): `topNav_btmLine.gif`
+- `/forums/jakanddaxter/thread/1/page/2/` (1): `aim:goim`
+- `/forums/jakx/message/13352/` (1): `url` (2 links)
+- `/forums/jakx/message/13352/page/1/` (1): `url` (2 links)
+- `/forums/jakx/message/14333/` (1): `url` (2 links)
+- `/forums/jakx/message/14339/` (1): `url` (2 links)
+- `/forums/jakx/message/14455/` (1): `url`
+- `/forums/jakx/message/14536/page/1/` (1): `url`
+- `/forums/jakx/message/14538/` (1): `url`
+- `/forums/jakx/message/14590/` (1): `url`
+- `/forums/jakx/message/14803/oldest-first/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/message/14931/oldest-first/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/message/14933/oldest-first/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/message/15201/oldest-first/` (1): `animeniacboard.tz4.com` (3 links)
+- `/forums/jakx/message/15601/oldest-first/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/message/15623/oldest-first/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/message/15632/oldest-first/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/message/15658/oldest-first/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/message/15660/oldest-first/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/message/7970/page/3/` (1): `URL`
+- `/forums/jakx/message/8091/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8092/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8095/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8099/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8105/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8113/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8115/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...` (2 links)
+- `/forums/jakx/message/8115/page/1/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...` (2 links)
+- `/forums/jakx/message/8115/page/2/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8133/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8134/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8298/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/message/8322/oldest-first/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/thread/14935/oldest-first/page/1/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/thread/14935/oldest-first/page/2/` (1): `animeniacboard.tz4.com` (3 links)
+- `/forums/jakx/thread/14935/page/2/` (1): `animeniacboard.tz4.com` (3 links)
+- `/forums/jakx/thread/15601/page/1/` (1): `animeniacboard.tz4.com`
+- `/forums/jakx/thread/2412/page/1/www.myspace.com/` (1): `enbii`
+- `/forums/jakx/thread/5976/oldest-first/page/5/` (1): `ismaboof`
+- `/forums/jakx/thread/8091/oldest-first/page/1/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
+- `/forums/jakx/thread/8091/oldest-first/page/2/` (1): `C:\Documents and Settings\ben\My Documents\My Pictures\35...`
 - `/images/future/screens/` (28): `0000.jpg`, `0001.jpg`, `00010.jpg`, `00011.jpg`, `00012.jpg`, `00013.jpg`, `00014.jpg`, `00015.jpg`, `00016.jpg`, `00017.jpg`, `00018.jpg`, `00019.jpg`, `0002.jpg`, `00020.jpg`, `00021.jpg`, `00022.jpg`, `00023.jpg`, `00024.jpg`, `00025.jpg`, `00026.jpg`, `00027.jpg`, `0003.jpg`, `0004.jpg`, `0005.jpg`, `0006.jpg`, `0007.jpg`, `0008.jpg`, `0009.jpg`
 - `/images/future/wallpaper/lg/1024x768/` (4): `jakanddaxter.jpg`, `kiera.jpg`, `running.jpg`, `samos.jpg`
 - `/images/future/wallpaper/lg/800x600/` (4): `jakanddaxter.jpg`, `kiera.jpg`, `running.jpg`, `samos.jpg`
@@ -42,39 +216,17 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/korea/character/img/` (14): `bottom2.gif` (8 links), `bottom3.gif` (2 links), `bottom6.gif` (2 links), `char.swf` (2 links), `char1.gif` (2 links), `char8.gif` (2 links), `forward.gif` (2 links), `it10.gif` (2 links), `ite10.gif` (2 links), `ite5.gif` (2 links), `menu.swf` (8 links), `right.gif` (2 links), `title2.gif` (2 links), `title3.gif` (4 links)
 - `/korea/download/` (1): `ss16.htm` (2 links)
 - `/korea/download/img/` (69): `bottom.gif`, `bottom3.gif` (4 links), `bottom4.gif` (2 links), `bottom7.gif`, `menu.swf` (6 links), `mpg1.gif`, `mpg3.gif`, `mpg4.gif`, `right2.gif` (2 links), `sa1.gif`, `sa2.gif`, `saver.gif`, `ss01.gif` (2 links), `ss01.jpg`, `ss02.gif` (2 links), `ss02.jpg`, `ss03.jpg`, `ss04.jpg`, `ss05.jpg`, `ss06.jpg`, `ss07.gif` (2 links), `ss07.jpg`, `ss08.jpg`, `ss09.gif` (2 links), `ss09.jpg`, `ss10.gif` (2 links), `ss10.jpg`, `ss11.jpg`, `ss12.gif` (2 links), `ss12.jpg`, `ss13.gif` (2 links), `ss13.jpg`, `ss14.jpg`, `ss15.gif` (2 links), `ss15.jpg`, `ss17.gif` (2 links), `ss17.jpg`, `ss18.gif` (2 links), `ss18.jpg` (2 links), `ss19.gif` (2 links), `ss19.jpg` (2 links), `ss20.gif` (2 links), `ss20.jpg` (2 links), `ssb1.gif` (21 links), `ssb2.gif` (20 links), `ssb3.gif` (22 links), `sss1.gif` (25 links), `sss2.gif` (22 links), `title.gif`, `title2.gif`, `title3.gif` (2 links), `title4.gif` (2 links), `title5.gif`, `top.gif` (4 links), `top2.gif` (2 links), `wp01.gif` (2 links), `wp02.gif` (2 links), `wp03.gif` (2 links), `wp04.gif` (2 links), `wp05.gif` (2 links), `wp06.gif` (2 links), `wp07.gif` (2 links), `wp08.gif` (2 links), `wp09.gif` (2 links), `wp10.gif` (2 links), `wp11.gif` (2 links), `wp12.gif` (2 links), `wp12_1024.jpg`, `wp12_800.jpg`
-- `/korea/history/korea/` (2): `20020524000614.html` (3 links), `20020721192218.html` (3 links)
-- `/korea/history/korea-buying-inquiry_htm/` (1): `20030723011715.html` (3 links)
-- `/korea/history/korea-character-char1_htm/` (1): `20020802230754.html` (3 links)
-- `/korea/history/korea-character-char2_htm/` (1): `20021103120934.html` (3 links)
-- `/korea/history/korea-character-char3_2_htm/` (1): `20020725135224.html` (3 links)
-- `/korea/history/korea-character-char3_htm/` (1): `20020725140046.html` (3 links)
-- `/korea/history/korea-download-screenshot_htm/` (1): `20020628125050.html` (3 links)
-- `/korea/history/korea-download-ss18_htm/` (1): `20030723011435.html` (3 links)
-- `/korea/history/korea-download-ss19_htm/` (1): `20030723011643.html` (3 links)
-- `/korea/history/korea-download-ss20_htm/` (1): `20030723011507.html` (3 links)
-- `/korea/history/korea-download-wallpaper_htm/` (1): `20020628125554.html` (3 links)
-- `/korea/history/korea-info-action_htm/` (1): `20030723011539.html` (3 links)
-- `/korea/history/korea-map-map_htm/` (1): `20020628125312.html` (3 links)
 - `/korea/info/img/` (34): `ac1.gif` (2 links), `ac11.gif` (2 links), `ac2.gif` (2 links), `ac22.gif` (2 links), `ac3.gif` (2 links), `ac33.gif` (2 links), `ac4.gif` (2 links), `ac44.gif` (2 links), `ac5.gif` (2 links), `ac55.gif` (2 links), `ac6.gif` (2 links), `ac66.gif` (2 links), `ac7.gif` (2 links), `bottom.gif` (2 links), `bottom2.gif` (4 links), `bottom3.gif` (2 links), `bottom4.gif` (2 links), `img.gif`, `img2.gif`, `left.gif` (4 links), `menu.swf` (4 links), `right.gif` (2 links), `right2.gif` (2 links), `sp1.gif`, `sp2.gif`, `sp3.gif`, `sp4.gif`, `sp5.gif`, `sp6.gif`, `title.gif`, `title2.gif`, `title3.gif` (2 links), `top.gif` (2 links), `top2.gif` (2 links)
 - `/korea/jnd/character/img/` (14): `bottom2.gif`, `bottom4.gif`, `bottom6.gif`, `char1.gif`, `char10.gif`, `char2.gif`, `char7.gif`, `char8.gif`, `char9.gif`, `left.gif`, `menu.swf`, `right2.gif`, `title2.gif`, `top2.gif`
 - `/korea/jnd/download/img/` (13): `bottom.gif`, `bottom2.gif`, `bottom3.gif`, `left.gif`, `menu.swf`, `mpg1.gif`, `mpg2.gif`, `mpg3.gif`, `mpg4.gif`, `right.gif`, `title.gif`, `title2.gif`, `top.gif`
 - `/korea/jnd/img/` (5): `banner2.gif` (5 links), `img4.gif`, `img5.gif`, `img6.gif`, `main.swf`
 - `/korea/jnd/info/img/` (15): `bottom.gif`, `bottom2.gif`, `bottom3.gif`, `img2.gif`, `left.gif`, `menu.swf`, `right.gif`, `sp1.gif`, `sp2.gif`, `sp3.gif`, `sp4.gif`, `sp5.gif`, `sp6.gif`, `title2.gif`, `top.gif`
 - `/korea/jnd/map/img/` (10): `bottom.gif`, `bottom2.gif`, `bottom3.gif`, `left.gif`, `left3.gif`, `map.swf`, `menu.swf`, `right.gif`, `title.gif`, `top.gif`
-- `/korea/korea/` (1): `index.html` (4 links)
-- `/korea/korea/buying/` (1): `inquiry.htm` (4 links)
-- `/korea/korea/character/` (4): `char1.htm` (4 links), `char2.htm` (4 links), `char3.htm` (4 links), `char3_2.htm` (4 links)
-- `/korea/korea/download/` (5): `screenshot.htm` (4 links), `ss18.htm` (4 links), `ss19.htm` (4 links), `ss20.htm` (4 links), `wallpaper.htm` (4 links)
-- `/korea/korea/info/` (1): `action.htm` (4 links)
-- `/korea/korea/map/` (1): `map.htm` (4 links)
 - `/korea/map/img/` (8): `bottom.gif` (2 links), `bottom2.gif` (2 links), `bottom3.gif` (2 links), `left.gif` (2 links), `left3.gif` (2 links), `map.swf` (2 links), `menu.swf` (2 links), `title.gif` (2 links)
-- `/naughtydog/` (1): `stylie.css` (4 links)
-- `/naughtydog/PandE/events/e32001/e3pix/` (1): `E3NaughtyDogbanner.jpg`
-- `/naughtydog/corporate/press/events/e32001/e3pix/` (1): `E3NaughtyDogbanner.jpg`
-- `/naughtydog/icons/` (4): `back.gif` (5 links), `blank.gif` (5 links), `folder.gif` (4 links), `image2.gif` (119 links)
-- `/naughtydog/interFACE/` (3): `gdcaWINsmall.jpg`, `olderTHAN.gif` (2 links), `youngerTHAN.gif` (2 links)
+- `/naughtydog/corporate/press/covers/jak2/fullSIZE/` (1): `japanAd02.jpg` (2 links)
+- `/naughtydog/jak3/gallery/characters/image/` (2): `kleever.jpg` (4 links), `seem.jpg` (4 links)
 - `/naughtydog/jak_N_dax/concept/bigUNZ/characters/critters/` (7): `BreakableParts.jpg` (3 links), `CentipedePerspective.jpg` (3 links), `FlyingThingy.jpg`, `SnakeSketch.gif`, `SplitLurkerFRONT.gif`, `SplitLurkerSIDE.gif`, `ToadSide.jpg`
-- `/naughtydog/jak_N_dax/concept/bigUNZ/characters/precursor/` (5): `PrecursorWingsColor.jpg`, `PrecursorWingsSketch.jpg`, `Skeeter.jpg`, `SkeeterStuff.jpg`, `SkeeterWings.gif`
+- `/naughtydog/jak_N_dax/concept/bigUNZ/characters/precursor/` (5): `PrecursorWingsColor.jpg` (3 links), `PrecursorWingsSketch.jpg`, `Skeeter.jpg`, `SkeeterStuff.jpg`, `SkeeterWings.gif`
 - `/naughtydog/jak_N_dax/concept/bigUNZ/environs/` (7): `BoneBridge.jpg` (2 links), `BridgeAll.jpg` (2 links), `CitadelInterior.jpg` (2 links), `EcoBeamReflector.jpg` (2 links), `FloatingStoneGrinders.jpg` (2 links), `GondolaSupports.jpg` (2 links), `Interior2.jpg` (2 links)
 - `/naughtydog/jak_N_dax/concept/bigUNZ/tech/` (3): `TeeterTotter.jpg` (2 links), `kidracing.jpg` (3 links), `miningcart.jpg` (3 links)
 - `/naughtydog/jak_N_dax/concept/blowUPS/` (1): `index.html` (4 links)
@@ -96,9 +248,9 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/oldSPLASH/index_files/` (2): `image001.png`, `image002.jpg`
 - `/naughtydog/jak_N_dax/oldSPLASH/movies/` (5): `jakanddaxterBIG.mov` (8 links), `jakanddaxterSMALL.mov` (8 links), `teaser160.mov`, `teaser320.mov`, `teaser640.mov`
 - `/naughtydog/jak_N_dax/production/` (31): `01_Layout.jpg`, `02_HirezPlacement.jpg`, `03_LightNrender.jpg`, `04_Final_Image.jpg`, `04_Final_ImageSmall.jpg`, `CHARtexturing.txt`, `DAX_Creeps.mov`, `DAX_CreepsPSTR.mov`, `DEE_DontWorry.mov`, `DEE_DontWorryPSTR.mov`, `DEE_YesTheSilos.mov`, `DEE_YesTheSilosPSTR.mov`, `Final_Image.html`, `GOL_DontWorry.mov`, `GOL_DontWorryPSTR.mov`, `GOL_YesTheSilos.mov`, `GOL_YesTheSilosPSTR.mov`, `MAX_Creeps.mov`, `MAX_CreepsPSTR.mov`, `SoundDesignDescr.txt`, `adrBANNER.jpg`, `backgroundLAVA.txt`, `bigUNS` (6 links), `bigUNZ`, `blowUPS` (7 links), `localizationBANNER.jpg`, `samples`, `talentPIX`, `texturing.txt`, `thumbers` (7 links), `vidINT.jpg`
-- `/naughtydog/jak_N_dax/production/animators/` (23): `BillyNO.mov`, `BlendshapeLayout01.jpg`, `DaxterFaces01.jpg`, `Gambler_Reminder.mov`, `Icon`, `MayorFaces01.jpg`, `Mayor_Reminder.mov`, `Mayor_Resolution.mov`, `Teaser_Small.mov`, `Warrior_Intro.mov`, `animationINTERface.jpg`, `facial.mov`, `inbetween.mov`, `overlap.mov`, `pose.mov`, `pose01.mov`, `sculptor_task.mov`, `textureNS.mov`, `wireframeNS.mov`, `yacow-intro_farmer.mpg`, `yacow-intro_jason.mpg`, `yacow-resolution_farmer.mpg`, `yacow-resolution_jason.mpg`
+- `/naughtydog/jak_N_dax/production/animators/` (30): `BillyNO.mov`, `BlendshapeLayout01.html`, `BlendshapeLayout01.jpg`, `DaxterFaces01.html`, `DaxterFaces01.jpg`, `Gambler_Reminder.mov`, `Icon`, `MayorFaces01.html`, `MayorFaces01.jpg`, `Mayor_Reminder.mov`, `Mayor_Resolution.mov`, `Teaser_Small.mov`, `Warrior_Intro.mov`, `animationINTERface.html`, `animationINTERface.jpg`, `facial.mov`, `inbetween.mov`, `jasonFARMER_intro.htm`, `jasonFARMER_resolve.htm`, `overlap.mov`, `pose.mov`, `pose01.mov`, `sculptor_task.mov`, `textureNS.mov`, `videoCLIPS01.html`, `wireframeNS.mov`, `yacow-intro_farmer.mpg`, `yacow-intro_jason.mpg`, `yacow-resolution_farmer.mpg`, `yacow-resolution_jason.mpg`
 - `/naughtydog/jak_N_dax/production/animators/bigUNS/` (4): `BlendshapeLayout01.jpg` (2 links), `DaxterFaces01.jpg` (2 links), `MayorFaces01.jpg` (2 links), `animationINTERface.jpg` (2 links)
-- `/naughtydog/jak_N_dax/production/animators/blowUPS/` (1): `videoCLIPS01.html` (2 links)
+- `/naughtydog/jak_N_dax/production/animators/blowUPS/` (1): `videoCLIPS01.html`
 - `/naughtydog/jak_N_dax/production/animators/mov/` (13): `BillyNO.mov`, `Gambler_Reminder.mov`, `Mayor_Reminder.mov`, `Mayor_Resolution.mov`, `Teaser_Small.mov`, `Warrior_Intro.mov`, `inbetween.mov`, `pose01.mov`, `sculptor_task.mov`, `yacow-intro_farmer.mpg` (2 links), `yacow-intro_jason.mpg` (2 links), `yacow-resolution_farmer.mpg` (2 links), `yacow-resolution_jason.mpg` (2 links)
 - `/naughtydog/jak_N_dax/production/animators/thumbers/` (4): `BlendshapeLayout01TN.jpg`, `DaxterFaces01TN.jpg`, `MayorFaces01TN.jpg`, `animationINTERfaceTN.jpg`
 - `/naughtydog/jak_N_dax/production/enviro_lavaTUBE/bigUNS/` (10): `lava_collision.jpg`, `lava_complete_shaded_xray.jpg`, `lava_complete_smooth.jpg`, `lava_complete_textured.jpg`, `lava_complete_wireframe.jpg`, `lava_floor_wireframe.gif`, `lava_map.jpg`, `lava_prototypes.jpg`, `lava_splines.gif`, `lava_splines_top.gif`
@@ -141,6 +293,9 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/unveiling/blowUPS/press/` (2): `press07.html`, `press08.html`
 - `/naughtydog/jak_N_dax/unveiling/mov/` (1): `ND_e3.mov`
 - `/naughtydog/jak_N_dax/unveiling/thumbers/press/` (3): `JDOfficialExplorationTN.jpg`, `JDOfficialPerfectGuideTN.jpg`, `PrimaStrategyGuideCOVERTN.jpg`
+- `/playstation/` (2): `board` (24 links), `js_772100.js`
+- `/playstation/board/` (2): `crawl_message` (3999 links), `message` (35 links)
+- `/playstation/board/wireless/` (3): `board.xhtml`, `message.xhtml` (5 links), `post.xhtml`
 - `/se/images/past/` (2): `bottom_frame_img.gif`, `preoff.gif`
 
 ### The Internet Archive has only redirect captures of this address.
@@ -149,8 +304,11 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/de/images/past/` (2): `bottom_frame_img.gif`, `preoff.gif`
 - `/en/images/past/` (1): `bottom_frame_img.gif` (2 links)
 - `/fr/images/past/` (2): `bottom_frame_img.gif`, `preoff.gif`
+- `/html/js/` (1): `kudos.js` (24 links)
+- `/html/tagging/` (1): `lieu_dialog.js` (24 links)
 - `/images/past/` (2): `bottom_frame_gap.gif` (2 links), `top_pic1.gif` (12 links)
 - `/images/past/wallpaper/` (3): `fisherman_sm.jpg` (18 links), `samos_sm.jpg` (18 links), `shadow_sm.jpg` (18 links)
+- `/naughtydog/jak3/gallery/characters/image/` (1): `precursor_robot-prisim_g_22.jpg` (4 links)
 - `/naughtydog/jak_N_dax/concept/` (2): `blowUPS`, `thumbers`
 - `/naughtydog/jak_N_dax/concept/bigUNZ/characters/` (2): `daxter`, `jak`
 - `/naughtydog/jak_N_dax/crunch/` (2): `mov`, `thumbers`
@@ -170,18 +328,27 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 - `/naughtydog/jak_N_dax/unveiling/` (1): `hilite`
 - `/naughtydog/jak_N_dax/unveiling/bigUNS/` (4): `bestofE3.jpg` (4 links), `busSHELTER.jpg` (4 links), `chickONbooth.jpg` (4 links), `conventionCNTR.jpg` (4 links)
 - `/nl/images/past/` (2): `bottom_frame_img.gif`, `preoff.gif`
+- `/playstation/` (8): `js_28528` (33 links), `js_30036` (13 links), `js_34231` (75 links), `js_35217` (2 links), `js_39275` (6 links), `js_45972` (20 links), `js_47067`, `js_61434` (3 links)
+- `/playstation/html/` (1): `ps3.css` (251 links)
+- `/playstation/i/assets/images/common/` (1): `btn_go.gif` (116 links)
 - `/se/images/front/` (1): `lbot.gif` (2 links)
+- `/static/web/yui/0.12.2/build/` (1): `yahoo-dom-event-connection-animation.js` (24 links)
 
 ### The Internet Archive has only error captures (for example "not found") of this address.
 
+- `/customers/playstation/i/assets/images/nav1/` (1): `dash.gif` (4 links)
 - `/korea/jnd/img/` (4): `banner1.gif` (5 links), `banner3.gif` (5 links), `img2.gif`, `img3.gif`
+- `/naughtydog/corporate/press/events/e32001/e3pix/` (1): `E3NaughtyDogbanner.jpg`
+- `/naughtydog/interFACE/` (2): `olderTHAN.gif` (2 links), `youngerTHAN.gif` (2 links)
+- `/naughtydog/jak3/gallery/characters/thumb/` (2): `lightjak3.jpg` (139 links), `pr-prisimGUN.jpg` (2 links)
+- `/naughtydog/jak3/gallery/enemies/thumb/` (11): `bomb_bot.jpg` (4 links), `centipede.jpg` (4 links), `frog.jpg` (4 links), `gekko.jpg` (4 links), `kanga_lizard.jpg` (4 links), `kg_robot_pouncer.jpg` (4 links), `kg_robot_quadruped.jpg` (4 links), `mh_bat.jpg` (4 links), `mh_dino.jpg` (4 links), `mh_needle_fish.jpg` (4 links), `wasteland_creature.jpg` (4 links)
 - `/naughtydog/jak_N_dax/` (1): `jakNdaxMAIN.jpg`
 - `/naughtydog/jak_N_dax/concept/bigUNZ/characters/` (1): `characterDEV.gif` (3 links)
 - `/naughtydog/jak_N_dax/concept/bigUNZ/characters/critters/` (5): `FrontNside.jpg` (3 links), `LurkerFront.jpg` (3 links), `LurkerSide.jpg` (3 links), `SnackerProfileFRONT.jpg` (3 links), `ToadColor.jpg` (3 links)
 - `/naughtydog/jak_N_dax/concept/bigUNZ/characters/daxter/` (10): `DaxterBodySketches.jpg` (2 links), `DaxterPROG001.gif` (2 links), `DaxterPROG003.gif` (2 links), `DaxterPROG004.gif` (2 links), `DaxterPROG006.jpg` (2 links), `DaxterPROG009.jpg` (2 links), `DaxterPROG010.jpg` (2 links), `DaxterProgression01.jpg` (2 links), `daxterPROG011.jpg` (2 links), `daxterPROG012.jpg` (2 links)
 - `/naughtydog/jak_N_dax/concept/bigUNZ/characters/jak/` (11): `JAKexpression02.jpg` (2 links), `JAKexpression03.jpg` (2 links), `JAKexpression04.jpg` (2 links), `JAKheadGoggles.jpg` (2 links), `jakPROG03.jpg` (2 links), `jakPROG04.jpg` (2 links), `jakPROG06.jpg` (2 links), `jakPROG08.jpg` (2 links), `jakPROG09.jpg` (2 links), `jakPROG10.jpg` (2 links), `jakPROG11.gif` (2 links)
 - `/naughtydog/jak_N_dax/concept/bigUNZ/tech/` (3): `FarmerSpeedBoat.jpg` (3 links), `fishingboat.jpg` (3 links), `sagegun.jpg` (3 links)
-- `/naughtydog/jak_N_dax/concept/hiLITE/` (4): `CentipedePerspective.gif` (5 links), `JAKexpression05.gif` (7 links), `alphabet.gif` (4 links), `headgear.gif` (5 links)
+- `/naughtydog/jak_N_dax/concept/hiLITE/` (4): `CentipedePerspective.gif` (5 links), `JAKexpression05.gif` (7 links), `alphabet.gif` (5 links), `headgear.gif` (5 links)
 - `/naughtydog/jak_N_dax/concept/thumbers/characters/` (6): `BreakableParts.jpg` (5 links), `CentipedePerspective.jpg` (5 links), `FrontNside.jpg` (5 links), `LurkerFront.jpg` (5 links), `LurkerSide.jpg` (5 links), `SnackerProfileFRONT.jpg` (5 links)
 - `/naughtydog/jak_N_dax/concept/thumbers/daxter/` (5): `DaxterFaceSketchesTN.jpg` (3 links), `DaxterPROG008TN.jpg` (3 links), `DaxterPROG010TN.jpg` (3 links), `daxterPROG011TN.jpg` (3 links), `daxterPROG012TN.jpg` (3 links)
 - `/naughtydog/jak_N_dax/concept/thumbers/jak/` (19): `JAKexpression01.jpg` (7 links), `JAKexpression02.jpg` (7 links), `JAKexpression03.jpg` (7 links), `JAKexpression04.jpg` (7 links), `JAKexpression05.jpg` (7 links), `JAKheadGoggles.jpg` (7 links), `JAKheadturn.jpg` (7 links), `earlyJAKcolorstudyTN.jpg` (6 links), `jakPROG01TN.jpg` (6 links), `jakPROG02TN.jpg` (6 links), `jakPROG03TN.jpg` (6 links), `jakPROG04TN.jpg` (6 links), `jakPROG05TN.jpg` (6 links), `jakPROG06TN.jpg` (6 links), `jakPROG07TN.jpg` (6 links), `jakPROG08TN.jpg` (6 links), `jakPROG09TN.jpg` (6 links), `jakPROG10TN.jpg` (6 links), `jakPROG11TN.jpg` (6 links)
@@ -261,6 +428,7 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 
 - `/images/past/` (1): `toc.gif` (9 links)
 - `/it/` (1): `future_tips.html`
+- `/naughtydog/jak3/gallery/characters/image/` (3): `Jak3_armor.jpg` (4 links), `Jak3_wastelander.jpg` (4 links), `jinx-sm.jpg` (4 links)
 - `/naughtydog/jak_N_dax/concept/bigUNZ/characters/jak/` (8): `JAKexpression01.jpg` (2 links), `JAKexpression05.jpg` (2 links), `JAKheadturn.jpg` (2 links), `earlyJAKcolorstudy.jpg` (2 links), `jakPROG01.jpg` (2 links), `jakPROG02.jpg` (2 links), `jakPROG05.jpg` (2 links), `jakPROG07.jpg` (2 links)
 - `/naughtydog/jak_N_dax/concept/bigUNZ/tech/` (1): `LoadingMachine.jpg` (3 links)
 - `/naughtydog/jak_N_dax/crunch/bigUNZ/` (1): `work21.jpg` (3 links)
@@ -278,7 +446,15 @@ The `gaps` tool of the kit makes this section from the link check and the captur
 
 ### The captures are not real pages (maintenance, error or empty pages).
 
+- `/customers/playstation/i/assets/images/LEVEL2/` (2): `orderstatus.gif` (4 links), `shoppingcart.gif` (4 links)
 - `/naughtydog/jak_N_dax/` (2): `bigMOVIE.htm` (2 links), `smallMOVIE.htm` (2 links)
 - `/pt/images/front/` (1): `lbot.gif`
+
+### The capture of the page does not have this anchor.
+
+- `/forums/jak2/message/46896/page/5/index.html#content`
+- `/forums/jak2/message/47172/index.html#content`
+- `/forums/jak3/message/131875/oldest-first/index.html#M131875`
+- `/forums/jak3/message/131876/oldest-first/index.html#M131876`
 
 <!-- gaps:end -->

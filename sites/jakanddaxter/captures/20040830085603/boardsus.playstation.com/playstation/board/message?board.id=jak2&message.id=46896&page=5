@@ -1,0 +1,264 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+
+
+		
+		
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+<head>
+
+<style type="text/css" id="lithiumcss">
+<!--
+body				{ color: #000000; font: 9pt Tahoma,Arial,Helvetica; padding: 0px; scrollbar-face-color: #; scrollbar-arrow-color: #; scrollbar-track-color: #; scrollbar-darkshadow-color: #; scrollbar-3dlight-color: #; scrollbar-shadow-color: #; scrollbar-highlight-color: #;  }
+table, td			{ color: #000000; font: 9pt Tahoma,Arial,Helvetica; }
+a					{ color: #000000; text-decoration: none; }
+a:hover			{ text-decoration: underline; }
+.text_normal		{ font-size: 9pt; }
+.text_small			{ font-size: 8pt; }
+.text_smallest		{ font-size: 7pt; }
+.main_table			{ background-color: #FFFFFF; width: 100%; }
+.table_bg			{ background-color: #FFFFFF; }
+.mod_unread			{ background-color: #F1F1F1 !important }
+
+.descbar			{ color: #0D1826;		font-size: 8pt; ; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #F7F7F7;  background-repeat: repeat-x; }
+.descbar_text		{ color: #0D1826;		font-size: 8pt;   }
+																		              																		
+.headingbar			{ color: #727272;	font-size: 8pt;  padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #D1D1D1;	 }
+.headingbar_text	{ color: #727272;	font-size: 8pt;   }
+																		              																		
+.navbar				{ color: #0D1826;		font-size: 8pt;  padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #FFFFFF;	 background-image: url(/i/skins/playstation/bg_navbar.gif);  }
+.navbar_sep			{ color: #333333;	font-size: 8pt;  }
+.navbar_text		{ color: #0D1826;		font-size: 8pt;   }
+.navbar_link		{ color: #333333;		font-size: 8pt;   }
+																		              																		
+.titlebar			{ color: #FFFFFF;	font-size: 12pt;  font-weight: bold; 	padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-color: #000000;  background-image: url(/i/skins/playstation/bg_titlebar.gif);  }
+.titlebar_text		{ color: #FFFFFF;	font-size: 12pt;  font-weight: bold;   }
+																		              																		
+.userbar			{ color: #FFFFFF;		font-size: 8pt; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #4D4D4D;  background-image: url(/i/skins/playstation/bg_userbar.gif);  }
+.userbar_text		{ color: #FFFFFF;		font-size: 8pt;   }
+																		              																		
+.searchbar			{ color: #999999;	font-size: 8pt; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #FFFFFF;  }
+.searchbar_text		{ color: #999999;	font-size: 8pt; 	 text-decoration: underline;  }
+																		              																		
+.subjectbar			{ color: #333333;	font-size: 11pt;  font-weight: bold; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #DEDEDE;  background-image: url(/i/skins/playstation/bg_subjectbar.gif);  }
+.subjectbar_text	{ color: #333333;	font-size: 11pt; 	font-weight: bold;   }
+																																				 
+.tabbar				{ color: #000000;			font-size: 8pt;	padding-left: 0px; padding-right: 0px; padding-top: 3px; padding-bottom: 0px; background-color: #727272;  }
+.tabbar_text		{ color: #000000;			font-size: 8pt;	}
+
+
+.linear_paging_text 	{ color: #; background-color: #; }
+.linear_paging_text a	{ color: #; background-color: #; }
+
+
+.menubar_standalone { color: #FFFFFF;		 font: 12px Arial; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px;  background-image: url(/i/skins/playstation/bg_menubar.gif);  background-color: #787878; }
+.menubar			{  background-image: url(/i/skins/playstation/bg_menubar.gif);  background-color: #787878; }
+.menubar_normal		{ background-color: #787878; }
+.menubar_highlight	{ background-color: #AAAAAA; }
+.menubar_selected	{ background-color: #8A5DC2; }
+.menubar_shadow		{ background-color: #333333; }
+.menubar_text		{ font: 12px Arial; color: #FFFFFF; vertical-align: middle; }
+.menubar_text_dis	{ font: 12px Arial; color: #CCCCCC; vertical-align: middle; }
+.clickable			{ cursor: pointer; }
+.disabled			{ cursor: not-allowed; }
+.dropdown_menu		{ position: absolute; }
+
+.cell_1				{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #FFFFFF; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_2				{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #FFFFFF; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_hi			{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #F1F1F1; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_hi2			{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #F1F1F1; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_sel			{ background-color: #F1F1F1; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_small_1		{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #FFFFFF; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_small_2		{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #FFFFFF; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_small_hi		{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #F1F1F1; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_small_hi2		{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #F1F1F1; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_tiny			{ font-size: 7pt; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; }
+
+.admin_page			{  background-color: #FFFFFF; padding: 10px; }
+.info_box			{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #FFFFFF; padding: 10px; border: 1px solid #FFFFFF; background-repeat: repeat-x; }
+.cell				{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #FFFFFF; padding: 10px; background-repeat: repeat-x; }
+.heading1			{ font-weight: bold; font-size: 11pt;	margin-bottom: 5px; }
+.heading2			{ font-weight: bold; font-size: 10pt;	margin-bottom: 5px; }
+.heading3			{ font-weight: bold; font-size: 9pt;			margin-bottom: 5px; }
+
+.title_huge			{ font-family: Tahoma, Arial, Helvetica; font-size: 18px; font-weight: bold; color: #000000; text-decoration: none; margin-bottom: 5px; }
+.title_big			{ font-weight: bold; font-size: 10pt; margin-bottom: 5px; }
+.title				{ font-weight: bold; font-size: 9pt; margin-bottom: 5px; }
+.title_small		{ font-weight: bold font-size: 8pt; margin-bottom: 5px; }
+.link				{ font-weight: bold; text-decoration: underline; }
+.input				{ color: #727272; background-color: #FFFFFF; font: 8pt Geneva,Arial,sans-serif; border-top: #727272 solid thin; border-bottom: #727272 solid thin; border-left: #727272 solid thin; border-right: #727272 solid thin; }
+.input_error		{ color: #727272; background-color: #FFFFFF; font: 8pt Geneva,Arial,sans-serif; border-top: #FF0000 solid thin; border-bottom: #FF0000 solid thin; border-left: #FF0000 solid thin; border-right: #FF0000 solid thin; }
+.choicebox			{ }
+.choicebox_error	{ border: solid thin #FF0000; }
+.button				{ color: #FFFFFF; background-color: #8A5DC2; font: bold 9pt Geneva,Arial,sans-serif; border: solid thin #FFFFFF; cursor: pointer; padding-left: 10px; padding-right: 10px; margin: 2px; }
+.help_text			{ font-size: 7pt; margin-top: 5px; margin-bottom: 5px; }
+.error_text			{ color: #FF0000; font-weight: bold; font-size: 8pt; margin-top: 5px; margin-bottom: 5px; }
+
+
+.msg_user_cell		{  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #FFFFFF; padding-left: 10px; padding-right: 10px; padding-top: 10px; padding-bottom: 10px; background-repeat: repeat-x; }
+.msg_date_cell		{ background-color: #FFFFFF; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 15px; background-repeat: repeat-x; }
+.msg_text_cell		{ font-size: 9pt;  background-image: url(/i/skins/playstation/bg_tablecell.gif);  background-color: #FFFFFF; padding-left: 10px; padding-right: 10px; padding-top: 15px; padding-bottom: 15px; background-repeat: repeat-x; }
+.msg_text_cell a	{ text-decoration: underline; }
+.msg_rating_cell	{ font-size: 9pt; background-color: #FFFFFF; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 12px; text-align: right; }
+
+
+.subj_read			{ font-size: 9pt; color: #1C0093;	  }
+.subj_unread		{ font-size: 9pt; color: #1C0093;  font-weight: bold;   }
+.date_text			{ color: #000000;   }
+.time_text			{ color: #8A5DC2;   }
+.count_text			{ color: #000000;   }
+.count_new_text		{ color: #8A5DC2;   }
+.auth_text			{ font-size: 9pt; color: #000000;   }
+
+.list_text			{ color: #1C0093;	font-weight: bold; font-size: 10pt;  }
+-->
+</style>
+
+
+	<script language="javascript">
+	var img_thread_collapse = "/i/skins/default/button_thread_collapse.gif";
+	var img_thread_expand = "/i/skins/default/button_thread_expand.gif";
+	</script>
+
+	<script language="javascript" src="/playstation/js_772100.js" type="text/javascript"></script>
+
+	<title>
+	    Character of the Day - Jak II - 
+		PlayStation.com Forums
+	</title>
+	
+	
+</head>
+
+<body bgcolor="#FFFFFF" text="#000000" link="#000000" vlink="#333333" alink="#333333" 
+		style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px;" topmargin="0" marginheight="0" marginwidth=0 leftmargin=0>
+		
+	<a href="#content" title="Skip Navigation and Proceed to Main Content"></a>
+<center>
+
+<script language="javascript">
+function user_id() {
+	return -1;
+}
+function user_login() {
+	return "Anonymous";
+}
+</script>
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+</center>
+<link rel="stylesheet" href=http://www.scea.com/Assets/common.css type="text/css">
+
+<script>
+function swapImage(img1, img2) { if (document.images && typeof img1 == 'object' && img1.src && typeof img2 == 'object' && img2.src) img1.src = img2.src; }
+if (document.images) {
+nav0_home_off=new Image();nav0_home_off.src='http://www.scea.com/Assets/header/nav0/nav0_home.gif';
+nav0_home_on=new Image();nav0_home_on.src='http://www.scea.com/Assets/header/nav0/nav0_home_on.gif';
+nav0_support_off=new Image();nav0_support_off.src='http://www.scea.com/Assets/header/nav0/nav0_support.gif';
+nav0_support_on=new Image();nav0_support_on.src='http://www.scea.com/Assets/header/nav0/nav0_support_on.gif';
+nav0_contactus_off=new Image();nav0_contactus_off.src='http://www.scea.com/Assets/header/nav0/nav0_contactus.gif';
+nav0_contactus_on=new Image();nav0_contactus_on.src='http://www.scea.com/Assets/header/nav0/nav0_contactus_on.gif';
+nav0_aboutscea_off=new Image();nav0_aboutscea_off.src='http://www.scea.com/Assets/header/nav0/nav0_aboutscea.gif';
+nav0_aboutscea_on=new Image();nav0_aboutscea_on.src='http://www.scea.com/Assets/header/nav0/nav0_aboutscea_on.gif';
+nav0_messageboards_off=new Image();nav0_messageboards_off.src='http://www.scea.com/Assets/header/nav0/nav0_messageboards.gif';
+nav0_messageboards_on=new Image();nav0_messageboards_on.src='http://www.scea.com/Assets/header/nav0/nav0_messageboards_on.gif';
+nav1_games_off=new Image();nav1_games_off.src='http://www.scea.com/Assets/header/nav1/nav1_games.gif';
+nav1_games_on=new Image();nav1_games_on.src='http://www.scea.com/Assets/header/nav1/nav1_games_on.gif';
+nav1_onlinegaming_off=new Image();nav1_onlinegaming_off.src='http://www.scea.com/Assets/header/nav1/nav1_onlinegaming.gif';
+nav1_onlinegaming_on=new Image();nav1_onlinegaming_on.src='http://www.scea.com/Assets/header/nav1/nav1_onlinegaming_on.gif';
+nav1_hardware_off=new Image();nav1_hardware_off.src='http://www.scea.com/Assets/header/nav1/nav1_hardware.gif';
+nav1_hardware_on=new Image();nav1_hardware_on.src='http://www.scea.com/Assets/header/nav1/nav1_hardware_on.gif';
+nav1_media_off=new Image();nav1_media_off.src='http://www.scea.com/Assets/nav1/nav1_media.gif';
+nav1_media_on=new Image();nav1_media_on.src='http://www.scea.com/Assets/nav1/nav1_media_on.gif';
+nav1_news_off=new Image();nav1_news_off.src='http://www.scea.com/Assets/header/nav1/nav1_news.gif';
+nav1_news_on=new Image();nav1_news_on.src='http://www.scea.com/Assets/header/nav1/nav1_news_on.gif';
+nav1_events_off=new Image();nav1_events_off.src='http://www.scea.com/Assets/header/nav1/nav1_events.gif';
+nav1_events_on=new Image();nav1_events_on.src='http://www.scea.com/Assets/header/nav1/nav1_events_on.gif';
+nav1_message_off=new Image();nav1_message_off.src='http://www.scea.com/Assets/nav1/nav1_message.gif';
+nav1_message_on=new Image();nav1_message_on.src='http://www.scea.com/Assets/nav1/nav1_message_on.gif';
+nav1_purchase_off=new Image();nav1_purchase_off.src='http://www.scea.com/Assets/header/nav1/nav1_purchase.gif';
+nav1_purchase_on=new Image();nav1_purchase_on.src='http://www.scea.com/Assets/header/nav1/nav1_purchase_on.gif';
+login_underground_off=new Image();login_underground_off.src='http://www.scea.com/Assets/header/login_underground.gif';
+login_underground_on=new Image();login_underground_on.src='http://www.scea.com/Assets/header/login_underground_on.gif';
+login_myaccount_off=new Image();login_myaccount_off.src='http://www.scea.com/Assets/header/login_myaccount.gif';
+login_myaccount_on=new Image();login_myaccount_on.src='http://www.scea.com/Assets/header/login_myaccount_on.gif';
+login_signout_off=new Image();login_signout_off.src='http://www.scea.com/Assets/header/login_signout.gif';
+login_signout_on=new Image();login_signout_on.src='http://www.scea.com/Assets/header/login_signout_on.gif';
+login_wishlist_off=new Image();login_wishlist_off.src='http://www.scea.com/Assets/header/login_wishlist.gif';
+login_wishlist_on=new Image();login_wishlist_on.src='http://www.scea.com/Assets/header/login_wishlist_on.gif';
+register_off=new Image();register_off.src='http://www.scea.com/Assets/header/register.gif';
+register_on=new Image();register_on.src='http://www.scea.com/Assets/header/register_on.gif';
+shoppingcart_off=new Image();shoppingcart_off.src='http://www.scea.com/Assets/header/shoppingcart.gif';
+shoppingcart_on=new Image();shoppingcart_on.src='http://www.scea.com/Assets/header/shoppingcart_on.gif';
+orderstatus_off=new Image();orderstatus_off.src='http://www.scea.com/Assets/header/orderstatus.gif';
+orderstatus_on=new Image();orderstatus_on.src='http://www.scea.com/Assets/header/orderstatus_on.gif';
+go_btn=new Image();go_btn.src='http://www.scea.com/Assets/header/go_btn.gif';
+go_btn_on=new Image();go_btn_on.src='http://www.scea.com/Assets/header/go_btn_on.gif';
+signin_off=new Image();signin_off.src='http://www.scea.com/Assets/header/signin.gif';
+signin_on=new Image();signin_on.src='http://www.scea.com/Assets/header/signin_on.gif';
+readmore_arrow_off=new Image();readmore_arrow_off.src='http://www.scea.com/Assets/common/blue_Arrow.gif';
+betatest=new Image();betatest.src='http://www.scea.com/Assets/header/betatest.jpg';
+betatest_on=new Image();betatest_on.src='http://www.scea.com/Assets/header/betatest_on.jpg';
+gamerAdvisory=new Image();gamerAdvisory.src='http://www.scea.com/Assets/header/gamerAdvisory.jpg';
+gamerAdvisory_on=new Image();gamerAdvisory_on.src='http://www.scea.com/Assets/header/gamerAdvisory_on.jpg';
+home_betatest_off=new Image();home_betatest_off.src='http://www.scea.com/Assets/home/home_betatest.gif';
+home_betatest_on=new Image();home_betatest_on.src='http://www.scea.com/Assets/home/home_betatest_on.gif';
+home_gameradvisory_off=new Image();home_gameradvisory_off.src='http://www.scea.com/Assets/home/home_gameradvisory.gif';
+home_gameradvisory_on=new Image();home_gameradvisory_on.src='http://www.scea.com/Assets/home/home_gameradv

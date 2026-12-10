@@ -1,0 +1,5036 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+
+		
+		
+<style type="text/css">
+	   <!--
+	    
+			
+	    -->
+	</style>
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+<head>
+<!--lithium user=-1 ticket=FepcudBRbWnm_-1 -->
+
+<style type="text/css" id="lithiumcss">
+<!--
+body				{ color: #999999; font: 9pt Tahoma,Arial,Helvetica; padding: 0px; scrollbar-face-color: #; scrollbar-arrow-color: #; scrollbar-track-color: #; scrollbar-darkshadow-color: #; scrollbar-3dlight-color: #; scrollbar-shadow-color: #; scrollbar-highlight-color: #;  }
+table, td, div, p			{ color: #999999; font: 9pt Tahoma,Arial,Helvetica; }
+a					{ color: #ff0e0e; text-decoration: none; }
+a:hover			{ text-decoration: underline; }
+.text_normal		{ font-size: 9pt; }
+.text_small			{ font-size: 8pt; }
+.text_smallest		{ font-size: 7pt; }
+.main_table			{ background-color: #41403e; width: 100%; }
+.table_bg			{ background-color: #41403e; }
+.mod_unread			{ background-color: #3e3e3e !important }
+
+.descbar			{ color: #ffffff;		font-size: 8pt; ; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #222222;  background-repeat: repeat-x; }
+.descbar_text		{ color: #ffffff;		font-size: 8pt;   }
+																		              																		
+.headingbar			{ color: #999999;	font-size: 8pt;  padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #e5e5e5;	 background-image: url(/playstation/i/skins/psx3/bg_headingbar.gif);  }
+.headingbar_text	{ color: #999999;	font-size: 8pt;   }
+																		              																		
+.navbar				{ color: #ffffff;		font-size: 8pt;  padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #2a2924;	 background-image: url(/playstation/i/skins/psx3/bg_navbar.gif);  }
+.navbar_sep			{ color: #ffffff;	font-size: 8pt;  }
+.navbar_text		{ color: #ffffff;		font-size: 8pt;   }
+.navbar_link		{ color: #999999;		font-size: 8pt;   }
+																		              																		
+.titlebar			{ color: #ffffff;	font-size: 12pt;  font-weight: bold; 	padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-color: #222222;  background-image: url(/playstation/i/skins/psx3/bg_subjectbar.gif);  }
+.titlebar_text		{ color: #ffffff;	font-size: 12pt;  font-weight: bold;   }
+																		              																		
+.userbar			{ color: #cccccc;		font-size: 8pt; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #33342f;  background-image: url(/playstation/i/skins/psx3/bg_userbar.gif);  }
+.userbar_text		{ color: #cccccc;		font-size: 8pt;   }
+																		              																		
+.searchbar			{ color: #999999;	font-size: 8pt; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #212120;  background-image: url(/playstation/i/skins/psx3/bg_searchbar.gif);  }
+.searchbar_text		{ color: #999999;	font-size: 8pt; 	 text-decoration: underline;  }
+																		              																		
+.subjectbar			{ color: #FFFFFF;	font-size: 11pt;  font-weight: bold; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #222222;  background-image: url(/playstation/i/skins/psx3/bg_subjectbar.gif);  }
+.subjectbar_text	{ color: #FFFFFF;	font-size: 11pt; 	font-weight: bold;   }
+																																				 
+.tabbar				{ color: #ffffff;			font-size: 8pt;	padding-left: 0px; padding-right: 0px; padding-top: 3px; padding-bottom: 0px; background-color: #333333;  background-image: url(/playstation/i/skins/psx3/bg_tabbar.gif);  }
+.tabbar_text		{ color: #ffffff;			font-size: 8pt;	}
+
+
+.linear_paging_text 	{ color: #ffffff; background-color: #181818; }
+.linear_paging_text a	{ color: #ffffff; background-color: #181818; }
+
+
+
+.menubar_standalone { color: #FFFFFF;		 font-size: 12px; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px;  background-image: url(/playstation/i/skins/psx3/bg_menubar.gif);  background-color: #4e4e4e; }
+.menubar			{  background-image: url(/playstation/i/skins/psx3/bg_menubar.gif);  background-color: #4e4e4e; }
+.menubar_normal		{ background-color: #4e4e4e; }
+.menubar_highlight	{ background-color: #101010; }
+.menubar_selected	{ background-color: #ff0e0e; }
+.menubar_shadow		{ background-color: #525252; }
+.menubar_text		{ font-size: 12px; color: #FFFFFF; vertical-align: middle; }
+.menubar_text_dis	{ font-size: 12px; color: #888888; vertical-align: middle; }
+.clickable			{ cursor: pointer; }
+.disabled			{ cursor: not-allowed; }
+.dropdown_menu		{ position: absolute; }
+
+.cell_1				{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_2				{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_hi			{  background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_hi2			{  background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_sel			{ background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_small_1		{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_small_2		{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_small_hi		{  background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_small_hi2		{  background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_tiny			{ font-size: 7pt; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; }
+
+.admin_page			{  background-color: #222222; padding: 10px; }
+.info_box			{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding: 10px; border: 1px solid #41403e; background-repeat: repeat-x; }
+.cell				{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding: 10px; background-repeat: repeat-x; }
+.heading1			{ font-weight: bold; font-size: 11pt;	margin-bottom: 5px; }
+.heading2			{ font-weight: bold; font-size: 10pt;	margin-bottom: 5px; }
+.heading3			{ font-weight: bold; font-size: 9pt;			margin-bottom: 5px; }
+
+.title_huge			{ font-family: Tahoma, Arial, Helvetica; font-size: 18px; font-weight: bold; color: #ff0e0e; text-decoration: none; margin-bottom: 5px; }
+.title_big			{ font-weight: bold; font-size: 10pt; margin-bottom: 5px; }
+.title				{ font-weight: bold; font-size: 9pt; margin-bottom: 5px; }
+.title_small		{ font-weight: bold font-size: 8pt; margin-bottom: 5px; }
+.link				{ font-weight: bold; text-decoration: underline; }
+.input				{ color: #666666; background-color: #FFFFFF; font: 8pt Geneva,Arial,sans-serif; border-top: #999999 solid thin; border-bottom: #999999 solid thin; border-left: #999999 solid thin; border-right: #999999 solid thin; }
+.input_error		{ color: #666666; background-color: #FFFFFF; font: 8pt Geneva,Arial,sans-serif; border-top: #FF0000 solid thin; border-bottom: #FF0000 solid thin; border-left: #FF0000 solid thin; border-right: #FF0000 solid thin; }
+.choicebox			{ }
+.choicebox_error	{ border: solid thin #FF0000; }
+.button				{ color: #cccccc; background-color: #2a2a2a; font: bold 9pt Geneva,Arial,sans-serif; border: solid thin #cccccc; cursor: pointer; padding-left: 10px; padding-right: 10px; margin: 2px; }
+.help_text			{ font-size: 7pt; margin-top: 5px; margin-bottom: 5px; }
+.error_text			{ color: #FF0000; font-weight: bold; font-size: 8pt; margin-top: 5px; margin-bottom: 5px; }
+
+
+.msg_user_cell		{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 10px; padding-bottom: 10px; background-repeat: repeat-x; }
+.msg_date_cell		{ background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 15px; background-repeat: repeat-x; }
+.msg_text_cell		{ font-size: 9pt;  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 15px; padding-bottom: 15px; background-repeat: repeat-x; }
+.msg_text_cell a	{ text-decoration: underline; }
+.msg_rating_cell	{ font-size: 9pt; background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 12px; text-align: right; }
+.msg_source_code    { display:block; border:1px solid black; padding:10px; }
+
+
+.subj_read			{ font-size: 9pt; color: #ff0e0e;	  }
+.subj_unread		{ font-size: 9pt; color: #ff0e0e;  font-weight: bold;   }
+.date_text			{ color: #cccccc;   }
+.time_text			{ color: #cccccc;   }
+.count_text			{ color: #cccccc;   }
+.count_new_text		{ color: #cccccc;   }
+.auth_text			{ font-size: 9pt; color: #d3d3d1;   }
+
+.list_text			{ color: #ff0e0e;	font-weight: bold; font-size: 10pt;  }
+-->
+</style>
+
+
+
+		
+	<link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40583" />
+		
+
+
+	<script language="javascript">
+	var img_thread_collapse = "/playstation/i/skins/psx3/button_thread_collapse.gif";
+	var img_thread_expand = "/playstation/i/skins/psx3/button_thread_expand.gif";
+	</script>
+
+	<script language="javascript" src="/playstation/js_17648.js" type="text/javascript"></script>
+
+	<title>
+	    The Ultimate Jak 3 FAQ *MAJOR 56K WARNING* - Jak II - 
+		PlayStation.com Forums
+	</title>
+	
+	
+
+
+
+
+
+	<style>
+		.subjectbar {
+			background-repeat: no-repeat;
+			background-position: top right;
+			background-color: #201f1d;
+		}
+		
+		.titlebar {
+			background-repeat: no-repeat;
+			background-position: top right;
+			background-color: #201f1d;
+		}
+		
+		.headingbar {
+			background-repeat: no-repeat;
+			background-position: top right;
+			background-color: #201f1d;
+		}
+		
+		.heading2 {
+			color: #999999;
+		}
+		
+		.heading1 {
+			color: #999999;
+		}
+		
+		.msg_user_cell {  
+			
+			background-color: #3e3e3e;
+		}
+		
+		.msg_text_cell {  
+			
+			background-color: #181818;
+			background-image: url(); 
+			
+		}
+		.msg_rating_cell {
+			background-color: #181818;
+			background-image: url();
+		}
+		
+		.msg_date_cell {
+			background-color: #3e3e3e;
+		}
+		
+		.cell_hi { 
+			background-image: url(); 
+			background-color:#333333;
+			
+		}
+		.cell_small_hi { 
+			background-image: url(); 
+			background-color:#333333;
+			
+		}
+		.cell_1				
+		{ background-image: url();  }
+		
+		.cell_2				
+		{background-image: url(); }
+		
+		.cell_small_1				
+		{ background-image: url();  }
+		
+		.cell_small_2				
+		{background-image: url(); }
+		
+		
+	</style>
+	
+	
+	<style>
+	#sp-messageboard-contain {
+		background-color:#2b2b2b;
+	}
+	</style>
+	
+
+<script language="javascript">
+function user_id() {
+	return -1;
+}
+function user_login() {
+	return "Anonymous";
+}
+</script>
+</head>
+
+<body bgcolor="#181818" text="#999999" link="#ff0e0e" vlink="#cc0000" alink="#cc0000" 
+	
+	id=>
+	<a href="#content" title="Skip Navigation and Proceed to Main Content"></a>
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+<div id="contain-msgboard" style="background: #fff none; border: none;">
+	<div style="margin: 0; padding: 0;"><iframe src="http://www.us.playstation.com/iframe/BoardsHeader.aspx" scrolling="no" frameborder="0" height="137" width="100%"></iframe></div>
+<!-- leave this comment in, ie produces an unexplainable left padding without it -->
+
+<div id="sp-messageboard-contain" style="margin: 0; padding-right: 13; padding-left: 13;">
+   <!-- start page body content -->
+
+
+		
+
+
+
+
+
+		
+	
+
+
+
+
+			<table cellpadding=0 cellspacing=1 border=0 class="main_table" id="main_table" 
+			
+			width="100%" style="width: 100%;">
+			
+	
+		
+
+
+
+
+
+
+
+
+	
+<tr><td colspan=1 class="titlebar">
+	<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<form name="dropdown">
+			<tr>
+				
+				<td class="titlebar_text">
+					
+						<a href="/playstation/board?board.id=jak2" class="titlebar_text" onMouseOver='self.status="Up One Level";return true;'>Jak II</a>
+						
+				</td>
+				
+				<td class="titlebar_text" align=right>
+					
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<select name="board" id="lidropdown" class="input" style="width: 250px" onchange="javascript:go(document.forms.dropdown.board.options[document.forms.dropdown.board.selectedIndex].value, parent)">
+		
+	<option value="">Go To....</option>
+	<option value="/playstation/">PlayStation.com Forums</option>
+	
+	
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=default:">== Default Category ==
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=announcements">== Announcements ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=announcements">Forum Information & Announcements
+			
+			<option value="/playstation/board?board.id=siteannouncements">PlayStation.com Site News
+			
+			<option value="/playstation/board?board.id=transcripts">PlayStation.com Chats and Events
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=e3expo07">== E3 Expo 2007 ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=e3expo07">E3 Expo 2007
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=ps3">== PLAYSTATION®3 ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=ps3">PLAYSTATION®3 General
+			
+			<option value="/playstation/board?board.id=psnetwork">PLAYSTATION® Network
+			
+			<option value="/playstation/board?board.id=ps3home">PLAYSTATION®3 Home
+			
+			<option value="/playstation/board?board.id=ps3dlgames">PLAYSTATION®3 Downloadable Games
+			
+			<option value="/playstation/board?board.id=ps3media">PLAYSTATION®3 Media
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=psp">== PSP&trade; (PlayStation&#174; Portable) ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=psp">PSP&trade; General
+			
+			<option value="/playstation/board?board.id=pspgames">PSP&trade; Games
+			
+			<option value="/playstation/board?board.id=pspmedia">PSP&trade; Media
+			
+			<option value="/playstation/board?board.id=pspnet">PSP&trade; Networking
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=mvp">== MVP Boards ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=mvpgeneral">MVP General Discussion
+			
+			<option value="/playstation/board?board.id=reviews">MVP Game Reviews
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=general">== General Discussion ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=pslounge">PlayStation Lounge
+			
+			<option value="/playstation/board?board.id=psxunderground">PlayStation Underground
+			
+			<option value="/playstation/board?board.id=creations">PlayStation Creations
+			
+			<option value="/playstation/board?board.id=psx2">PlayStation 2
+			
+			<option value="/playstation/board?board.id=psxgeneral">PS One
+			
+			<option value="/playstation/board?board.id=movies">PlayStation Theater
+			
+			<option value="/playstation/board?board.id=trivia">PlayStation Forum Contests
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=actionadventure">== Action & Adventure ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=actionadventure">Action/Adventure General
+			
+			<option value="/playstation/board?board.id=dmc">Devil May Cry Series
+			
+			<option value="/playstation/board?board.id=godofwar">God of War (PS2)
+			
+			<option value="/playstation/board?board.id=godofwar2">God of War 2 (PS2)
+			
+			<option value="/playstation/board?board.id=gowco">God of War: Chains of Olympus (PSP™)
+			
+			<option value="/playstation/board?board.id=gta">Grand Theft Auto Series
+			
+			<option value="/playstation/board?board.id=heavenlysword">Heavenly Sword (PS3)
+			
+			<option value="/playstation/board?board.id=jak3">Jak and Daxter Series
+			
+			<option value="/playstation/board?board.id=lair">Lair (PS3)
+			
+			<option value="/playstation/board?board.id=locoroco">LocoRoco (PSP™)
+			
+			<option value="/playstation/board?board.id=mgs">Metal Gear Solid Series
+			
+			<option value="/playstation/board?board.id=monster_hunter">Monster Hunter Series
+			
+			<option value="/playstation/board?board.id=ninjagaidensigma">Ninja Gaiden Sigma
+			
+			<option value="/playstation/board?board.id=rcsizematters">Ratchet and Clank Series
+			
+			<option value="/playstation/board?board.id=reo">Resident Evil Series
+			
+			<option value="/playstation/board?board.id=shadowofcolossus">Shadow of the Colossus (PS2)
+			
+			<option value="/playstation/board?board.id=sly3">Sly Series
+			
+			<option value="/playstation/board?board.id=splintercell">Splinter Cell Series
+			
+			<option value="/playstation/board?board.id=syphonfilter">Syphon Filter Series
+			
+			<option value="/playstation/board?board.id=uncharteddf">Uncharted: Drake's Fortune™ (PS3)
+			
+			<option value="/playstation/board?board.id=warhawk">Warhawk (PS3)
+			
+			<option value="/playstation/board?board.id=horror">Survival Horror Genre
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=fighting">== Fighting ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=fighting">Fighting General
+			
+			<option value="/playstation/board?board.id=fightnight">Fight Night Round 3 (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=kz">== Killzone ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=killzone">Killzone (PS2)
+			
+			<option value="/playstation/board?board.id=killzoneliberation">Killzone: Liberation (PSP™)
+			
+			<option value="/playstation/board?board.id=killzone2">Killzone 2 (PS3)
+			
+			<option value="/playstation/board?board.id=messhall">Killzone Mess Hall
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=music">== Music ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=music">Music General
+			
+			<option value="/playstation/board?board.id=ddr">Dance Dance Revolution
+			
+			<option value="/playstation/board?board.id=guitarhero">Guitar Hero
+			
+			<option value="/playstation/board?board.id=singstar">SingStar
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=racing">== Racing ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=racing">Racing General
+			
+			<option value="/playstation/board?board.id=atvoffroadfury4">ATV Offroad Fury® 4 (PS2)
+			
+			<option value="/playstation/board?board.id=atvoffroadpro">ATV Offroad Fury® Pro (PSP™)
+			
+			<option value="/playstation/board?board.id=granturismo">Gran Turismo Series
+			
+			<option value="/playstation/board?board.id=motorstorm">MotorStorm (PS3)
+			
+			<option value="/playstation/board?board.id=nfscarbon">Need For Speed Carbon (PS3)
+			
+			<option value="/playstation/board?board.id=ridgeracer">Ridge Racer 7 (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=rpg">== Role Playing ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=rpg">Role Playing General
+			
+			<option value="/playstation/board?board.id=finalfantasy">Final Fantasy Series
+			
+			<option value="/playstation/board?board.id=ffxi">FINAL FANTASY XI (PS2)
+			
+			<option value="/playstation/board?board.id=jeannedarc">Jeanne D'Arc (PSP™)
+			
+			<option value="/playstation/board?board.id=kingdomhearts">Kingdom Hearts Series
+			
+			<option value="/playstation/board?board.id=oblivion">The Elder Scrolls IV: Oblivion (PS3)
+			
+			<option value="/playstation/board?board.id=anime">Anime Discussion
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=shooter">== Shooter ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=shooter">Shooter General
+			
+			<option value="/playstation/board?board.id=battlefield">Battlefield 2: Modern Combat (PS2)
+			
+			<option value="/playstation/board?board.id=callofduty3">Call of Duty 3 (PS3)
+			
+			<option value="/playstation/board?board.id=fear">F.E.A.R. (PS3)
+			
+			<option value="/playstation/board?board.id=moh">Medal of Honor Series
+			
+			<option value="/playstation/board?board.id=resistance">Resistance:  Fall of Man (PS3)
+			
+			<option value="/playstation/board?board.id=battlefront">Star Wars: Battlefront Series
+			
+			<option value="/playstation/board?board.id=rb6vegas">Tom Clancy's Rainbow Six Vegas (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=socom">== Socom: US Navy Seals ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=confrontation">SOCOM Confrontation (PS3)
+			
+			<option value="/playstation/board?board.id=socom3">SOCOM 3: US Navy Seals (PS2)
+			
+			<option value="/playstation/board?board.id=socomftb">SOCOM U.S. Navy SEALs Fireteam Bravo (PSP™)
+			
+			<option value="/playstation/board?board.id=socomftb2">SOCOM U.S. Navy SEALs Fireteam Bravo 2 (PSP™)
+			
+			<option value="/playstation/board?board.id=socomca">SOCOM U.S. Navy SEALs Combined Assault (PS2)
+			
+			<option value="/playstation/board?board.id=socomclans">Socom Clans & Games
+			
+			<option value="/playstation/board?board.id=barracks">SOCOM Barracks
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=sports">== Sports ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=sports">Sports General
+			
+			<option value="/playstation/board?board.id=madden">Madden Series
+			
+			<option value="/playstation/board?board.id=mlb2007">MLB 07 The Show™ (PS2, PSP™, PS3)
+			
+			<option value="/playstation/board?board.id=nba2007">NBA 2007 (PS3)
+			
+			<option value="/playstation/board?board.id=project8">Tony Hawk Project 8 (PS3)
+			
+			<option value="/playstation/board?board.id=tonyhawk">Tony Hawk Series
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=offtopic">== Off-Topic ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=offtopic">Off-Topic Discussion
+			
+			<option value="/playstation/board?board.id=support">Forum Support
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=archives">== Message Archives ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=automodellista">Auto Modellista
+			
+			<option value="/playstation/board?board.id=con">Champions of Norrath
+			
+			<option value="/playstation/board?board.id=thecon">The Con (PSP™ system)
+			
+			<option value="/playstation/board?board.id=daxter">Daxter™ (PSP™ system)
+			
+			<option value="/playstation/board?board.id=driv3r">DRIV3R
+			
+			<option value="/playstation/board?board.id=e3expo2k6">E&sup3; Expo 2006
+			
+			<option value="/playstation/board?board.id=e3expo">Electronic Entertainment Expo
+			
+			<option value="/playstation/board?board.id=e3">Electronic Entertainment Expo
+			
+			<option value="/playstation/board?board.id=eqoa">EverQuest: Online Adventures
+			
+			<option value="/playstation/board?board.id=flightsim">Flight Sim
+			
+			<option value="/playstation/board?board.id=tgs2006">From TGS 2006!
+			
+			<option value="/playstation/board?board.id=genji">Genji: Dawn of the Samurai
+			
+			<option value="/playstation/board?board.id=gretzky2006">Gretzky NHL 2006
+			
+			<option value="/playstation/board?board.id=hotshots">Hot Shots Golf Fore!
+			
+			<option value="/playstation/board?board.id=jakanddaxter">Jak and Daxter: The Precursor Legacy
+			
+			<option value="/playstation/board?board.id=jak2">Jak II
+			
+			<option value="/playstation/board?board.id=jakx">Jak X: Combat Racing
+			
+			<option value="/playstation/board?board.id=risetohonor">Jet Li - Rise to Honor
+			
+			<option value="/playstation/board?board.id=mercenaries">Mercenaries
+			
+			<option value="/playstation/board?board.id=mc2">Midnight Club 2
+			
+			<option value="/playstation/board?board.id=mlb06">MLB '06: The Show
+			
+			<option value="/playstation/board?board.id=nfs">Need for Speed: Underground
+			
+			<option value="/playstation/board?board.id=neopets">Neopets: The Darkest Faerie
+			
+			<option value="/playstation/board?board.id=superbowl">PlayStation Game Before the Game
+			
+			<option value="/playstation/board?board.id=eyetoy">PlayStation EyeToy
+			
+			<option value="/playstation/board?board.id=hdd">PlayStation 2 HDD
+			
+			<option value="/playstation/board?board.id=ps2na">PlayStation 2 Network Adaptor
+			
+			<option value="/playstation/board?board.id=ps3daily">PLAYSTATION®3 Daily Report
+			
+			<option value="/playstation/board?board.id=princeofpersia">Prince of Persia: Two Thrones
+			
+			<option value="/playstation/board?board.id=pursuitforce">Pursuit Force
+			
+			<option value="/playstation/board?board.id=puzzlestrat">Puzzle/Strategy
+			
+			<option value="/playstation/board?board.id=rcarsenal">Ratchet and Clank : Up Your Arsenal
+			
+			<option value="/playstation/board?board.id=ratchetclank2">Ratchet & Clank 2: Going Commando
+			
+			<option value="/playstation/board?board.id=ratchetdeadlocked">Ratchet: Deadlocked
+			
+			<option value="/playstation/board?board.id=rougegalaxy">Rogue Galaxy
+			
+			<option value="/playstation/board?board.id=siren">Siren
+			
+			<option value="/playstation/board?board.id=socom">SOCOM: US Navy Seals
+			
+			<option value="/playstation/board?board.id=socom2">SOCOM II: US Navy Seals
+			
+			<option value="/playstation/board?board.id=darkmirror">Syphon Filter: Dark Mirror
+			
+			<option value="/playstation/board?board.id=touristtrophy">Tourist Trophy
+			
+			<option value="/playstation/board?board.id=tribes">Tribes: Aerial Assault
+			
+			<option value="/playstation/board?board.id=tmbo">Twisted Metal Black: Online
+			
+			<option value="/playstation/board?board.id=monsters">War of the Monsters
+			
+	</select>
+	
+
+						
+				</td>
+			</tr>
+		</form>
+	</table>
+</td></tr>
+
+	
+		
+		
+
+
+
+
+
+
+
+
+
+		<tr><td colspan=1 class="userbar">
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<!--  show user bar -->
+
+		
+				<td class="userbar_text" width="100%">
+				<a href='https://secureus.playstation.com/registration/SignIn.aspx?signup&url=http%3A%2F%2Fboardsus.playstation.com%2Fplaystation%2Fboard%2Fmessage%3Fboard.id%3Djak2%26thread.id%3D40583%26page%3D1' class="userbar_text">Register</a> &nbsp;&middot;&nbsp; 
+				<a href='https://secureus.playstation.com/registration/mb_signin.asp?url=http%3A%2F%2Fboardsus.playstation.com%2Fplaystation%2Fboard%2Fmessage%3Fboard.id%3Djak2%26thread.id%3D40583%26page%3D1' class="userbar_text">Sign In</a>
+				&nbsp;&middot;&nbsp; 
+				<a href='/playstation/help_faq' class="userbar_text">Help</a>
+				
+				</td>
+			
+			<td class="userbar_text" align=right><img src="/i/p.gif" width=1 height=15 alt=""><br></td>
+			
+		</tr>
+		</table>
+		</td></tr>
+		
+		
+		
+
+
+
+
+
+
+			<tr><td colspan=1 class="navbar">            
+			
+					<a href='/playstation/' class="navbar_link">PlayStation.com Forums</a> <span class="navbar_sep">:</span> 
+					
+					<a href='/playstation?category.id=archives' class="navbar_link">Message Archives</a> <span class="navbar_sep">:</span> 
+					
+					<a href='/playstation/board?board.id=jak2' class="navbar_link">Jak II</a> <span class="navbar_sep">:</span> 
+					
+					<span class="navbar_text">The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*</span>
+					
+			</td></tr>
+			
+		
+<a name="content"></a>
+
+		
+	
+
+				
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<tr><td colspan=1 class="menubar">
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr> 
+		<td> 
+			
+
+
+
+
+
+
+	<table cellpadding=0 cellspacing=0 border=0 class=menubar>
+	<tr class=disabled>
+		<td height=28>&nbsp;&nbsp;</td>
+	
+		<td><img src='/playstation/i/skins/psx3/button_reply.gif' border=0 alt='Reply' title='Reply'></td>
+		<td>&nbsp;&nbsp;</td>
+		
+		<td nowrap><span class=menubar_text_dis>Reply</span></td>
+		<td>&nbsp;&nbsp;</td>
+		
+	</tr>
+	</table> 
+		</td> 
+		<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td>
+		
+			<td>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+			<table cellpadding=0 cellspacing=0 border=0 class=menubar id="message_options_table" 
+			
+				onClick="showLiMenu(this,'message_options','',true);" 
+				onDblClick="showLiMenu(this,'message_options','',true);" 
+				onMouseOver="this.className='menubar_selected';"
+				onMouseOut="this.className='menubar';"
+				
+			>
+			<tr class=clickable>
+				<td height=28>&nbsp;&nbsp;</td>
+				<td nowrap><span class=menubar_text>Message Options</span></td>
+				<td>&nbsp;&nbsp;</td>
+				<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Message Options' title='Message Options'></td>
+				<td>&nbsp;&nbsp;</td></tr>
+			</table>
+			
+	
+
+
+
+
+
+
+
+
+			<div id="message_options" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Thread as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Thread as Read</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Float this Thread to the Top</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Thread to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Thread to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+				<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/board?board.id=jak2');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40583&page=1&format=page');"><span class=menubar_text>Printer Friendly Page</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div></td> 
+
+	<td width="100%">&nbsp;</td>
+	<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td><a href="javascript:go('/playstation/board?board.id=jak2&page_of_message_id=40583');"><img src='/playstation/i/skins/psx3/button_message_listing.gif' border=0 alt='Message Listing' title='Message Listing'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td nowrap><a href="javascript:go('/playstation/board?board.id=jak2&page_of_message_id=40583');"><span class=menubar_text>Message Listing</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td>
+	<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td> 
+			<td>
+
+
+
+
+
+
+	<table cellpadding=0 cellspacing=0 border=0 class=menubar>
+	<tr class=disabled>
+		<td height=28>&nbsp;&nbsp;</td>
+	
+		<td><img src='/playstation/i/skins/psx3/button_previous_message_dis.gif' border=0 alt='Previous Thread' title='Previous Thread'></td>
+		<td>&nbsp;&nbsp;</td>
+		
+		<td nowrap><span class=menubar_text_dis>Previous Thread</span></td>
+		<td>&nbsp;&nbsp;</td>
+		
+	</tr>
+	</table></td> 
+		<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td> 
+			<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&thread.id=52828');"><span class=menubar_text>Next Thread</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td><a href="javascript:go('/playstation/board/message?board.id=jak2&thread.id=52828');"><img src='/playstation/i/skins/psx3/button_next_message.gif' border=0 alt='Next Thread' title='Next Thread'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td> 
+</tr>
+</table>
+</td></tr>
+
+		
+
+
+
+
+
+
+	<tr><td colspan=1>
+		<table cellpadding=3 cellspacing=0 border=0 width="100%">
+			<tr><td style="padding-left:10px;" class=linear_paging_text>Jump to Page: &nbsp;
+	
+			<span style="font-size: 11pt;"><b>1</b></span>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=2" class="menubar_text">2</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=3" class="menubar_text">3</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=4" class="menubar_text">4</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=5" class="menubar_text">5</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=6" class="menubar_text">6</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=7" class="menubar_text">7</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=8" class="menubar_text">8</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=9" class="menubar_text">9</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=14" class="menubar_text">&#187;</a>
+			
+	 	&nbsp;|&nbsp; <a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=2">Next Page</a>
+		
+				</td>
+			</tr>
+		</table>
+	</td></tr>		
+		
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40583"><td colspan=1>
+		<a name="M40583"></a>
+		<a name="U14613412"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+			&nbsp; <nobr><span style="font-size: 8pt;">[ Edited ]</span></nobr> 
+			
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40583_table" 
+		
+			onClick="setId('40583');showLiMenu(this,'io_bjak2m40583','right',false);" 
+			onDblClick="setId('40583');showLiMenu(this,'io_bjak2m40583','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1310011'  class="auth_text"  style="font-weight:bold;" >	
+<img src='/i/skins/playstation/ps-mvp.gif' border=0 alt='Bauer Power' title='Bauer Power'> <span style='color:#FF9900;font-weight:bold; '>Bergey</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Bauer Power<br>
+			
+				Posts: 10253<br>
+				
+				Registered: 09-02-2003
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1310011'>
+
+
+
+
+
+
+
+
+
+<img src="http://img.photobucket.com/albums/v175/Bergey/24Avatar.png" width="100" height="99" border="0" alt="Bergey" /></a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40583#M40583">1</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29524 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV></DIV>
+<DIV>alright, i decided to gather all the info i could find on jak 3, and thats a helluva lot of stuff. please contribute by sending me more info if new info comes along...... ne way, here it is for anybody who wants it.</DIV>
+<DIV><B><U><FONT color=#ff0000 size=6></FONT></U></B>&nbsp;</DIV>
+<DIV><B><U><FONT color=#ff0000 size=6>Jak 3 FAQ</FONT></U></B></DIV>
+<DIV><STRONG>By Bergey - Last Updated: July&nbsp;30,&nbsp;2004 1:16 AM EST</STRONG></DIV>
+<DIV><I><U><FONT size=2>
+<P>Jak 3</P></FONT></U></I>is the final game in the enthralling <I><U>Jak and Daxter</U> </I>trilogy. Created by <I>Naughty Dog Software</I> and published by <I>Sony Computer Entertainment</I>, <I><U>Jak 3</U></I> is sure to be a well recieved success. New gameplay elements mixed with beautiful graphics and a captivating story will keep gamers asking for more. This FAQ was made to give you all the information to find on <I><U>Jak 3</U></I>. 
+<P><FONT color=#ff0000 size=4><STRONG><U>General Info</U></STRONG></FONT></P>
+<P><FONT size=2><STRONG><U>Developer:</U></STRONG> Naughty Dog Software<STRONG><U> </U></STRONG></FONT></P>
+<P><FONT size=2><STRONG><U>Publisher:</U></STRONG> Sony Computer Entertainment<STRONG><U> </U></STRONG></FONT></P>
+<P><FONT size=2><STRONG><U>Genre:</U></STRONG> Platformer<STRONG><U> </U></STRONG></FONT></P>
+<P><FONT size=2><STRONG><U>Multiplayer:</U></STRONG> None; 1 Player<STRONG><U> </U></STRONG></FONT></P>
+<P><FONT size=2><STRONG><U>Target Release:</U></STRONG>&nbsp;November 2004</FONT></P>
+<P><FONT size=2><STRONG><FONT color=#ff0000><FONT size=4><U>Q &amp; A SECTION</U>:</FONT> </FONT>(Added July 22, 2004)</STRONG></FONT></P>
+<P><FONT color=#ff6600 size=2><STRONG>Q: Is it true? This is really the last Jak game Naughty Dog will make?</STRONG></FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>A:</FONT></STRONG> <FONT size=2>Yes...... and no. Now that I'm done confusing you, I will explain my answer. Jak 3 will conclude the Jak trilogy (oh really, did you think trilogies were made in sets of four? o_O ). However, Naughty Dog plans to create more Jak games with an unrelated storyline. Its kind of like how Splinter Cell Pandora Tomorrow is unrelated to Splinter Cell in story, but its still a Splinter Cell game.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: I need some advice. Should I get this or Ratchet and Clank: Up Your Arsenal?</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A: </FONT></STRONG>Simple answer. Get both. Insomniac and Naughty Dog are both great developers. If you like Jak 3, you'll like R&amp;C: UYA.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: Why is Jak 3 coming so soon? Is it shorter than Jak 2?</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A:</FONT></STRONG> No. Jak 3 is actually longer than Jak 2, however Naughty Dog has a larger staff this time and is working with the Naughty Dog Engine 2.0, which is an engine&nbsp;they had to make for Jak 2.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: Is there any online component or multiplayer for Jak 3?</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A:</FONT></STRONG> To be blunt, no. For both of them. Jak 3 will be a solely single player game. Although it would be nice if Naughty Dog would add online scoreboards for minigames (but they aren't.)</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: In what main ways is Jak 3 improved over Jak 2?</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A:</FONT></STRONG> The environment is 4-5 times larger than Haven City with much more open space rather than maze-like streets. JAk now has Light Jak powers, which are detailed below. Also, the story will most likely be more involving, considering that all the previous mysteries of the Jak storyline will be concluded. Also noted are improved gun upgrades and dune buggies.</FONT></P>
+<P><FONT color=#ff6600 size=2><STRONG>Q: What about weather and time?</STRONG></FONT></P>
+<P><FONT size=2><FONT color=#ff6600><STRONG>A:</STRONG> </FONT>Time will pass from day to night in realtime as in Jak 2, and there will be more weather effects, including improved rain, sandstorms, and heat blur.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: Who's back?</FONT></STRONG></P>
+<P><FONT size=2><FONT color=#ff6600><STRONG>A:</STRONG> </FONT>Nobody. Jak, Dax and their pals are all dead. OK, so you caught me joking. In reality, almost everybody who was alive at the end of Jak 2 will be back, including Torn, Samos, Ashelin, Kiera, Tess, and all the others.</FONT></P>
+<P><FONT size=2><FONT color=#ff6600><STRONG>Q:</STRONG> <STRONG>I saw a pic of some guy who looked like a robot Erol. Is that actually him?</STRONG></FONT></FONT></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A: </FONT></STRONG>Yes, he's back, cybernetically enhanced and cocky as ever.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: When does Jak 3 take place exactly?</FONT></STRONG></P>
+<P><FONT size=2><FONT color=#ff6600><STRONG>A:</STRONG> </FONT>Although the exact time is not known, it is presumed that Jak 3 takes place about a year after the end of Jak 2. </FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: I thought we were banished. Why are Jak and Daxter back in Haven City?</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A:</FONT></STRONG> Heh, Jak and Dax were indeed banished, but later in the game, they will break their way back within the city barriers. C'mon, its Jak we're talking about. No one can stop him from doing what <EM>he</EM> wants.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: Jak looks different, but i can't spot just what it is. Can you tell me?</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A:</FONT></STRONG> Sure. Jak, while it is unknown at what exact point he does, will cut his hair. His hair is slightly shorter than his original cut in Jak and Daxter, and he basically looks like a rockstar with spiky hair. Also, his outfit's sleeves were cut off, probably because the Wasteland is so hot. Also, Jak will earn armor as the game progresses.</FONT></P>
+<P><FONT size=2><FONT color=#ff6600><STRONG>Q:</STRONG> <STRONG>How will Jak survive the sandstorms?</STRONG></FONT></FONT></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A:</FONT></STRONG> Sandstorms won't necessarily kill you, but they will certainly slow you down. Jak pulls up his bandana and puts on his goggles, while he fights through the storm. I'm assuming that if you move against the wind, it will be damned hard to run.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: But I beat Kor! Those can't be metalheads!</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A:</FONT></STRONG> Hehe, wrong. The strongest metalheads survived, while the weaker ones, well, may they rest in peace.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: Can I hold light eco and dark eco at the same time?</FONT></STRONG></P>
+<P><FONT size=2><FONT color=#ff6600><STRONG>A:</STRONG> </FONT>I'm honestly not sure, but there will be a Light Jak vent, so I am assuming that light eco and dark eco may balance each other out. So, you use dark eco regularly, but your light eco is probably stored.</FONT></P>
+<P><FONT color=#ff6600 size=2><STRONG>Q: What exactly is Spargus?</STRONG></FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>A:</FONT></STRONG> <FONT size=2>Spargus is a city created and maintained by others, who like Jak, were banished to the wasteland. The Spargus citizens, however, are not to be mistaken for Wasteland Marauders, who are against you and Spargus. Each citizen of Spargus is different and many have their own unique dune buggy. Damus is the king of Spargus.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: Will other characters be playable besides Jak?</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A:</FONT></STRONG> Yes. Daxter will be playable again, in more unique experiences though. It won't just be one Crash-esque level by itself. Also, Sig will be controllable in a couple of Jak-Sig joint missions. However, based on all of the info released, Sig may very well betray you.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: What are those new guns Jak has?</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A: </FONT></STRONG>They aren't new guns. Each gun Jak had in Jak 2 will have two unique upgrades. With the max upgrades for each gun, look for Jak to be the ultimate killing machine. However, these upgrades DO eat up ammo.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=2>Q: Is Jak good or bad now? All this Light-Dark Jak stuff has me confused.</FONT></STRONG></P>
+<P><FONT size=2><STRONG><FONT color=#ff6600>A: </FONT></STRONG>Jak appears&nbsp;to be caught in the balance. I'm sure Jak will eventually come to his&nbsp;senses and risk his life for the lives of others, but in the bulk of Jak 3, he wishes the Haven citizens would die.&nbsp;He saved them all, and they threw him out. Naturally, his lust for revenge was only fueled by that.</FONT></P>
+<P><STRONG><FONT color=#ff6600 size=3>PM ME IF YOU&nbsp;WANT ANY&nbsp;OTHER QUESTIONS ANSWERED!</FONT></STRONG>&nbsp;</P><U>
+<P><FONT color=#ff0000 size=4><STRONG>Story so far...</STRONG></FONT></P></U><FONT size=2>
+<P>After the events of <I><U>Jak 2</U></I>, a battle rages between the Freedom League, Krimzon Guard and Metalheads in Haven City. Jak is blamed for the metalhead invasion of the city because of his association with Krew and Sig, who gave the Metalheads access to the&nbsp;city&nbsp;and is banished to the wasteland for life. Jak, Daxter, and their pal Pecker are presumably doomed. Eventually, though, they are found by fellow wasteland survivors. The "wastelanders" allow Jak into their self-established city called Spargus. As for the rest of the story, little is known, however we know Jak and Dax will eventually make their way back to what is left of Haven City.</P>
+<P><IMG src="http://www.playfrance.com/images/ps2/496364241/zoom/8337.jpg"></P>
+<P>&nbsp;</P></FONT><B><U>
+<P><FONT color=#ff0000 size=4>Confirmed Characters</FONT></P></U></B><FONT size=2><B><U>
+<P>Jak</P></U></B></FONT><FONT face=Arial size=2>
+<P><IMG src="http://ps2media.ign.com/ps2/image/article/520/520882/jak-3-20040603100335093.jpg" width=400></P>
+<P>Jak is basically the central character. Before the events of the last game, Jak was imprisoned and subsequenty tortured for two whole years. When Dax came to save him after two years, <I><U>Jak 2</U></I> begins. He sought revenge on the Baron and his forces. Along the way he met another force, the Metalheads. Throughout <I><U>Jak 2</U></I>, Jak battles the Metalheads and the Baron's forces until the fighting is brought to a halt. He is blamed for the Metalhead invasion of Haven City and is banished to the wasteland. Jak can punch and spin attack as before, as well as use guns.</P>
+<P><FONT color=#ff6600>TEXT IN ORANGE THANKS TO DOWNLINKII</FONT></P>
+<P><FONT color=#ff6600>Jak can now triple jump.</FONT></P><B><U>
+<P>Daxter (the furry one)</P></U></B>
+<P><IMG src="http://ps2media.ign.com/ps2/image/article/523/523386/jak-3-20040615011320169.jpg" width=400></P>
+<P>Daxter is quite the funny one. Ugly boy falls in pool of eco, ugly boy becomes a rodent (ok, so he's an ottsel), rodent becomes a classic smart-ass. Daxter is there for Jak through and through, and despite being a bit of a coward, he's proven himself a couple of times. Daxter's role in <I><U>Jak 2</U></I> isn't much worth noting, other than his love interests with Tess. Basically, everywhere Jak goes, Dax goes. However, Naughty Dog has confirmed that Daxter will play a bigger role in Jak 3. Not only will we get to play Dax in more scenarios, but there may be a solution to Daxter's predicament (being an ottsel).</P><B><U>
+<P>Pecker (on the left)</P></U></B>
+<P><IMG src="http://ps2media.ign.com/ps2/image/jak2_072203_17.jpg" width=400></P>
+<P>The obnoxious bird that once served Onin now follows Jak and Daxter into the Wasteland. He and Daxter tend to argue with each other and can generate either annoying or funny quarrels. Later in the game, Pecker joins with Damus and will stay in Spargus for the most part.</P><B><U>
+<P>Torn (in between the dynamic duo)</P></U></B>
+<P><IMG src="http://ps2media.ign.com/ps2/image/article/522/522963/jak-3-20040611054722371.jpg" width=400></P>
+<P>Torn is one of the few people Jak was able to trust in <I><U>Jak 2</U></I>. He was the leader of the Underground rebels who fought to remove Baron Praxis. He is shown in the first <I><U>Jak 3</U></I> trailer saving Jak, and is in an official screenshot on IGN, so I am sure he will appear in <I><U>Jak 3</U></I> as well. My guess is he will appear after Jak and Daxter gain access to Haven City.</P>
+<P><STRONG><U>Erol (pic thanks to Downlink II and Dax Attack)</U></STRONG></P>
+<P><STRONG><U><IMG src="http://img25.photobucket.com/albums/v75/TheUnknownGirl/Errol.bmp"></U></STRONG></P>
+<P>Erol's back, and by the looks of this picture, pissed as hell. Erol is suspected to be the KG's new leader, but only time will tell.</P>
+<P><STRONG><U>Sig</U></STRONG></P>
+<P><IMG src="http://ps2media.ign.com/ps2/image/jak2_072203_15.jpg" width=400></P>
+<P>In a recent trailer that debuted in mid-June, Sig was shown in a short scene in which he was going to attempt to kill Jak. This is known because he says "Lets finish this!" with a grin, and Jak and Daxter show a face full of disgust, presumable for Sig. So Sig will be in <I><U>Jak 3</U></I>, most likely as an opponent. However, some screenshots show him as an ally, so perhaps he will turn on us??? <img src='/i/smilies/16x16_smiley-wink.gif' width=16 height=16 border=0> Now, it is known that at some point in the game, you can control Sig as well as Jak in a joint mission between the two.</P><B><U>
+<P>Damus</P></U></B>
+<P><IMG src="http://www.playfrance.com/images/ps2/496364241/zoom/4216.jpg"></P>
+<P>I don't know much about Damus, but i am&nbsp;100% certain&nbsp;he is the King&nbsp;of the Wasteland city Spargus. He is also a strong and noble man.</P><B><U>
+<P>Wasteland Marauders</P></U></B>
+<P><IMG height=300 src="http://www.naughtydog.com/jak3/gallery/characters/image/marauder3-color.jpg"></P>
+<P>The Wastelanders are like Jak, banished from the city and forced to make a living in the wasteland. Though Marauders are like outcasts. They are outside of the city of Spargus.</P>
+<P>&nbsp;</P>
+<P><STRONG><U>Two confirmed Spargus Wastelanders, aside from Damus, are Jinx...:</U></STRONG></P>
+<P><IMG height=300 src="http://www.naughtydog.com/jak3/gallery/characters/image/jinx-sm.jpg"></P>
+<P>(note: Jinx is the same Jinx that you excorted theough the sewers for Krew in Jak 2)</P>
+<P><U><STRONG>and Kleever:</STRONG></U></P>
+<P><IMG height=300 src="http://www.naughtydog.com/jak3/gallery/characters/image/kleever.jpg"></P>
+<P>The wastelanders have made their own way of life. They basically live off the land, doing everything they can to survive. In addition, each wastelander has a unique dune buggy.</P><B><U>
+<P>Precursor Robot</P></U></B>
+<P><IMG height=300 src="http://www.naughtydog.com/jak3/gallery/characters/image/precursor_robot-prisim_g_22.jpg"></P>
+<P>Alright, I honestly don't know much about the Precursor Robot, and I'm not sure if there is supposed to be much known about him as of yet. If anyone has any more information, please pm me and I will add it right away.<FONT color=#cc00cc> According to gawl126, the Precursor Robot is actually a boss. It is activated by Veger as well.</FONT></P><B><U>
+<P>Seem</P></U></B>
+<P><IMG height=300 src="http://www.naughtydog.com/jak3/gallery/characters/image/seem.jpg"></P>
+<P>I believe Seem is some sort of priest or Precursor (or one of their descendants). Seem is also one of the few characters who i am unaware of their purpose. Once again, PM me if there is information about Seem that is missing. Either way, it is obvious that Jak will eventually cross paths with Seem. <FONT color=#cc00cc>According to gawl126, Seem is guarding an important object and Jak must complete a challenge to recieve it. So I guess she is kind of a guard dog lol.</FONT></P><B><U>
+<P>Veger</P></U></B>
+<P><IMG height=300 src="http://www.naughtydog.com/jak3/gallery/characters/image/veger-sm.jpg"></P>
+<P>Veger is a high ranking official from Haven City and is present when Jak is officially banished to the Wasteland. He seems to show no remorse in his actions and I presume you will somehow face off with Veger during the game. Veger has now been confirmed to be the Freedom League leader. His interest to rid the world of darkness is sure to backfire, as Jak is a boiling pot of dark eco.</P>
+<P><STRONG><U>Ashelin (on left)</U></STRONG></P>
+<P><IMG height=294 src="http://ps2media.ign.com/ps2/image/article/520/520882/jak-3-20040603100335765.jpg" width=224></P>
+<P>Ashelin is one of Jak's friends from <EM>Jak 2</EM>, and is present when Jak is banished to the wasteland. She gives Jak a beacon, that eventualy leads the Spargus Wastelanders to find him, and promises she will find a way for him to get back into the city, as long as he promises to stay alive.</P>
+<P><STRONG><U>Kiera</U></STRONG></P>
+<P><IMG height=661 src="http://ps2media.ign.com/ps2/image/jak2_072203_32.jpg" width=318></P>
+<P>Kiera was Jak's main love interest in past games and will be back for <EM>Jak 3</EM>.Perhaps she can repair your zoomers or dune buggies? Now that the city is destroyed I doubt she'll be helping you race. Hey, maybe Jak and Kiera will finally get that kiss for the series finale?</P>
+<P><STRONG><U>Samos (far right)</U></STRONG></P>
+<P><IMG height=230 src="http://img57.photobucket.com/albums/v175/Bergey/07.jpg" width=243></P>
+<P>Samos, the wise but stubborn old guy from Jak and Daxter, as well as Jak 2, is back.</P></FONT><B><U>
+<P><FONT color=#ff0000 size=4>Vehicles</FONT></P></U></B><FONT face=Arial size=2><B><U>
+<P>Dune Buggy</P></U></B>
+<P><IMG src="http://ps2media.ign.com/ps2/image/article/526/526163/jak-3-20040625025943609.jpg" width=400></P>
+<P>Every dune buggy you come across in this game will be unique, according to Naughty Dog. Each differs in such categories as appearance, armor, defense and arms, speed, and other categories. I assume they may also differ in handling and stability. While driving the dune buggy, players can manually aim at targets with mounted guns, which allows for more accurate shooting than auto-aiming. Dune buggies, unlike the hovercars in <I><U>Jak 2</U></I>, move along the ground and can be used to attack Metalheads. As shown in trailers, perhaps there are Dune Buggy demoltion derbies, where you ram into other Dune Buggies or avoid to get hit while getting to checkpoints. Also, there will be retrieval missions where you must escort people in your buggy. The dune buggy will be your main means of transportation in <I><U>Jak 3</U></I>.</P>
+<P><STRONG><U>Lizard (pic thanks to downlink)</U></STRONG></P>
+<P><IMG src="http://media.ign.com/thumb/869/869111/jak-3-20040624040826841_thumb.jpg"></P>
+<P>Jak can now ride lizards. They will, I am assuming, be slower than other vehicles like dune buggies, but I may be wrong.</P>
+<P><STRONG><U>Blastbot</U></STRONG></P>
+<P><IMG src="http://www.playfrance.com/images/ps2/496364241/zoom/2850.jpg"></P>
+<P>In Jak 2, there were a few times where you had to destroy Blastbots, which were walking bombs that self destructed if they got witihin the vicinity of an assigned target. In Jak 2, when one was destroyed, it self-destructed. If you pilot these in Jak 3, Get out quick if your ride is busted.</P><B><U>
+<P>Miscellaneous Vehicles</P></U></B>
+<P>Although I was unable to find screenshots, throughout trailers I have seen a some sort of flying vehicle that resembled the Hellcat Cruiser from <I><U>Jak 2</U></I> and one of the walking bombs (I am getting scratchy on the name from the previous game but it was in <I><U>Jak 2</U></I> as well. Hoverboards are also back with upgrades. <FONT color=#006699><FONT color=#006699>Also, the hoverboard has an added ability to turn around without a u-turn, and jump height is determined by length of time holding down the X button. (Thanks Jak_the_man!)</FONT>&nbsp;</FONT>There are also hints of a glider. Now, the complete list of vehicles is as follows: Hang Glider, Precursor Sled, Eco Tankers, Dune Buggies, Zoomers, Leapers, Jetboard, Hellcat Cruisers and BlastBots.</P>
+<P><STRONG><FONT color=#006699><U>"Hellcats Flyer" (My Nickname for it)</U> Thanks to Jak_the_man and </FONT><FONT color=#ff6600>Downlink</FONT></STRONG></P>
+<P><IMG src="http://www.thesigsite.com/TSS/sigs/store/airship2.jpg"><IMG height=301 src="http://ps2media.ign.com/ps2/image/article/526/526163/jak-3-20040624040827857.jpg" width=252></P></FONT><B><U>
+<P><FONT color=#ff0000 size=4>The Balance Between Light and Dark...</FONT></P></U></B><FONT size=2>
+<P>In <I><U><FONT face=Arial size=2>Jak 2</FONT></U></I>, Dark Jak powers were introduced as a result of Jak's Dark Eco torture at the hands of Baron Praxis. at the end of <I><U>Jak 2</U></I>, Jak is said to be granted the light that will balance out the dark. This was referring to Light and Dark Eco, and as expected, Jak can now become Light Jak as well. As Light Jak, you are said to be invincible for a short period of time. Also, if you turn light, you are supposed to be able to recover health at the expence of the length of time being Light Jak. Light Jak appears like an angel, really. He is glowing a pure blue and is supported by wings this size of Jak himself.</P>
+<P><IMG src="http://www.playfrance.com/images/ps2/496364241/zoom/4426.jpg"></P>
+<P>You all know of Dark Jak. He basically is the monster unleashed from inside of Jak. He has Dark Eco flowing all throughout him. Dark Jak has incredible power and is surely a force to be reckoned with.<FONT color=#ff6600> </FONT></P>
+<P><IMG src="http://ps2media.ign.com/ps2/image/jakii_101003_3.jpg" width=400></P>
+<P>I am suspecting that you must balance your Light and Dark Eco. That means if you collect light eco, you will lose dark points. If you collect dark eco, you will lose light points. Basically, this means you must be wise in choosing your path because hanging in the balance will lead you to neither Light or Dark Jak stages. Of course, this is just speculation, so this is not confirmed.</P>
+<P><FONT color=#ff6600>TEXT IN ORANGE THANKS TO <U>DOWNLINKII</U></FONT></P>
+<P><FONT color=#ff6600>Dark Jak can break through special walls.As Light Jak, in addition to the powers I listed above, Jak can fly and slow down time. Also, you are supposed&nbsp;to be able to go to a light eco vent, where you can store light eco for later use. This may prove against my theory above.</FONT></P></FONT><B>
+<P><FONT color=#ff0000 size=4><U>Weather/Time Cycle</U></FONT></P></B><FONT face=Arial size=2>
+<P>As was in Jak 2, day and night will constantly change on a regular basis. Play out a long mission and watch as the sun falls and the moon's glow shines on the Wasteland. Also, weather will play a role in Jak 3. Heat will distrot the air as it does in real life. As is in all deserts, wind will cause violent sandstorms. Jak can pull up his bandanna thats around his neck to cover his nose and mouth when these sandstorms hit. This leads me to speculation. If such dramatic effects such as sandstorms will be used, will Naughty Dog decide to improve upon&nbsp;rain and other forms of weather? It has not been confirmed, but I believe there is a chance we may see that rain effects and fog effects may be increased.</P>
+<P>&nbsp;</P></FONT><I>
+<P><FONT color=#ff0000 size=4><U><STRONG>New </STRONG></U></FONT></P></I><FONT color=#ff0000 size=4><U><STRONG>Enemies</STRONG></U></FONT><FONT face=Arial size=2> 
+<P>Naturally, by the change of environment, there will be new enemies who Jak must face. By looking through Naughty Dog's released concept art, I can conclude they are adding or have planned to add:</P>
+<P>*Note- KG stands for a Krimzon Guard enemy and MH stands for Metalhead.</P><B><U>
+<P>Bomb Bot</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/bomb_bot.jpg"></P><B><U>
+<P>Centipede</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/centipede.jpg"></P><B><U>
+<P>Frog</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/frog.jpg"></P><B><U>
+<P>Gekko</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/gekko.jpg"></P><B><U>
+<P>Kanga Lizard</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/kanga_lizard.jpg"></P><B><U>
+<P>KG Robot Quadruped (second pic thanks to downlink)</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/kg_robot_quadruped.jpg"></P>
+<P><IMG height=313 src="http://ps2media.ign.com/ps2/image/article/526/526163/jak-3-20040624040826279.jpg" width=357></P><B><U>
+<P>KG Robot Pouncer</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/kg_robot_pouncer.jpg"></P><B><U>
+<P>MH Manta</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/manta.jpg"></P><B><U>
+<P>MH Bat</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/mh_bat.jpg"></P><B><U>
+<P>MH Dino</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/mh_dino.jpg"></P><B><U>
+<P>MH Needle Fish</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/mh_needle_fish.jpg"></P><B><U>
+<P>Rat</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/rat.jpg"></P><B><U>
+<P>Sawfish</P></U></B>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/sawfish.jpg"></P></FONT><B><U><FONT face=Arial size=2>
+<P>Wasteland Creature</P></FONT></U></B><FONT face=Arial size=2>
+<P><IMG src="http://www.naughtydog.com/jak3/gallery/enemies/thumb/wasteland_creature.jpg"></P>
+<P>&nbsp;</P></FONT><B><U>
+<P><FONT color=#ff0000 size=4>Weapons</FONT></P></U></B><FONT face=Arial size=2>
+<P>So far, all the guns from <I><U>Jak 2</U></I> will be back. Naughty Dog is leading us to believe these will be the only guns once again, but now they have upgrades.</P></FONT><B><U><FONT face=Arial size=2>
+<P>Scatter Gun:</P></FONT></U></B>
+<P><IMG src="http://ps2media.ign.com/ps2/image/article/526/526163/jak-3-20040625025945343.jpg" width=400></P>
+<P>The Scatter gun is like a shotgun. It has a wide cone of fire and can damage many enemies, but only at short range. The upgrade seems to be the ability to charge the gun for a more powerful and deadly shot. In more detail, this charged shot is aimed at the floor. All enemies within a certain radius, which is larger than that of a normal scatter shot, will be affected. Aiming with the Scatter Gun is not really required.<FONT color=#ff6600> ORANGE TEXT THANKS TO DOWNLINK - the second upgrade is a scatter grenade launcher</FONT></P><B><U>
+<P>Blaster Gun:</P></U></B>
+<P><IMG src="http://ps2media.ign.com/ps2/image/article/526/526163/jak-3-20040624040828904.jpg" width=400></P>
+<P>The blaster is a non-automatic rifle. It shoots powerful bolts but with a fairly slow rate of fire. Also, aiming with this gun is very important because of its single-shot firing and small cone of fire. I am not aware of the upgrade for the blaster gun. <FONT color=#ff6600>ORNGE TEXT THANKS TO DOWNLINK - first upgrade-ricocheting energy bolts, so they can bounce off of walls. Second upgrade - shoots out a hover disk that attacks enemies (questionable to me, i'll leave it in just in case)</FONT></P><B><U>
+<P>Vulcan Fury (picture from Jak 2):</P></U></B>
+<P><IMG height=340 src="http://www.geocities.com/jak3online/04.jpg" width=347></P>
+<P>The vulcan fury is basically a machine gun. It has an incredibly high rate of fire and is automatic, as opposed to the slower shooting, non automatic Blaster. The vulcan Fury is hard to aim sometimes, but it can take out enemies very quickly. The main drawback is that ammo is depleted rather quickly when you get into a jam. In Jak 3, you can upgrade the Vulcan Fury to home in on targets. This is the Ghostbuster (?) upgrade. The extent of how far it can home in on has not been released, but I assume the average dodging of bullets might not work anymore. Aiming is semi-important with the Vulcan Fury, as there is a high rate of fire but a limited cone of fire.</P><B><U>
+<P>Peacemaker:</P></U></B>
+<P><IMG src="http://ps2media.ign.com/ps2/image/article/523/523386/jak-3-20040615011320857.jpg" width=400></P>
+<P>The Peacemaker uses charged up energy to unleash hell upon enemies. It is immensely powerful but slow and takes considerable time to reload. I am unaware of the Peacemaker's upgrades as of now. Aiming your shot is not very important, because it will home in a little on your enemies, but you can't get too careless. Also, enemy selection with this gun is key, because ammo is very scarce.</P>
+<P><FONT color=#ff0000 size=4><STRONG><U>Armor</U></STRONG></FONT></P>
+<P>It appears Jak will eventually gain armor, which will be used to his advantage. This is shown by these two images:</P>
+<P><STRONG><U>Jak without armor/ Wastelander Jak:</U></STRONG></P>
+<P><IMG height=602 src="http://www.naughtydog.com/jak3/gallery/characters/image/Jak3_wastelander.jpg" width=325></P>
+<P><STRONG><U>Jak with Armor:</U></STRONG></P>
+<P><IMG height=485 src="http://www.naughtydog.com/jak3/gallery/characters/image/Jak3_armor.jpg" width=196><A href="http://www.naughtydog.com/jak3/gallery/characters/image/Jak3_armor.jpg" target=_blank></A></P>
+<P><FONT color=#339900>Once Jak recieves his armor from Kleever, his health will increase. He will&nbsp;gradually recieve pieces of armor,&nbsp;kind of like upgrades.) (Bergey says: Could this be a hint at much harder enemies in the end of the game? There <EM>must</EM>&nbsp;be a reason to double your health......) (Thanks to rewster and gawl)</FONT></P>
+<P><STRONG><FONT color=#ff0000 size=4><U>Links</U></FONT></STRONG></P>
+<P><STRONG><U><FONT size=2>Videos:</FONT></U></STRONG></P>
+<P><FONT face="Times New Roman" color=#000000 size=3><A href="http://media.ps2.ign.com/media/626/626995/vids_1.html" target=_blank>http://media.ps2.ign.com/media/626/626995/vids_1.html</A></FONT></P>
+<P></P>
+<P><FONT face="Times New Roman" color=#000000 size=3>
+<P><A href="http://www.gamespot.com/ps2/action/jakanddaxteriii/media.html" target=_blank>http://www.gamespot.com/ps2/action/jakanddaxteriii/media.html</A></P></FONT>
+<P></P>
+<P></P>
+<P></P>
+<P><FONT face="Times New Roman" color=#000000 size=3>
+<P><A href="http://www.gametrailers.com/" target=_blank>http://www.gametrailers.com</A></P><B><U>
+<P></P>
+<P><FONT face="Times New Roman" color=#000000 size=3></FONT></P></U></B></FONT>
+<P></P>
+<P><STRONG><U>Screenshots:</U></STRONG></P><FONT face="Times New Roman" color=#000000 size=3>
+<P></P>
+<P><FONT face="Times New Roman" color=#000000 size=3>
+<P><A href="http://media.ps2.gamespy.com/media/626/626995/imgs_1.html" target=_blank>http://media.ps2.gamespy.com/media/626/626995/imgs_1.html</A></P></FONT>
+<P></P>
+<P></P>
+<P></P>
+<P><FONT face="Times New Roman" color=#000000 size=3>
+<P><A href="http://media.ps2.ign.com/media/626/626995/imgs_1.html" target=_blank>http://media.ps2.ign.com/media/626/626995/imgs_1.html</A></P></FONT>
+<P></P>
+<P></P>
+<P></P>
+<P><FONT face="Times New Roman" color=#000000 size=3>
+<P><A href="http://www.gamespot.com/ps2/action/jakanddaxteriii/screenindex.html" target=_blank>http://www.gamespot.com/ps2/action/jakanddaxteriii/screenindex.ht<BR>ml</A></P></FONT>
+<P></P>
+<P></P>
+<P></P>
+<P><SPAN><FONT color=#000000>
+<P><A href="http://www.playfrance.com/images/ps2/496364241/zoom/" target=_blank>http://www.playfrance.com/images/ps2/496364241/zoom/</A></P></FONT></SPAN>
+<P></P>
+<P></P>
+<P></P>
+<P><STRONG><FONT color=#ff0000 size=4></FONT></STRONG>&nbsp;</P><B><U>
+<P></P></U></B><FONT face=Arial size=2>
+<P><A href="http://www.playfrance.com/images/ps2/496364241/zoom/" target=_blank></A></P></FONT></FONT><STRONG><FONT size=2><U>Special Thanks to... </U></FONT></STRONG>
+<P></P>
+<P><STRONG><FONT size=2>DownlinkII, you provided a small amount of info, including a few powers of dark and light jak, as well as the triple jump.</FONT></STRONG></P>
+<P><STRONG><FONT size=2>Jak_the_man, you provided some good info and a nice image.</FONT></STRONG></P>
+<P><STRONG><FONT size=2>Rewster, good info on the armor, and thanks for the heads up...</FONT></STRONG></P>
+<P><STRONG><FONT size=2>gawl126,&nbsp;great info, accurate/interesting as hell...... good stuff.</FONT></STRONG></P><FONT face="Times New Roman" color=#000000 size=3><U>
+<P><FONT face=Arial color=#ff0000 size=4><STRONG>MORE TO COME!!!!!!!!!!!!!!!</STRONG></FONT></P>
+<P><FONT face=Arial color=#ff0000 size=4><STRONG>If anybody comes across new information, please PM me so I can add it. Any contributed work will be credited.</STRONG></FONT></P></U></FONT>
+<P></P></DIV>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-03-2004</SPAN><SPAN class=time_text>01:06 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-03-2004</SPAN><SPAN class=time_text>01:21 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-03-2004</SPAN><SPAN class=time_text>01:22 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-03-2004</SPAN><SPAN class=time_text>01:22 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-03-2004</SPAN><SPAN class=time_text>11:53 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-05-2004</SPAN><SPAN class=time_text>01:21 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-07-2004</SPAN><SPAN class=time_text>04:21 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-07-2004</SPAN><SPAN class=time_text>04:21 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-07-2004</SPAN><SPAN class=time_text>04:22 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-07-2004</SPAN><SPAN class=time_text>07:54 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-07-2004</SPAN><SPAN class=time_text>07:55 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-10-2004</SPAN><SPAN class=time_text>12:35 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-10-2004</SPAN><SPAN class=time_text>12:35 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-10-2004</SPAN><SPAN class=time_text>12:43 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-11-2004</SPAN><SPAN class=time_text>01:40 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-11-2004</SPAN><SPAN class=time_text>01:40 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-19-2004</SPAN><SPAN class=time_text>03:03 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-19-2004</SPAN><SPAN class=time_text>03:04 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-21-2004</SPAN><SPAN class=time_text>12:02 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-21-2004</SPAN><SPAN class=time_text>02:56 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-21-2004</SPAN><SPAN class=time_text>02:56 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-22-2004</SPAN><SPAN class=time_text>07:43 PM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-30-2004</SPAN><SPAN class=time_text>01:08 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-30-2004</SPAN><SPAN class=time_text>01:17 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-30-2004</SPAN> <SPAN class=time_text>01:18 AM</SPAN></P>
+<P>Message Edited by Bergey on <SPAN class=date_text>07-30-2004</SPAN> <SPAN class=time_text>03:26 PM</SPAN></P><p>Message Edited by Bergey on <span class=date_text>08-04-2004</span> <span class=time_text>06:49 PM</span>
+						<br>&nbsp;<p><div style="width: 520; height: 150; overflow: hidden;">
+						
+					<center><a target="_blank" href="http://www.gametrailers.com/register.php?ref_id=30020"><img src="http://i6.photobucket.com/albums/y229/MA5Bergey/MA5BergeyGT.png" border="0" alt="XBL Gamertag: MA5Bergey"></a></center>
+					</div>
+						
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>09:56 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40583&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40583" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40583');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40583#M40583');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40583&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40585"><td colspan=1>
+		<a name="M40585"></a>
+		<a name="U14613463"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40585_table" 
+		
+			onClick="setId('40585');showLiMenu(this,'io_bjak2m40585','right',false);" 
+			onDblClick="setId('40585');showLiMenu(this,'io_bjak2m40585','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1360867'  class="auth_text"  style="font-weight:bold;" >	
+<span style='color:#cc00ff;'>BASEBALL #4</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Time Splitter<br>
+			
+				Posts: 1875<br>
+				
+				Registered: 06-04-2004
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1360867'>
+
+
+
+
+
+
+
+
+
+<img src="http://img336.imageshack.us/img336/628/baseball5le.gif" width="90" height="90" border="0" alt="BASEBALL #4" /></a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40585#M40585">2</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29206 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	thats an excellent summary so far.
+						<br>&nbsp;<p><div style="width: 520; height: 150; overflow: hidden;">
+						
+					<a href="http://imageshack.us"><img border="0" width="420" src="http://img336.imageshack.us/img336/2879/osuredbgc2le.jpg" alt="Image Hosted by ImageShack.us"></a>
+					</div>
+						
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>10:02 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40585&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40585" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40585');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40585#M40585');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40585&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40586"><td colspan=1>
+		<a name="M40586"></a>
+		<a name="U14613473"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+			&nbsp; <nobr><span style="font-size: 8pt;">[ Edited ]</span></nobr> 
+			
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40586_table" 
+		
+			onClick="setId('40586');showLiMenu(this,'io_bjak2m40586','right',false);" 
+			onDblClick="setId('40586');showLiMenu(this,'io_bjak2m40586','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1310011'  class="auth_text"  style="font-weight:bold;" >	
+<img src='/i/skins/playstation/ps-mvp.gif' border=0 alt='Bauer Power' title='Bauer Power'> <span style='color:#FF9900;font-weight:bold; '>Bergey</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Bauer Power<br>
+			
+				Posts: 10253<br>
+				
+				Registered: 09-02-2003
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1310011'>
+
+
+
+
+
+
+
+
+
+<img src="http://img.photobucket.com/albums/v175/Bergey/24Avatar.png" width="100" height="99" border="0" alt="Bergey" /></a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40586#M40586">3</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29205 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<DIV></DIV><BR>
+<BLOCKQUOTE>
+<HR>
+BASEBALL #4 wrote:<BR>thats an excellent summary so far.<BR>
+<HR>
+</BLOCKQUOTE><BR>
+<DIV></DIV>ya, i tried to get as much info as i could in one spot, for anybody who wants to use the info. took a long time too lol. thanks!<p>Message Edited by Bergey on <span class=date_text>07-03-2004</span> <span class=time_text>01:03 AM</span>
+						<br>&nbsp;<p><div style="width: 520; height: 150; overflow: hidden;">
+						
+					<center><a target="_blank" href="http://www.gametrailers.com/register.php?ref_id=30020"><img src="http://i6.photobucket.com/albums/y229/MA5Bergey/MA5BergeyGT.png" border="0" alt="XBL Gamertag: MA5Bergey"></a></center>
+					</div>
+						
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>10:03 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40586&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40586" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40586');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40586#M40586');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40586&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40588"><td colspan=1>
+		<a name="M40588"></a>
+		<a name="U14613532"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40588_table" 
+		
+			onClick="setId('40588');showLiMenu(this,'io_bjak2m40588','right',false);" 
+			onDblClick="setId('40588');showLiMenu(this,'io_bjak2m40588','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1362201'  class="auth_text"  style="font-weight:bold;" >	
+<span style='color:#ff7634;font-weight:bold; '>downlink II</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Spec Op<br>
+			
+				Posts: 9195<br>
+				
+				Registered: 06-11-2004
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1362201'>
+
+
+
+
+
+
+
+
+
+</a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40588#M40588">4</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29192 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<BR>
+<BLOCKQUOTE>
+<HR>
+Bergey wrote:<BR>
+<DIV></DIV><BR>
+<BLOCKQUOTE>
+<HR>
+BASEBALL #4 wrote:<BR>thats an excellent summary so far.<BR>
+<HR>
+</BLOCKQUOTE><BR>
+<DIV></DIV>ya, i tried to get as much info as i could in one spot, for anybody who wants to use the info. took a long time too lol. thanks!
+<P>Message Edited by Bergey on <SPAN class=date_text>07-03-2004</SPAN> <SPAN class=time_text>01:03 AM</SPAN><BR>
+<HR>
+</BLOCKQUOTE>Ya, nice im bout to PM u.<BR>
+<DIV></DIV>	
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>10:09 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40588&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40588" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40588');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40588#M40588');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40588&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40593"><td colspan=1>
+		<a name="M40593"></a>
+		<a name="U14613593"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40593_table" 
+		
+			onClick="setId('40593');showLiMenu(this,'io_bjak2m40593','right',false);" 
+			onDblClick="setId('40593');showLiMenu(this,'io_bjak2m40593','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1310011'  class="auth_text"  style="font-weight:bold;" >	
+<img src='/i/skins/playstation/ps-mvp.gif' border=0 alt='Bauer Power' title='Bauer Power'> <span style='color:#FF9900;font-weight:bold; '>Bergey</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Bauer Power<br>
+			
+				Posts: 10253<br>
+				
+				Registered: 09-02-2003
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1310011'>
+
+
+
+
+
+
+
+
+
+<img src="http://img.photobucket.com/albums/v175/Bergey/24Avatar.png" width="100" height="99" border="0" alt="Bergey" /></a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40593#M40593">5</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29191 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<BR>
+<BLOCKQUOTE>
+<HR>
+downlink II wrote:<BR><BR>
+<BLOCKQUOTE>
+<HR>
+Bergey wrote:<BR>
+<DIV></DIV><BR>
+<BLOCKQUOTE>
+<HR>
+BASEBALL #4 wrote:<BR>thats an excellent summary so far.<BR>
+<HR>
+</BLOCKQUOTE><BR>
+<DIV></DIV>ya, i tried to get as much info as i could in one spot, for anybody who wants to use the info. took a long time too lol. thanks!
+<P>Message Edited by Bergey on <SPAN class=date_text>07-03-2004</SPAN> <SPAN class=time_text>01:03 AM</SPAN><BR>
+<HR>
+</BLOCKQUOTE>Ya, nice im bout to PM u.<BR>
+<DIV></DIV><BR>
+<HR>
+</BLOCKQUOTE><BR>
+<DIV></DIV>alright, i added ur info.
+						<br>&nbsp;<p><div style="width: 520; height: 150; overflow: hidden;">
+						
+					<center><a target="_blank" href="http://www.gametrailers.com/register.php?ref_id=30020"><img src="http://i6.photobucket.com/albums/y229/MA5Bergey/MA5BergeyGT.png" border="0" alt="XBL Gamertag: MA5Bergey"></a></center>
+					</div>
+						
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>10:19 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40593&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40593" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40593');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40593#M40593');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40593&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40594"><td colspan=1>
+		<a name="M40594"></a>
+		<a name="U14613741"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40594_table" 
+		
+			onClick="setId('40594');showLiMenu(this,'io_bjak2m40594','right',false);" 
+			onDblClick="setId('40594');showLiMenu(this,'io_bjak2m40594','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1362201'  class="auth_text"  style="font-weight:bold;" >	
+<span style='color:#ff7634;font-weight:bold; '>downlink II</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Spec Op<br>
+			
+				Posts: 9195<br>
+				
+				Registered: 06-11-2004
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1362201'>
+
+
+
+
+
+
+
+
+
+</a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40594#M40594">6</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29182 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<BR>
+<BLOCKQUOTE>
+<HR>
+Bergey wrote:<BR><BR>
+<BLOCKQUOTE>
+<HR>
+downlink II wrote:<BR><BR>
+<BLOCKQUOTE>
+<HR>
+Bergey wrote:<BR>
+<DIV></DIV><BR>
+<BLOCKQUOTE>
+<HR>
+BASEBALL #4 wrote:<BR>thats an excellent summary so far.<BR>
+<HR>
+</BLOCKQUOTE><BR>
+<DIV></DIV>ya, i tried to get as much info as i could in one spot, for anybody who wants to use the info. took a long time too lol. thanks!
+<P>Message Edited by Bergey on <SPAN class=date_text>07-03-2004</SPAN> <SPAN class=time_text>01:03 AM</SPAN><BR>
+<HR>
+</BLOCKQUOTE>Ya, nice im bout to PM u.<BR>
+<DIV></DIV><BR>
+<HR>
+</BLOCKQUOTE><BR>
+<DIV></DIV>alright, i added ur info.<BR>
+<HR>
+</BLOCKQUOTE>I will be sending more<img src='/i/smilies/16x16_smiley-wink.gif' width=16 height=16 border=0><BR>
+<DIV></DIV>	
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>10:39 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40594&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40594" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40594');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40594#M40594');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40594&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40595"><td colspan=1>
+		<a name="M40595"></a>
+		<a name="U14613803"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+			&nbsp; <nobr><span style="font-size: 8pt;">[ Edited ]</span></nobr> 
+			
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40595_table" 
+		
+			onClick="setId('40595');showLiMenu(this,'io_bjak2m40595','right',false);" 
+			onDblClick="setId('40595');showLiMenu(this,'io_bjak2m40595','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1299088'  class="auth_text"  style="font-weight:bold;" >	
+<span style='color:#6699ff;font-weight:bold; '>gawl126</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			128-bit<br>
+			
+				Posts: 2597<br>
+				
+				Registered: 05-28-2003
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1299088'>
+
+
+
+
+
+
+
+
+
+<img src="http://img.photobucket.com/albums/v499/koji126/54459805.jpg" width="100" height="80" border="0" alt="gawl126" /></a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40595#M40595">7</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29171 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<DIV></DIV>
+<DIV>I didn't know Jak can triple jump...it was Daxter who has the ability...I would add more to this faq, but i think you guys can just search through everything i've posted so far and compile somewhat of a faq from that.</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>I thought i'd comment on these guns.</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>Scatter Gun - short range wide cone of fire ---&gt; ability to charge gun ---&gt; grenade launcher</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>Blaster Gun - yellow bolt (auto targeting) ---&gt; yellow bolt but could bounce off walls (auto targeting) ---&gt; disk is shot into the air, spins, and shoots enemies in surrounding area</DIV>
+<DIV>
+<P>Vulcan Fury - machine gun ---&gt; lightning gun ---&gt; i forgot</P></DIV><p>Message Edited by gawl126 on <span class=date_text>07-02-2004</span> <span class=time_text>10:52 PM</span>
+						<br>&nbsp;<p><div style="width: 520; height: 150; overflow: hidden;">
+						
+					<br><br><a href="http://www.play-asia.com/paOS-23-70-owd.html"><img src="http://banner.play-asia.com/paOS-1e-74-1i.gif" border="0" alt="Play-Asia.com - Japanese Video Games, Accessories & News"></a>
+					</div>
+						
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>10:48 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40595&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40595" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40595');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40595#M40595');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40595&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40596"><td colspan=1>
+		<a name="M40596"></a>
+		<a name="U14613818"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40596_table" 
+		
+			onClick="setId('40596');showLiMenu(this,'io_bjak2m40596','right',false);" 
+			onDblClick="setId('40596');showLiMenu(this,'io_bjak2m40596','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1310011'  class="auth_text"  style="font-weight:bold;" >	
+<img src='/i/skins/playstation/ps-mvp.gif' border=0 alt='Bauer Power' title='Bauer Power'> <span style='color:#FF9900;font-weight:bold; '>Bergey</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Bauer Power<br>
+			
+				Posts: 10253<br>
+				
+				Registered: 09-02-2003
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1310011'>
+
+
+
+
+
+
+
+
+
+<img src="http://img.photobucket.com/albums/v175/Bergey/24Avatar.png" width="100" height="99" border="0" alt="Bergey" /></a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40596#M40596">8</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29163 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<BR>
+<BLOCKQUOTE>
+<HR>
+gawl126 wrote:<BR>
+<DIV>I didn't know Jak can triple jump...it was Daxter who has the ability...I would add more to this faq, but i think you guys can just search through everything i've posted so far and compile somewhat of a faq from that.</DIV><BR>
+<HR>
+</BLOCKQUOTE><BR>
+<DIV></DIV>this is according to what downlink gave me, so i not sure, so until i see that its not possible ill keep it in there, just in case.
+						<br>&nbsp;<p><div style="width: 520; height: 150; overflow: hidden;">
+						
+					<center><a target="_blank" href="http://www.gametrailers.com/register.php?ref_id=30020"><img src="http://i6.photobucket.com/albums/y229/MA5Bergey/MA5BergeyGT.png" border="0" alt="XBL Gamertag: MA5Bergey"></a></center>
+					</div>
+						
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>10:51 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40596&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40596" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40596');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40596#M40596');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40596&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40597"><td colspan=1>
+		<a name="M40597"></a>
+		<a name="U14613836"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+			&nbsp; <nobr><span style="font-size: 8pt;">[ Edited ]</span></nobr> 
+			
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40597_table" 
+		
+			onClick="setId('40597');showLiMenu(this,'io_bjak2m40597','right',false);" 
+			onDblClick="setId('40597');showLiMenu(this,'io_bjak2m40597','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1299088'  class="auth_text"  style="font-weight:bold;" >	
+<span style='color:#6699ff;font-weight:bold; '>gawl126</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			128-bit<br>
+			
+				Posts: 2597<br>
+				
+				Registered: 05-28-2003
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1299088'>
+
+
+
+
+
+
+
+
+
+<img src="http://img.photobucket.com/albums/v499/koji126/54459805.jpg" width="100" height="80" border="0" alt="gawl126" /></a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40597#M40597">9</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29166 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<DIV></DIV><BR>
+<BLOCKQUOTE>
+<HR>
+Bergey wrote:<BR><BR>
+<DIV></DIV>this is according to what downlink gave me, so i not sure, so until i see that its not possible ill keep it in there, just in case.<BR>
+<HR>
+</BLOCKQUOTE>
+<P>Alright it's up to you then...by the way...here's a thread you might want to look through for faqs...</P>
+<P><A href="http://boardsus.playstation.com/playstation/board/message?board.id=jak2&amp;message.id=39103" target=_blank>http://boardsus.playstation.com/playstation/board/message?board.i<BR>d=jak2&amp;message.id=39103</A><BR></P>
+<DIV></DIV><p>Message Edited by gawl126 on <span class=date_text>07-02-2004</span> <span class=time_text>10:54 PM</span>
+						<br>&nbsp;<p><div style="width: 520; height: 150; overflow: hidden;">
+						
+					<br><br><a href="http://www.play-asia.com/paOS-23-70-owd.html"><img src="http://banner.play-asia.com/paOS-1e-74-1i.gif" border="0" alt="Play-Asia.com - Japanese Video Games, Accessories & News"></a>
+					</div>
+						
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>10:53 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40597&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40597" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40597');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40597#M40597');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40597&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M40598"><td colspan=1>
+		<a name="M40598"></a>
+		<a name="U14613843"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: The Ultimate Jak 3 FAQ *MAJOR 56K WARNING*
+
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjak2m40598_table" 
+		
+			onClick="setId('40598');showLiMenu(this,'io_bjak2m40598','right',false);" 
+			onDblClick="setId('40598');showLiMenu(this,'io_bjak2m40598','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1362201'  class="auth_text"  style="font-weight:bold;" >	
+<span style='color:#ff7634;font-weight:bold; '>downlink II</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Spec Op<br>
+			
+				Posts: 9195<br>
+				
+				Registered: 06-11-2004
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1362201'>
+
+
+
+
+
+
+
+
+
+</a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jak2&view=by_date_ascending&message.id=40598#M40598">10</a> of 138
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 29161 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<BR>
+<BLOCKQUOTE>
+<HR>
+Bergey wrote:<BR><BR>
+<BLOCKQUOTE>
+<HR>
+gawl126 wrote:<BR>
+<DIV>I didn't know Jak can triple jump...it was Daxter who has the ability...I would add more to this faq, but i think you guys can just search through everything i've posted so far and compile somewhat of a faq from that.</DIV><BR>
+<HR>
+</BLOCKQUOTE><BR>
+<DIV></DIV>this is according to what downlink gave me, so i not sure, so until i see that its not possible ill keep it in there, just in case.<BR>
+<HR>
+</BLOCKQUOTE>It was in a trailer Triple Jump Dark Bomb<BR>
+<DIV></DIV>	
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>07-02-2004</span> <span class=time_text>10:54 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jak2&message.id=40598&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjak2m40598" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jak2&message.id=40598');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&message.id=40598#M40598');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jak2&message.id=40598&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+		
+
+
+
+
+
+
+	<tr><td colspan=1>
+		<table cellpadding=3 cellspacing=0 border=0 width="100%">
+			<tr><td style="padding-left:10px;" class=linear_paging_text>Jump to Page: &nbsp;
+	
+			<span style="font-size: 11pt;"><b>1</b></span>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=2" class="menubar_text">2</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=3" class="menubar_text">3</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=4" class="menubar_text">4</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=5" class="menubar_text">5</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=6" class="menubar_text">6</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=7" class="menubar_text">7</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=8" class="menubar_text">8</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=9" class="menubar_text">9</a>
+			
+			&middot;
+			
+			<a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=14" class="menubar_text">&#187;</a>
+			
+	 	&nbsp;|&nbsp; <a href="/playstation/board/message?board.id=jak2&thread.id=40583&view=by_date_ascending&page=2">Next Page</a>
+		
+				</td>
+			</tr>
+		</table>
+	</td></tr>		
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<tr><td colspan=1 class="menubar">
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr> 
+
+	<td width="100%">&nbsp;</td>
+	<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td><a href="javascript:go('/playstation/board?board.id=jak2&page_of_message_id=40583');"><img src='/playstation/i/skins/psx3/button_message_listing.gif' border=0 alt='Message Listing' title='Message Listing'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td nowrap><a href="javascript:go('/playstation/board?board.id=jak2&page_of_message_id=40583');"><span class=menubar_text>Message Listing</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td>
+	<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td> 
+			<td>
+
+
+
+
+
+
+	<table cellpadding=0 cellspacing=0 border=0 class=menubar>
+	<tr class=disabled>
+		<td height=28>&nbsp;&nbsp;</td>
+	
+		<td><img src='/playstation/i/skins/psx3/button_previous_message_dis.gif' border=0 alt='Previous Thread' title='Previous Thread'></td>
+		<td>&nbsp;&nbsp;</td>
+		
+		<td nowrap><span class=menubar_text_dis>Previous Thread</span></td>
+		<td>&nbsp;&nbsp;</td>
+		
+	</tr>
+	</table></td> 
+		<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td> 
+			<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td nowrap><a href="javascript:go('/playstation/board/message?board.id=jak2&thread.id=52828');"><span class=menubar_text>Next Thread</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td><a href="javascript:go('/playstation/board/message?board.id=jak2&thread.id=52828');"><img src='/playstation/i/skins/psx3/button_next_message.gif' border=0 alt='Next Thread' title='Next Thread'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td> 
+</tr>
+</table>
+</td></tr>
+
+			
+	
+
+
+
+
+
+
+
+			
+
+
+
+
+
+
+
+
+
+
+
+<tr><td colspan="1" class="searchbar">
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr><td><img src="/i/p.gif" border=0 width=100 height=2 alt=""><br></td></tr>
+		</table>
+		
+	<table cellpadding=0 cellspacing=0 border=0 width="100%">
+	<tr>
+	
+			<form name="li_search" 
+		 
+			action="/playstation/search">
+			
+			  	<input type="hidden" name="board_id" value="jak2">
+				
+		<input type="hidden" name="submitted" value="true">
+		<td valign=center>
+		
+			<input class="input" type="text" size=30 name="q" value=""></td>
+			
+		<td>&nbsp;</td>
+		
+			<td nowrap><a href="javascript:document.forms['li_search'].submit();" onMouseOver="self.status='Search Board';return true;" onMouseOut="self.status='';return true;"><img src='/playstation/i/skins/psx3/button_search.gif' border=0 alt='Search Board' title='Search Board'></a></td></form>
+			
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+		<td nowrap style="font-size: 7pt;">
+		
+			&nbsp;<a href='/playstation/search?type=user' class="searchbar_text" style="font-size: 7pt;">User Search</a>
+			
+				&nbsp;<span style="color: 999999;">&middot;</span>&nbsp;
+				
+			<a href='/playstation/search?advanced=true' class="searchbar_text" style="font-size: 7pt;">Advanced</a>
+			
+		</td>
+		
+	<td nowrap style="font-size: 7pt;" width="100%" align=right>
+		&nbsp;
+	</td>
+	
+		
+		<td align=right>
+		
+
+
+
+
+
+
+<a href="http://www.lithium.com/bounce.asp?community.id=playstation" target="_blank">
+<img src='/i/skins/default/button_lithium_logo.gif' border=0 alt='Powered By Lithium' title='Powered By Lithium' width=110 height=18>
+</a>
+<br>
+
+
+		</td>
+	
+	</tr></table>
+
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr><td><img src="/i/p.gif" border=0 width=100 height=1 alt=""><br></td></tr>
+		</table>
+	
+
+</td></tr>
+
+			
+	
+
+		</table>
+		
+	
+		
+
+
+
+
+
+
+
+
+	 </div>
+     <div style="margin: 0; padding: 0;"><iframe src="http://www.us.playstation.com/iframe/Footer.aspx" scrolling="no" frameborder="0" height="180" width="100%"></iframe></div>
+
+
+<script language="javascript">
+var AutoTrack = true;
+</script>
+<!--WEBSIDESTORY CODE HBX2.0 (Universal)-->
+<!--COPYRIGHT 1997-2005 WEBSIDESTORY,INC. ALL RIGHTS RESERVED. U.S.PATENT No. 6,393,479B1. MORE INFO:http://websidestory.com/privacy-->
+<script language="javascript">
+var _hbEC=0,_hbE=new Array;function _hbEvent(a,b){b=_hbE[_hbEC++]=new Object();b._N=a;b._C=0;return b;}
+var hbx=_hbEvent("pv");hbx.vpc="HBX0200u";hbx.gn="cmt.us.playstation.com";
+
+//BEGIN EDITABLE SECTION
+//CONFIGURATION VARIABLES
+hbx.acct="DM540116M1AN";//ACCOUNT NUMBER(S)
+hbx.pn="PAGE_NAME";//PAGE NAME(S)
+hbx.mlc="/MB/PAGE_CATEGORY";//MULTI-LEVEL CONTENT CATEGORY
+hbx.pndef="title";//DEFAULT PAGE NAME
+hbx.ctdef="full";//DEFAULT CONTENT CATEGORY
+
+//OPTIONAL PAGE VARIABLES
+//ACTION SETTINGS
+hbx.fv="";//FORM VALIDATION MINIMUM ELEMENTS OR SUBMIT FUNCTION NAME
+hbx.lt="none";//LINK TRACKING
+hbx.dlf="n";//DOWNLOAD FILTER
+hbx.dft="n";//DOWNLOAD FILE NAMING
+hbx.elf="n";//EXIT LINK FILTER
+
+//SEGMENTS AND FUNNELS
+hbx.seg="";//VISITOR SEGMENTATION
+hbx.fnl="";//FUNNELS
+
+//CAMPAIGNS
+hbx.cmp="";//CAMPAIGN ID
+hbx.cmpn="";//CAMPAIGN ID IN QUERY
+hbx.dcmp="";//DYNAMIC CAMPAIGN ID
+hbx.dcmpn="";//DYNAMIC CAMPAIGN ID IN QUERY
+hbx.dcmpe="";//DYNAMIC CAMPAIGN EXPIRATION
+hbx.dcmpre="";//DYNAMIC CAMPAIGN RESPONSE EXPIRATION
+hbx.hra="";//RESPONSE ATTRIBUTE
+hbx.hqsr="";//RESPONSE ATTRIBUTE IN REFERRAL QUERY
+hbx.hqsp="";//RESPONSE ATTRIBUTE IN QUERY
+hbx.hlt="";//LEAD TRACKING
+hbx.hla="";//LEAD ATTRIBUTE
+hbx.gp="";//CAMPAIGN GOAL
+hbx.gpn="";//CAMPAIGN GOAL IN QUERY
+hbx.hcn="";//CONVERSION ATTRIBUTE
+hbx.hcv="";//CONVERSION VALUE
+hbx.cp="null";//LEGACY CAMPAIGN
+hbx.cpd="";//CAMPAIGN DOMAIN
+
+//CUSTOM VARIABLES
+hbx.ci="";//CUSTOMER ID
+hbx.hc1="";//CUSTOM 1
+hbx.hc2="";//CUSTOM 2
+hbx.hc3="";//CUSTOM 3
+hbx.hc4="";//CUSTOM 4
+hbx.hrf="";//CUSTOM REFERRER
+hbx.pec="";//ERROR CODES
+
+//INSERT CUSTOM EVENTS
+
+hbx.AutoTrack = true;
+hbx.HitBoxTest = false;
+
+//END EDITABLE SECTION
+
+//REQUIRED SECTION. CHANGE "YOURSERVER" TO VALID LOCATION ON YOUR WEB SERVER (HTTPS IF FROM SECURE SERVER)
+</script>
+<script language="javascript1.1" src="http://www.us.playstation.com/inc/HitBox/hbe-11up-v3.js"></script>
+
+
+		
+
+
+
+
+		
+	
+	
+
+
+</center>
+</body>
+</html>
+
+		
+
+
+			<!--lithium  -->
+			

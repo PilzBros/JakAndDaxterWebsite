@@ -1,0 +1,2310 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+
+		
+		
+<style type="text/css">
+	   <!--
+	    
+			
+	    -->
+	</style>
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+<head>
+<!--lithium user=-1 ticket=9u85z7TT9LO-_-1 -->
+
+<style type="text/css" id="lithiumcss">
+<!--
+body				{ color: #999999; font: 9pt Tahoma,Arial,Helvetica; padding: 0px; scrollbar-face-color: #; scrollbar-arrow-color: #; scrollbar-track-color: #; scrollbar-darkshadow-color: #; scrollbar-3dlight-color: #; scrollbar-shadow-color: #; scrollbar-highlight-color: #;  }
+table, td, div, p			{ color: #999999; font: 9pt Tahoma,Arial,Helvetica; }
+a					{ color: #ff0e0e; text-decoration: none; }
+a:hover			{ text-decoration: underline; }
+.text_normal		{ font-size: 9pt; }
+.text_small			{ font-size: 8pt; }
+.text_smallest		{ font-size: 7pt; }
+.main_table			{ background-color: #41403e; width: 100%; }
+.table_bg			{ background-color: #41403e; }
+.mod_unread			{ background-color: #3e3e3e !important }
+
+.descbar			{ color: #ffffff;		font-size: 8pt; ; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #222222;  background-repeat: repeat-x; }
+.descbar_text		{ color: #ffffff;		font-size: 8pt;   }
+																		              																		
+.headingbar			{ color: #999999;	font-size: 8pt;  padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #e5e5e5;	 background-image: url(/playstation/i/skins/psx3/bg_headingbar.gif);  }
+.headingbar_text	{ color: #999999;	font-size: 8pt;   }
+																		              																		
+.navbar				{ color: #ffffff;		font-size: 8pt;  padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #2a2924;	 background-image: url(/playstation/i/skins/psx3/bg_navbar.gif);  }
+.navbar_sep			{ color: #ffffff;	font-size: 8pt;  }
+.navbar_text		{ color: #ffffff;		font-size: 8pt;   }
+.navbar_link		{ color: #999999;		font-size: 8pt;   }
+																		              																		
+.titlebar			{ color: #ffffff;	font-size: 12pt;  font-weight: bold; 	padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-color: #222222;  background-image: url(/playstation/i/skins/psx3/bg_subjectbar.gif);  }
+.titlebar_text		{ color: #ffffff;	font-size: 12pt;  font-weight: bold;   }
+																		              																		
+.userbar			{ color: #cccccc;		font-size: 8pt; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #33342f;  background-image: url(/playstation/i/skins/psx3/bg_userbar.gif);  }
+.userbar_text		{ color: #cccccc;		font-size: 8pt;   }
+																		              																		
+.searchbar			{ color: #999999;	font-size: 8pt; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #212120;  background-image: url(/playstation/i/skins/psx3/bg_searchbar.gif);  }
+.searchbar_text		{ color: #999999;	font-size: 8pt; 	 text-decoration: underline;  }
+																		              																		
+.subjectbar			{ color: #FFFFFF;	font-size: 11pt;  font-weight: bold; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #222222;  background-image: url(/playstation/i/skins/psx3/bg_subjectbar.gif);  }
+.subjectbar_text	{ color: #FFFFFF;	font-size: 11pt; 	font-weight: bold;   }
+																																				 
+.tabbar				{ color: #ffffff;			font-size: 8pt;	padding-left: 0px; padding-right: 0px; padding-top: 3px; padding-bottom: 0px; background-color: #333333;  background-image: url(/playstation/i/skins/psx3/bg_tabbar.gif);  }
+.tabbar_text		{ color: #ffffff;			font-size: 8pt;	}
+
+
+.linear_paging_text 	{ color: #ffffff; background-color: #181818; }
+.linear_paging_text a	{ color: #ffffff; background-color: #181818; }
+
+
+
+.menubar_standalone { color: #FFFFFF;		 font-size: 12px; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px;  background-image: url(/playstation/i/skins/psx3/bg_menubar.gif);  background-color: #4e4e4e; }
+.menubar			{  background-image: url(/playstation/i/skins/psx3/bg_menubar.gif);  background-color: #4e4e4e; }
+.menubar_normal		{ background-color: #4e4e4e; }
+.menubar_highlight	{ background-color: #101010; }
+.menubar_selected	{ background-color: #ff0e0e; }
+.menubar_shadow		{ background-color: #525252; }
+.menubar_text		{ font-size: 12px; color: #FFFFFF; vertical-align: middle; }
+.menubar_text_dis	{ font-size: 12px; color: #888888; vertical-align: middle; }
+.clickable			{ cursor: pointer; }
+.disabled			{ cursor: not-allowed; }
+.dropdown_menu		{ position: absolute; }
+
+.cell_1				{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_2				{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_hi			{  background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_hi2			{  background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_sel			{ background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-repeat: repeat-x; }
+.cell_small_1		{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_small_2		{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_small_hi		{  background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_small_hi2		{  background-color: #3e3e3e; padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; font-size: 8pt; }
+.cell_tiny			{ font-size: 7pt; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; }
+
+.admin_page			{  background-color: #222222; padding: 10px; }
+.info_box			{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding: 10px; border: 1px solid #41403e; background-repeat: repeat-x; }
+.cell				{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding: 10px; background-repeat: repeat-x; }
+.heading1			{ font-weight: bold; font-size: 11pt;	margin-bottom: 5px; }
+.heading2			{ font-weight: bold; font-size: 10pt;	margin-bottom: 5px; }
+.heading3			{ font-weight: bold; font-size: 9pt;			margin-bottom: 5px; }
+
+.title_huge			{ font-family: Tahoma, Arial, Helvetica; font-size: 18px; font-weight: bold; color: #ff0e0e; text-decoration: none; margin-bottom: 5px; }
+.title_big			{ font-weight: bold; font-size: 10pt; margin-bottom: 5px; }
+.title				{ font-weight: bold; font-size: 9pt; margin-bottom: 5px; }
+.title_small		{ font-weight: bold font-size: 8pt; margin-bottom: 5px; }
+.link				{ font-weight: bold; text-decoration: underline; }
+.input				{ color: #666666; background-color: #FFFFFF; font: 8pt Geneva,Arial,sans-serif; border-top: #999999 solid thin; border-bottom: #999999 solid thin; border-left: #999999 solid thin; border-right: #999999 solid thin; }
+.input_error		{ color: #666666; background-color: #FFFFFF; font: 8pt Geneva,Arial,sans-serif; border-top: #FF0000 solid thin; border-bottom: #FF0000 solid thin; border-left: #FF0000 solid thin; border-right: #FF0000 solid thin; }
+.choicebox			{ }
+.choicebox_error	{ border: solid thin #FF0000; }
+.button				{ color: #cccccc; background-color: #2a2a2a; font: bold 9pt Geneva,Arial,sans-serif; border: solid thin #cccccc; cursor: pointer; padding-left: 10px; padding-right: 10px; margin: 2px; }
+.help_text			{ font-size: 7pt; margin-top: 5px; margin-bottom: 5px; }
+.error_text			{ color: #FF0000; font-weight: bold; font-size: 8pt; margin-top: 5px; margin-bottom: 5px; }
+
+
+.msg_user_cell		{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 10px; padding-bottom: 10px; background-repeat: repeat-x; }
+.msg_date_cell		{ background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 15px; background-repeat: repeat-x; }
+.msg_text_cell		{ font-size: 9pt;  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 15px; padding-bottom: 15px; background-repeat: repeat-x; }
+.msg_text_cell a	{ text-decoration: underline; }
+.msg_rating_cell	{ font-size: 9pt; background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 12px; text-align: right; }
+.msg_source_code    { display:block; border:1px solid black; padding:10px; }
+
+
+.subj_read			{ font-size: 9pt; color: #ff0e0e;	  }
+.subj_unread		{ font-size: 9pt; color: #ff0e0e;  font-weight: bold;   }
+.date_text			{ color: #cccccc;   }
+.time_text			{ color: #cccccc;   }
+.count_text			{ color: #cccccc;   }
+.count_new_text		{ color: #cccccc;   }
+.auth_text			{ font-size: 9pt; color: #d3d3d1;   }
+
+.list_text			{ color: #ff0e0e;	font-weight: bold; font-size: 10pt;  }
+-->
+</style>
+
+
+
+		
+	<link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="http://boardsus.playstation.com/rss/message?board.id=jakx&message.id=14262" />
+		
+
+
+	<script language="javascript">
+	var img_thread_collapse = "/playstation/i/skins/psx3/button_thread_collapse.gif";
+	var img_thread_expand = "/playstation/i/skins/psx3/button_thread_expand.gif";
+	</script>
+
+	<script language="javascript" src="/playstation/js_14129.js" type="text/javascript"></script>
+
+	<title>
+	    Re: Jak IV: Awakenings - Jak X: Combat Racing - 
+		PlayStation.com Forums
+	</title>
+	
+	
+
+
+
+
+
+	<style>
+		.subjectbar {
+			background-repeat: no-repeat;
+			background-position: top right;
+			background-color: #201f1d;
+		}
+		
+		.titlebar {
+			background-repeat: no-repeat;
+			background-position: top right;
+			background-color: #201f1d;
+		}
+		
+		.headingbar {
+			background-repeat: no-repeat;
+			background-position: top right;
+			background-color: #201f1d;
+		}
+		
+		.heading2 {
+			color: #999999;
+		}
+		
+		.heading1 {
+			color: #999999;
+		}
+		
+		.msg_user_cell {  
+			
+			background-color: #3e3e3e;
+		}
+		
+		.msg_text_cell {  
+			
+			background-color: #181818;
+			background-image: url(); 
+			
+		}
+		.msg_rating_cell {
+			background-color: #181818;
+			background-image: url();
+		}
+		
+		.msg_date_cell {
+			background-color: #3e3e3e;
+		}
+		
+		.cell_hi { 
+			background-image: url(); 
+			background-color:#333333;
+			
+		}
+		.cell_small_hi { 
+			background-image: url(); 
+			background-color:#333333;
+			
+		}
+		.cell_1				
+		{ background-image: url();  }
+		
+		.cell_2				
+		{background-image: url(); }
+		
+		.cell_small_1				
+		{ background-image: url();  }
+		
+		.cell_small_2				
+		{background-image: url(); }
+		
+		
+	</style>
+	
+	
+	<style>
+	#sp-messageboard-contain {
+		background-color:#2b2b2b;
+	}
+	</style>
+	
+
+<script language="javascript">
+function user_id() {
+	return -1;
+}
+function user_login() {
+	return "Anonymous";
+}
+</script>
+</head>
+
+<body bgcolor="#181818" text="#999999" link="#ff0e0e" vlink="#cc0000" alink="#cc0000" 
+	
+	id=>
+	<a href="#content" title="Skip Navigation and Proceed to Main Content"></a>
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+<div id="contain-msgboard" style="background: #fff none; border: none;">
+	<div style="margin: 0; padding: 0;"><iframe src="http://www.us.playstation.com/iframe/BoardsHeader.aspx" scrolling="no" frameborder="0" height="137" width="100%"></iframe></div>
+<!-- leave this comment in, ie produces an unexplainable left padding without it -->
+
+<div id="sp-messageboard-contain" style="margin: 0; padding-right: 13; padding-left: 13;">
+   <!-- start page body content -->
+
+
+		
+
+
+
+
+
+		
+	
+
+
+
+
+			<table cellpadding=0 cellspacing=1 border=0 class="main_table" id="main_table" 
+			
+			width="100%" style="width: 100%;">
+			
+	
+		
+
+
+
+
+
+
+
+
+	
+<tr><td colspan=1 class="titlebar">
+	<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<form name="dropdown">
+			<tr>
+				
+				<td class="titlebar_text">
+					
+						<a href="/playstation/board?board.id=jakx" class="titlebar_text" onMouseOver='self.status="Up One Level";return true;'>Jak X: Combat Racing</a>
+						
+				</td>
+				
+				<td class="titlebar_text" align=right>
+					
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<select name="board" id="lidropdown" class="input" style="width: 250px" onchange="javascript:go(document.forms.dropdown.board.options[document.forms.dropdown.board.selectedIndex].value, parent)">
+		
+	<option value="">Go To....</option>
+	<option value="/playstation/">PlayStation.com Forums</option>
+	
+	
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=default:">== Default Category ==
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=announcements">== Announcements ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=announcements">Forum Information & Help
+			
+			<option value="/playstation/board?board.id=siteannouncements">PlayStation.com Site News
+			
+			<option value="/playstation/board?board.id=transcripts">PlayStation.com Chat Transcripts
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=ps3">== PLAYSTATION®3 ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=ps3">PLAYSTATION®3 General
+			
+			<option value="/playstation/board?board.id=psnetwork">PLAYSTATION® Network
+			
+			<option value="/playstation/board?board.id=ps3home">PLAYSTATION®3 Home
+			
+			<option value="/playstation/board?board.id=ps3dlgames">PLAYSTATION®3 Downloadable Games
+			
+			<option value="/playstation/board?board.id=ps3media">PLAYSTATION®3 Media
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=psp">== PSP&trade; (PlayStation&#174; Portable) ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=psp">PSP&trade; General
+			
+			<option value="/playstation/board?board.id=pspgames">PSP&trade; Games
+			
+			<option value="/playstation/board?board.id=pspmedia">PSP&trade; Media
+			
+			<option value="/playstation/board?board.id=pspnet">PSP&trade; Networking
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=mvp">== MVP Boards ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=mvpgeneral">MVP General Discussion
+			
+			<option value="/playstation/board?board.id=reviews">Game Reviews
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=general">== General Discussion ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=pslounge">PlayStation Lounge
+			
+			<option value="/playstation/board?board.id=psxunderground">PlayStation Underground
+			
+			<option value="/playstation/board?board.id=creations">PlayStation Creations
+			
+			<option value="/playstation/board?board.id=psx2">PlayStation 2
+			
+			<option value="/playstation/board?board.id=psxgeneral">PS One
+			
+			<option value="/playstation/board?board.id=movies">PlayStation Theater
+			
+			<option value="/playstation/board?board.id=trivia">PlayStation Forum Contests
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=actionadventure">== Action & Adventure ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=actionadventure">Action/Adventure General
+			
+			<option value="/playstation/board?board.id=dmc">Devil May Cry
+			
+			<option value="/playstation/board?board.id=godofwar">God of War
+			
+			<option value="/playstation/board?board.id=godofwar2">God of War 2
+			
+			<option value="/playstation/board?board.id=gowco">God of War: Chains of Olympus
+			
+			<option value="/playstation/board?board.id=gta">Grand Theft Auto
+			
+			<option value="/playstation/board?board.id=jak3">Jak and Daxter Series
+			
+			<option value="/playstation/board?board.id=locoroco">LocoRoco (PSP™ system)
+			
+			<option value="/playstation/board?board.id=mgs">Metal Gear Solid
+			
+			<option value="/playstation/board?board.id=monster_hunter">Monster Hunter
+			
+			<option value="/playstation/board?board.id=rcsizematters">Ratchet and Clank Series
+			
+			<option value="/playstation/board?board.id=reo">Resident Evil
+			
+			<option value="/playstation/board?board.id=shadowofcolossus">Shadow of the Colossus
+			
+			<option value="/playstation/board?board.id=sly3">Sly Series
+			
+			<option value="/playstation/board?board.id=splintercell">Splinter Cell
+			
+			<option value="/playstation/board?board.id=horror">Survival Horror Genre
+			
+			<option value="/playstation/board?board.id=syphonfilter">Syphon Filter Series
+			
+			<option value="/playstation/board?board.id=uncharteddf">Uncharted: Drake's Fortune™
+			
+			<option value="/playstation/board?board.id=warhawk">Warhawk (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=fighting">== Fighting ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=fighting">Fighting General
+			
+			<option value="/playstation/board?board.id=fightnight">Fight Night Round 3 (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=kz">== Killzone ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=killzone">Killzone
+			
+			<option value="/playstation/board?board.id=killzoneliberation">Killzone: Liberation (PSP™ system)
+			
+			<option value="/playstation/board?board.id=messhall">Killzone Mess Hall
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=music">== Music ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=music">Music General
+			
+			<option value="/playstation/board?board.id=ddr">Dance Dance Revolution
+			
+			<option value="/playstation/board?board.id=guitarhero">Guitar Hero
+			
+			<option value="/playstation/board?board.id=singstar">SingStar
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=racing">== Racing ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=racing">Racing General
+			
+			<option value="/playstation/board?board.id=atvoffroadfury4">ATV Offroad Fury® 4
+			
+			<option value="/playstation/board?board.id=atvoffroadpro">ATV Offroad Fury® Pro (PSP™ System)
+			
+			<option value="/playstation/board?board.id=granturismo">Gran Turismo
+			
+			<option value="/playstation/board?board.id=motorstorm">MotorStorm (PS3)
+			
+			<option value="/playstation/board?board.id=nfscarbon">Need For Speed Carbon (PS3)
+			
+			<option value="/playstation/board?board.id=ridgeracer">Ridge Racer 7 (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=rpg">== Role Playing ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=rpg">Role Playing General
+			
+			<option value="/playstation/board?board.id=finalfantasy">Final Fantasy
+			
+			<option value="/playstation/board?board.id=ffxi">FINAL FANTASY XI
+			
+			<option value="/playstation/board?board.id=jeannedarc">Jeanne D'Arc
+			
+			<option value="/playstation/board?board.id=oblivion">Oblivion
+			
+			<option value="/playstation/board?board.id=anime">Anime Discussion
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=shooter">== Shooter ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=shooter">Shooter General
+			
+			<option value="/playstation/board?board.id=battlefield">Battlefield 2: Modern Combat
+			
+			<option value="/playstation/board?board.id=callofduty3">Call of Duty 3 (PS3)
+			
+			<option value="/playstation/board?board.id=fear">F.E.A.R.
+			
+			<option value="/playstation/board?board.id=moh">Medal of Honor
+			
+			<option value="/playstation/board?board.id=resistance">Resistance:  Fall of Man (PS3)
+			
+			<option value="/playstation/board?board.id=battlefront">Star Wars: Battlefront
+			
+			<option value="/playstation/board?board.id=rb6vegas">Tom Clancy's Rainbow Six Vegas (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=socom">== Socom: US Navy Seals ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=socom3">SOCOM 3: US Navy Seals
+			
+			<option value="/playstation/board?board.id=socomftb">SOCOM U.S. Navy SEALs Fireteam Bravo
+			
+			<option value="/playstation/board?board.id=socomftb2">SOCOM U.S. Navy SEALs Fireteam Bravo 2
+			
+			<option value="/playstation/board?board.id=socomca">SOCOM U.S. Navy SEALs Combined Assault
+			
+			<option value="/playstation/board?board.id=socomclans">Socom Clans & Games
+			
+			<option value="/playstation/board?board.id=barracks">SOCOM Barracks
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=sports">== Sports ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=sports">Sports General
+			
+			<option value="/playstation/board?board.id=madden">Madden Games
+			
+			<option value="/playstation/board?board.id=mlb2007">MLB 07 The Show&trade;
+			
+			<option value="/playstation/board?board.id=nba2007">NBA 2007 (PS3)
+			
+			<option value="/playstation/board?board.id=project8">Tony Hawk Project 8 (PS3)
+			
+			<option value="/playstation/board?board.id=tonyhawk">Tony Hawk Series
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=offtopic">== Off-Topic ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=offtopic">Off-Topic Discussion
+			
+			<option value="/playstation/board?board.id=support">Forum Support
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=archives">== Message Archives ==
+			
+				<option value="">-- Boards --
+				
+			<option value="/playstation/board?board.id=automodellista">Auto Modellista
+			
+			<option value="/playstation/board?board.id=con">Champions of Norrath
+			
+			<option value="/playstation/board?board.id=thecon">The Con (PSP™ system)
+			
+			<option value="/playstation/board?board.id=daxter">Daxter™ (PSP™ system)
+			
+			<option value="/playstation/board?board.id=driv3r">DRIV3R
+			
+			<option value="/playstation/board?board.id=e3expo2k6">E&sup3; Expo 2006
+			
+			<option value="/playstation/board?board.id=e3expo">Electronic Entertainment Expo
+			
+			<option value="/playstation/board?board.id=e3">Electronic Entertainment Expo
+			
+			<option value="/playstation/board?board.id=eqoa">EverQuest: Online Adventures
+			
+			<option value="/playstation/board?board.id=flightsim">Flight Sim
+			
+			<option value="/playstation/board?board.id=tgs2006">From TGS 2006!
+			
+			<option value="/playstation/board?board.id=genji">Genji: Dawn of the Samurai
+			
+			<option value="/playstation/board?board.id=gretzky2006">Gretzky NHL 2006
+			
+			<option value="/playstation/board?board.id=hotshots">Hot Shots Golf Fore!
+			
+			<option value="/playstation/board?board.id=jakanddaxter">Jak and Daxter: The Precursor Legacy
+			
+			<option value="/playstation/board?board.id=jak2">Jak II
+			
+			<option value="/playstation/board?board.id=jakx">Jak X: Combat Racing
+			
+			<option value="/playstation/board?board.id=risetohonor">Jet Li - Rise to Honor
+			
+			<option value="/playstation/board?board.id=mercenaries">Mercenaries
+			
+			<option value="/playstation/board?board.id=mc2">Midnight Club 2
+			
+			<option value="/playstation/board?board.id=mlb06">MLB '06: The Show
+			
+			<option value="/playstation/board?board.id=nfs">Need for Speed: Underground
+			
+			<option value="/playstation/board?board.id=neopets">Neopets: The Darkest Faerie
+			
+			<option value="/playstation/board?board.id=superbowl">PlayStation Game Before the Game
+			
+			<option value="/playstation/board?board.id=eyetoy">PlayStation EyeToy
+			
+			<option value="/playstation/board?board.id=hdd">PlayStation 2 HDD
+			
+			<option value="/playstation/board?board.id=ps2na">PlayStation 2 Network Adaptor
+			
+			<option value="/playstation/board?board.id=ps3daily">PLAYSTATION®3 Daily Report
+			
+			<option value="/playstation/board?board.id=princeofpersia">Prince of Persia: Two Thrones
+			
+			<option value="/playstation/board?board.id=pursuitforce">Pursuit Force
+			
+			<option value="/playstation/board?board.id=puzzlestrat">Puzzle/Strategy
+			
+			<option value="/playstation/board?board.id=rcarsenal">Ratchet and Clank : Up Your Arsenal
+			
+			<option value="/playstation/board?board.id=ratchetclank2">Ratchet & Clank 2: Going Commando
+			
+			<option value="/playstation/board?board.id=ratchetdeadlocked">Ratchet: Deadlocked
+			
+			<option value="/playstation/board?board.id=rougegalaxy">Rogue Galaxy
+			
+			<option value="/playstation/board?board.id=siren">Siren
+			
+			<option value="/playstation/board?board.id=socom">SOCOM: US Navy Seals
+			
+			<option value="/playstation/board?board.id=socom2">SOCOM II: US Navy Seals
+			
+			<option value="/playstation/board?board.id=darkmirror">Syphon Filter: Dark Mirror
+			
+			<option value="/playstation/board?board.id=touristtrophy">Tourist Trophy
+			
+			<option value="/playstation/board?board.id=tribes">Tribes: Aerial Assault
+			
+			<option value="/playstation/board?board.id=tmbo">Twisted Metal Black: Online
+			
+			<option value="/playstation/board?board.id=monsters">War of the Monsters
+			
+	</select>
+	
+
+						
+				</td>
+			</tr>
+		</form>
+	</table>
+</td></tr>
+
+	
+		
+		
+
+
+
+
+
+
+
+
+
+		<tr><td colspan=1 class="userbar">
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<!--  show user bar -->
+
+		
+				<td class="userbar_text" width="100%">
+				<a href='https://secureus.playstation.com/registration/SignIn.aspx?signup&url=http%3A%2F%2Fboardsus.playstation.com%2Fplaystation%2Fboard%2Fmessage%3Fboard.id%3Djakx%26message.id%3D14262' class="userbar_text">Register</a> &nbsp;&middot;&nbsp; 
+				<a href='https://secureus.playstation.com/registration/mb_signin.asp?url=http%3A%2F%2Fboardsus.playstation.com%2Fplaystation%2Fboard%2Fmessage%3Fboard.id%3Djakx%26message.id%3D14262' class="userbar_text">Sign In</a>
+				&nbsp;&middot;&nbsp; 
+				<a href='/playstation/help_faq' class="userbar_text">Help</a>
+				
+				</td>
+			
+			<td class="userbar_text" align=right><img src="/i/p.gif" width=1 height=15 alt=""><br></td>
+			
+		</tr>
+		</table>
+		</td></tr>
+		
+		
+		
+
+
+
+
+
+
+			<tr><td colspan=1 class="navbar">            
+			
+					<a href='/playstation/' class="navbar_link">PlayStation.com Forums</a> <span class="navbar_sep">:</span> 
+					
+					<a href='/playstation?category.id=archives' class="navbar_link">Message Archives</a> <span class="navbar_sep">:</span> 
+					
+					<a href='/playstation/board?board.id=jakx' class="navbar_link">Jak X: Combat Racing</a> <span class="navbar_sep">:</span> 
+					
+					<span class="navbar_text">Re: Jak IV: Awakenings</span>
+					
+			</td></tr>
+			
+		
+<a name="content"></a>
+
+		
+	
+
+				
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<tr><td colspan=1 class="menubar">
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr> 
+		<td> 
+			
+
+
+
+
+
+
+	<table cellpadding=0 cellspacing=0 border=0 class=menubar>
+	<tr class=disabled>
+		<td height=28>&nbsp;&nbsp;</td>
+	
+		<td><img src='/playstation/i/skins/psx3/button_reply.gif' border=0 alt='Reply' title='Reply'></td>
+		<td>&nbsp;&nbsp;</td>
+		
+		<td nowrap><span class=menubar_text_dis>Reply</span></td>
+		<td>&nbsp;&nbsp;</td>
+		
+	</tr>
+	</table> 
+		</td> 
+		<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td>
+		
+			<td>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+			<table cellpadding=0 cellspacing=0 border=0 class=menubar id="message_options_table" 
+			
+				onClick="showLiMenu(this,'message_options','',true);" 
+				onDblClick="showLiMenu(this,'message_options','',true);" 
+				onMouseOver="this.className='menubar_selected';"
+				onMouseOut="this.className='menubar';"
+				
+			>
+			<tr class=clickable>
+				<td height=28>&nbsp;&nbsp;</td>
+				<td nowrap><span class=menubar_text>Message Options</span></td>
+				<td>&nbsp;&nbsp;</td>
+				<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Message Options' title='Message Options'></td>
+				<td>&nbsp;&nbsp;</td></tr>
+			</table>
+			
+	
+
+
+
+
+
+
+
+
+			<div id="message_options" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Thread as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Thread as Read</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Float this Thread to the Top</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Thread to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Thread to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+				<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/board?board.id=jakx');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jakx&message.id=14262&page=1&format=page');"><span class=menubar_text>Printer Friendly Page</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div></td> 
+
+	<td width="100%">&nbsp;</td>
+	<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td><a href="javascript:go('/playstation/board?board.id=jakx&page_of_message_id=14262');"><img src='/playstation/i/skins/psx3/button_message_listing.gif' border=0 alt='Message Listing' title='Message Listing'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td nowrap><a href="javascript:go('/playstation/board?board.id=jakx&page_of_message_id=14262');"><span class=menubar_text>Message Listing</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td>
+	<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td> 
+			<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td><a href="javascript:go('/playstation/board/message?board.id=jakx&thread.id=14006');"><img src='/playstation/i/skins/psx3/button_previous_message.gif' border=0 alt='Previous Thread' title='Previous Thread'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td nowrap><a href="javascript:go('/playstation/board/message?board.id=jakx&thread.id=14006');"><span class=menubar_text>Previous Thread</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td> 
+		<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td> 
+			<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td nowrap><a href="javascript:go('/playstation/board/message?board.id=jakx&thread.id=13650');"><span class=menubar_text>Next Thread</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td><a href="javascript:go('/playstation/board/message?board.id=jakx&thread.id=13650');"><img src='/playstation/i/skins/psx3/button_next_message.gif' border=0 alt='Next Thread' title='Next Thread'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td> 
+</tr>
+</table>
+</td></tr>
+
+		
+
+
+
+
+
+
+	<tr><td colspan=1>
+		<table cellpadding=3 cellspacing=0 border=0 width="100%">
+			<tr><td style="padding-left:10px;" class=linear_paging_text>Jump to Page: &nbsp;
+	
+			<span style="font-size: 11pt;"><b>1</b></span>
+			
+				</td>
+			</tr>
+		</table>
+	</td></tr>		
+		
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M14260"><td colspan=1>
+		<a name="M14260"></a>
+		<a name="U23950621"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Jak IV: Awakenings
+
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjakxm14260_table" 
+		
+			onClick="setId('14260');showLiMenu(this,'io_bjakxm14260','right',false);" 
+			onDblClick="setId('14260');showLiMenu(this,'io_bjakxm14260','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1424371'  class="auth_text"  style="font-weight:bold;" >	
+<span style='color:#FFCC00;'>CV24</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Bandicoot<br>
+			
+				Posts: 299<br>
+				
+				Registered: 04-30-2005
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1424371'>
+
+
+
+
+
+
+
+
+
+<img src="/playstation/i/icons/PlayStation/ped_dax_01.gif" width="37" height="37" border="0" alt="CV24" 
+			
+			/></a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jakx&view=by_date_ascending&message.id=14260#M14260">1</a> of 3
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 573 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<DIV>This is awesome!!!</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>JAK IV: AWAKENINGS <BR><BR><BR>The winged metal head never saw it coming. Somewhere, deep in its sleeping mind, it registered the faint wail of a peacemaker charging to full strength. Its razor sharp claws clenched and unclenched while the noise roused a dream of the day’s previous events. Blood. Screaming. The sweet taste of fresh meat. The metal head's wings rustled and its jaws clicked, but its full stomach kept it happily asleep. Almost supernaturally, its ears picked up the whisper of a hero slowly exhaling to steady his shot. Then, unimaginable pain as a ball of pure energy ripped into its guts. The bolts of electricity that threw the metal head out of its perch only made it seem to be alive and writhing in pain. The menace was dead on contact; not even alive long enough to let out a screech of agony. <BR><BR>"Bullseye!" Daxter screamed. Jak barely heard as he rose from his kneeling position and put the peacemaker back into the Javelin X. His eyes were focused on the second and third nests that the other two winged metal heads that had terrorized Spargus rose from. They circled and called to each other, then began flying toward Jaks car. <BR>"Get in Dax," Jak murmured, "This is where the work begins." his mind raced as he gunned the powerful engine. Two more. They killed nine in Spargus. Still full, they'll be slow. Don't get flanked. Sand jetted out from behind the Javelin X as the Eco Ultralight III's took hold in the sand and rocketed the vehicle toward the remaining two assailants. <BR>Jak's finger hovered tensely over the trigger as the distance between the car and the beasts rapidly disappeared. The metal heads flew in close formation, one nearly on top of another. <BR>"Fire Jak... Jak! Guns, boom, shoot now!" <BR>"A little closer, Dax, we only get one shot at this." <BR>"How much closer can you get!?!?!? KILL THE PEICES OF-" <BR>SHOOM! Four strike missiles erupted from the launcher built into the Javelin's frame. The winged metal heads reacted immediately, one flaring and rolling into a high corkscrew and the other cutting sharply left. <BR><BR>The Kras MX5 Advanced Strike Missile uses heat-seeking technology. Generally the target is an enemy racer's tailpipe, but the system is sensitive enough to lock onto the heat signature of almost all living things. Once the onboard computer assigns a target the four missiles coordinate to impact successively in the smallest area possible, thus inflicting the maximum amount of damage. The system has a flaw, though. It is only programmed to track one target. The sudden split of the metal heads broke one heat signature into two. The computer tried desperately to reconcile this anomaly as the beasts and missiles crossed paths in an intricate swirl. One missile, flying too low, detonated on a rock. The others, following their programming perfectly, turned and impacted just inches from where the first had hit. <BR><BR>"Damnit!" yelled Jak, throwing the handbrake and spinning toward the metal head that had broken left. The coil guns jumped to life, walking a storm of eco-depleted slugs toward the beast. A spurt of blood erupted from the metal head's body in tandem with a scream of pain and anger. The metal head tucked its wings and dropped behind a sand dune. "Watch that one Dax, I only clipped him." <BR>"Fine, fine, just take care of the one that's still flying!!!" <BR>"I'm on it." <BR>Blue flame burst from the Javelin X as it roared after the third metal head. It had leveled off from its dance with the missiles and was flying fast and low in the opposite direction. Machine streaked after beast, both pushing and breaking limits. Bursts from the coil gun echoed through the dunes, but the uneven terrain made it hard for the weapon to zero in on its target. The chase sped up a steep and uneven dune. <BR>"Jak there's a cliff on the other side! It's got wings, we don't!" <BR>"I know, I know! Get the mass inverter and fire it when I tell you." <BR>"Oooooooookay," Daxter dropped into the back seat and fumbled with the morph gun. "Gyro burster... needle lancer... mass inverter! Got it." <BR>"Dax?" <BR>"Yeah?" <BR>"You're holding it upsidedown." <BR>"Right! Got it." <BR>The metal head crested the hill and looked at the steep and sudden drop below it. Knowing the car would fall it began a slow, almost leisurely, arc upward, climbing to the perfect position to streak down on the plummeting vehicle. <BR><BR>"Now!" <BR><BR>A blue shockwave expanded from the Javelin just as it crested hill. Temporarily free from gravity the car continued on its course instead of falling. The metal head, deprived of control over its movement, writhed almost comically in space--right into the vehicle's crosshairs. The beast turned just far enough to see the sun glinting off the coil guns as they poured ammunition into it at 600 rounds per minute. <BR>"Booyah!" yelled Daxter, "Now why haven't we ever done that to Pecker?" <BR>"Just strap yourself in Dax. It's a long way down." <BR>The effect of the mass inverter wore off and the Javelin X plummeted toward the ground. It landed with a heavy crash that momentarily disoriented both its occupants. Jak moaned and checked the health gauge. It read roughly 1/4 health remaining. <BR>"Well that was unpleasant!" Daxter exclaimed. "Next time we do hero work you can handle more of the heroics and I'll help more with taking credit, okay? What the--?" <BR>A drop of dark red blood spattered on the framework right next to where Daxter was standing. Suddenly an ear-piercing screech filled the air. The Javelin X lurched off the ground and rolled. <BR>"Jaaaaaaaaaaak! Aaaaaaaaaaaaaaaaaaaaaaaaagh!" screamed Daxter as he was lifted into the air by the second metal head's powerful talons. <BR>"No!" Jak yelled, jamming in the accelerator. The frenzied chase that followed was a blur for Jak. His reflexes, his subconscious, handled the driving; the intricate process of navigating the hostile terrain. Jak's mind was focused on one thing: the small patch of orange held in the beast's claws. <BR>As the metal head neared its nest it began to ascend. Jak had a full lock with both his guns and his missiles, but he didn't dare shoot for fear of further injuring Daxter. Ahead a sharp outcropping of rock had caused sand to mound up around it, forming a small but steep incline. Jak throttled the Javelin toward it and let loose a burst of boost. The car flew high into the air; sending Jak close, so close, to the metal head and his friend; but not close enough. Jak could see the pained expression on Daxter's face as he began to drop. Suddenly all the racing of his mind was replaced by a strange calm. Jak began to glow as a pure luminescence rippled across his body. Wings sprouted from his back as he leapt from the car. One powerful thrust put him level with the metal head. He grabbed onto the monster's leg. <BR>"Jak," Daxter said faintly, "help me." <BR>Jak's eyes faded to pitch black. The light tendrils of his wings became webbed with currents of dark eco. Jak's free arm became opaque and milky as claws sprouted from his hands. With an echoing roar Jak ripped open the metal head, cleaving it messily into three parts. Then, pain; exhaustion more terrible than anything he had felt before. His last thought was to grab Daxter before he blacked out from the fall. Together the precursor and this new creature, half light, half dark, plummeted toward the earth. <BR><BR>Zoomers are looked down on by wastelanders. The hovering vehicles make for efficient transport around urban areas, but the gritty conditions of the desert wreaks havoc with the delicate anti-grav systems. Besides, a little zoomer just doesn't have the punch that a rumbling engine and heavily-treaded tires bring to the table. <BR>Keira wasn't worried about that. She'd put over 100 hours into her hoverbike and trusted it on any terrain. The whether-proof casing she'd put around the engine and repulsers was in perfect condition. The loose sand just meant it was a little less responsive; almost the same as if she was driving over water. That adjustment was handled by the back of her mind as she sped over the dunes, though; there were bigger things to worry about. When Jak hadn't returned by nightfall a search party was formed. After a sleepless night of planning, dawn's first light saw a swarm of search vehicles burst from Spargus' gates. Keira's zoomer jetted out in front of the search pattern toward the suspected location of the winged metal heads' nests. <BR>"Keira," Ashelin's voice crackled over the radio, "we're all worried about Jak, but you need to slow down and wait for the rest of us. We don't know if those monsters are still--" <BR>Keira clicked off the radio and fought back tears. She'd waited long enough. Last night Kleiver had literally had to hold her back from driving out into the desert at night. She had locked herself in her room while the others had poured over maps and assigned areas of responsibility. Jak. Where is he? <BR>The desert gave no answer. She could only watch as the HUD she had installed herself ticked off the distance between her and the cliffs that the winged metal heads had been seen flying towards. <BR>She could see the cliffs now, and her attention flicked between the sky and the ever-rockier terrain. Keira's zoomer roared past a sharp outcropping of rock and crested a dune. On the other side was exactly what she didn't want to see: the burnt-out shell of Jak's Javelin X. <BR>"Oh my god..." The reality of it washed over her. "Oh my god oh my god oh my god..." Keira fumbled with the radio to turn it back on. This couldn't be happening. Jak. This couldn't be happening. Finally the radio activated. <BR>"--ell should I know? She turned off her radi--" <BR>"I'm here," Keira choked, "come quick." <BR>Then, Keira cried. <BR><BR>To the ordinary man he appeared a colossus, to those under him, a god. He had killed and destroyed, built and controlled. His powerful frame filled the room he sat meditating in. His face was covered by a red mask. It was carved from wood, and leered hideously at anyone brave enough to stand before him. Some said it was to instill fear, others said it was because his face was even more fearsome. <BR>A small moan sounded behind him. First the mask, then the massive shoulders turned. The behemoth rose as far as the ceiling would allow and stood over the figure that was slowly rousing to consciousness. He knelt and waited with incredible stillness as Jak’s face contorted, relaxed, and contorted again; his mouth half-forming half-words that rose from his subconscious. His eyes fluttered and then opened to the mask over him. <BR>“Gah!” Jak’s first punch was stopped short by the monster’s surprisingly agile hand, and the other thudded harmlessly against the behemoth’s bare chest. Jak tried to rise, but was overwrought with fatigue. The giant was again motionless as Jak fought to keep conscious. <BR>“You,” the mask said in a deep voice that was quiet but overpowering, calm but threatening. “You are the demon, yes? You have killed many of my men.” <BR>Jak stared the mask. “I don’t understand.” <BR>“You are weak now, but when you fight you are strong. I saw the metal head, and the orange one. Are you not the demon?” <BR>“Where’s Daxter, the orange one?” Jak again struggled to sit upright, but failed. <BR>“He is as you were. Gorhuhn. Unawake.” <BR>Jak’s jaw clenched. The mask remained motionless. <BR>“Where is he?” <BR>“He is in our captivity, as are you. This angers you. Can you not change like my men say you do?” <BR>“You better hope to hell I can’t,” Jak growled through his fatigue. The rage burned inside him, but the tiredness overwhelmed it. “Who are you?” <BR>“I am Khan. My people, those you call the marauders, call me Shogrus. Master. You are?” <BR>Jak glared at him. “The Demon.” <BR><BR>Ashelin sat tensely in the gunner’s position of the Gila Stomper. The crosshairs of the high-velocity coil gun swept across the growing cliffs. <BR>“Jak sure picked one hell of a place to fight,” she muttered. <BR>“No **bleep**,” Torn replied from the driver’s seat. “Swing around. I’ve got a metal head nest dead ahead at elevation 2-2-6.” Ashelin’s gun pivoted into position. She activated the zoom feature. <BR>“You HAD a metal head nest at 2-2-6. Not much left of it now.” She looked away from the scope. “Jak’s been here.” <BR>Torn’s free hand habitually brushed the handle of the long curved dagger on his back. It had been his father’s until… until Praxis had given Torn a reason to fight. Sig’s voice crackled over the radio. <BR>“Found a metal head here.” <BR>“One of the three that attacked yesterday?” Torn asked, putting both hands back on the wheel. <BR>“From what I can tell. It’s got enough slugs in it to take out an Anvil RXT.” <BR>“Jak?” <BR>“Sure as hell wasn’t marauders.” <BR>“We’re closing on Keira’s position,” Ashelin interrupted, “meet us there.” <BR>Keira’s zoomer, with Keira sitting beside it, knees pulled to her chest, came into view. The Gila Stomper ground to a halt as Torn and Ashelin took in the wreckage at the bottom of the dune. Ashelin knelt beside Keira as Torn maneuvered closer to what was left of the Javelin. <BR>“Oh, baby…” she said as Keira cried silently. <BR>“What happened here?” Torn asked, jumping out and examining the shell. <BR>“The crash caused one of the combustion valves to over-pressurize,” Keira sniffed and brushed a strand of hair from her face. She had not spent her time waiting for her friends idly. “The undercarriage must have been damaged ahead of time ‘cause the safety cutoff didn’t--” she choked, “--didn’t activate.” <BR>“And the explosion fed straight to the gas tank,” Torn finished for her. He eyed the car sadly. “Jak wouldn’t have crashed like this.” He knelt. “You said the damage to the undercarriage…” <BR>“Must have happened previously,” Keira said. Talking released some of the immediate pain. “My guess is from a high controlled drop; at least two hundred feet.” <BR>“Something Jak could have pulled off,” said Ashelin. <BR>“One problem,” Torn continued, “Where’s the bod-- dy?” He regretted the words as soon as he said them. Keira just shook her head and buried her face in Ashelin’s shoulder. Ashelin shot her boyfriend a look. “I-- mhm!” Torn kicked himself inwardly. His hand brushed the dagger handle. “I didn’t mean that like it sounded. Jak and Daxter are survivors. They’re alive.” <BR>“Look at me, hon,” Ashelin said, separating Keira far enough to make eye contact. “We’re gonna find him. We’re gonna find both of them.” <BR><BR>Daxter awoke to the gaping jaws of a metal head. <BR>“Gah!!!” Reflex told him to turn and run, but crude leather restraints on his arms held him in place. Daxter struggled desperately against them for a full ten seconds before he realized he hadn’t yet been eaten. Slowly opening his clenched eyes he saw that the snarling head inches from his face was only PART of a metal head. Where the head should have connected to a body was a mess of shredded tissue. Lying behind the head were two more sections of the metal head that Jak had ripped apart. Then the smell hit; the horrible, putrid smell that overwhelmed the room he was in. “Ugh, even a dead metal head isn’t a good metal head.” <BR>“You speak the truth,” boomed a voice. <BR>“Gah!!!” Daxter yelled again in surprise. A behemoth of a man materialized out of the shadows. His face was covered with a red mask. <BR>“The Machdem, those not of this world, have been the bane of our kind since the scribes first recorded their existence.” The mask came closer. “Your friend is very… adept, at killing them. There is something on the inside that helps him, yes?” <BR>“Look, Mr. Giant, sir, I’m not sure where this is headed,” Daxter rambled nervously. “What say we get me outa the cuffs and out of the smell and talk things over a bit.” <BR>“Prisoners do not dictate terms. You’re friend, the Demon, tell me of him.” <BR>“Jak. Where is Jak?” <BR>“That is of no concern to you.” <BR>“Up yours, Bigfoot! I ain’t talkin’ till I see my pal.” <BR>“You fail to understand your situation, prisoner!” Suddenly the mask was very close and knife rested on Daxter’s throat. <BR>“Okay okay okay!” yelled Daxter, cringing equally from the knife and the mask. “Jak, uh, he’s a good guy. Well built, yellow-green hair. Personally, I think he needs to work on his sense of humor. I mean I’ve never seen the guy laugh. Oh oh-- He’s got this thing with commitment too. Drives the women in his life up a wall. You wanna know how long it took him to kiss his girlf--” <BR>“I do not care about this!” interrupted the behemoth holding Daxter at knifepoint. “Tell me of the Demon. What makes him this way?” <BR>Just then an inhuman roar sounded in the distance, followed by shouts of panic. The mask turned quickly to the door, then back to Daxter. With a swift motion the handle of the knife knocked Daxter unconscious again. As he slumped forward against his restraints, his interrogator rose and bolted out the door. <BR><BR>Torn was in the doghouse, Keira was spent emotionally, and Ashelin needed someone to maim. Those were the first things Sig noticed as he pulled up. Torn stood next to the Gila Stomper, staring blankly into the burnt out Javelin X. Keira was folded up against her zoomer while Ashelin paced toward Sig’s Howler 99 with a hand on the holster at her hip. <BR>“Nothing,” she said. “No bodies, no tracks, no sign of a struggle after the crash…” <BR>Sig lifted his peacemaker out of the vehicle. The gun was covered with nicks and scratches, but in the hands of its owner it was more deadly than an entire army of metal heads. That fact had been proven on too many occasions to count. <BR>“We’ll see about that.” Sig walked slowly toward the car. The sands told him all he needed to know about the crash. The slope of the crater closest to him said the Javelin had landed sideways. One and a half rolls formed the spread of debris leading to a second crater. The pattern of blackened rocks around the perimeter told of the explosion that vaulted the car to its final resting place. Sig paused at the blackened crater, then paced off twenty steps to the left. He stopped, brushed around in the sand at his feet, and turned to his friends. <BR>“No one was in the Javelin when it exploded.” <BR>“How do you know that?” Torn asked, walking towards the spot where Sig stood. <BR>“You don’t survive long in the wastelands without learning how to read the desert,” Sig said as he brushed past Torn. “If they were in the car, their bodies would be where you’re standing now. There’s not even blood in the sand.” <BR>“You can tell that from the desert?” Torn asked, but Sig was already focused on something else. He ran past the Javelin and began searching the sand behind it. After about twenty yards he beckoned everyone over. <BR>“Here, see that ditch? It’s too uniform. Runs counter to the rest of the grain.” <BR>“Looks like the kind of impact a force field of some sort might make,” said Ashelin, peering over Sig’s shoulder. Sig sniffed. <BR>“You smell that, cherries? Blood.” Again he knelt in the desert and began to dig. A few inches beneath the ever-changing top layer, the sand was stained crimson in areas. Around the odd crater it showed up in small patches, but a few yards beyond it a large pool had collected, seeping deep into the sand. The lower levels were still wet. <BR>“There’s no way this is Jak’s blood, right?” asked Keira. She looked to Sig for confirmation, but his back was turned. He was crouched at the perimeter, still brushing at the sand. Suddenly he rose. <BR>“Marauders.” <BR>“This is marauders’ blood?” asked Ashelin incredulously. <BR>“No, this pattern of blood,” Sig pointed to the area at his feet, “is from wheel treads. If Jak’s alive, he’ll be in the marauder fortress.” <BR>“Oh, God,” moaned Keira. <BR>“We’d need a small army to storm that place,” said Ashelin. “A rescue there is gonna cost us lives.” <BR>“Maybe not,” said Torn from behind. He drew his dagger in an intricate twirl as his eyes narrowed. “Keira, I’m gonna need your zoomer.” <BR><BR>Three figures lay in the streets of the marauder stronghold. Two were dead. The first of the two had been killed when a dark blast blew open the door he was guarding. The second still convulsed with dark eco where four black claws had ripped open his chest. Khan took no note of them. The third figure lay unconscious in the street. His skin was still fading from milky-white back to its normal color. The only motion was his fist clenching and unclenching. <BR>“I have had enough of this.” Khan ripped Jak from the ground and slammed him against the wall so the two were at eye level. Jak moaned; conscious enough now to be aware of the pain. “Where do your powers come from!?!? How do you unleash this monster!?!?” <BR>“E--” Jak started to fade and Khan slammed him against the wall again, “eco.” Jak’s mind fumbled through what had just happened. He had felt his strength return and, after making sure it was really back, had summoned his dark powers. His hatred focused on the door and the life force behind it. A roar and a blast of dark energy had erupted from him. He turned to the second guard standing on his right. Lunge. Slash. Death. He thrived on it; reveled in it. Then his powers had just... left. No, not left, that was wrong. He could still feel the power inside him, but it was now inaccessible. Any attempt to tap into it filled him with pain and weariness. “Dark eco.” <BR>“I know this substance.” The mask remained frozen for a moment in thought. “It comes from the Machdem. They are made of it.” Suddenly the chokehold on Jak’s neck relaxed and he dropped to the ground. Khan turned and strode away. He turned a corner and burst into a small room. Daxter, unconscious, was still slumped against his restraints. Khan grabbed the decapitated head of the metal head that lay in front of the small figure, and stormed back out into the streets. He flung the mass of tissue down in front of Jak. As if pulled by a magnet, the dark eco contained in the severed head flew to Jak’s body. He winced at the familiar pain, like the stick of a needle to a heroin addict, as the eco penetrated his skin. Jak could feel both the dark eco and the hate inside him, but still he couldn’t tap into his powers. It was as if a barrier, an emptiness, kept the two from fusing into the monster that could easily slay everyone watching him lie helplessly in the street. Something was missing. <BR>“Liar!” the red mask roared. Khan kicked Jak into the wall. “Prepare another holding cell.” The hideous mask leaned close to Jak’s face. “You are useless to me if you do not know how to control your powers. And the marauders are harsher with the useless than even those of Spargus. Tonight I will kill your little friend in front of you and then drive this,” he drew the dagger that had knocked Daxter unconscious, “into your heart.” <BR>Jak roared in anger and landed a punch square against the red mask. It laughed at him. Jak only remained conscious long enough to hear Khan order “Take him away.” <BR><BR>The heavily modified zoomer sped through the darkness. The forward lights that would usually illuminate its path were turned off. Keira leaned low over the controls, brow furrowed in concentration. Torn sat behind her, bandanna up and goggles down against the stinging wind. His hand reached up to the small switch on the side of his goggles and, with a faint whine, his view of the dark desert was thrown into bright yellows and reds. <BR>“The thermal vision is still ineffective,” he said. “Any heat signals are just going to blend in with the rest of the desert.” <BR>“Don’t worry, the sands cool quickly once the sun is down. My HUD shows three more minutes till arrival. By then the sands should be cool enough to distinguish from body heat. Besides, the fortress is surrounded by a lake.” <BR>“I know, I know. But you know as well as I do I’m counting on the thermal vision to find Jak, and I can’t exactly go knocking on doors if it doesn’t work.” Torn flipped the switch again. It took a few seconds for his eyes to readjust to the darkness. For a few moments the only sound was the rush of the zoomer’s engines. <BR>“Torn, I want to say thank you again. This means a lot to me.” <BR>Torn smiled wryly. “Just show your appreciation by living up to your reputation as a pilot.” <BR>“Psh,” Keira dismissed him, “I could do this with my eyes closed.” <BR>Torn looked at the impenetrable darkness surrounding him. “You might as well be.” <BR><BR>The marauder lookout tower stood a good thirty feet above the fortress walls. It was simple; open to the night air with low walls, a thatched roof, and a medium sized anti-vehicle turret. It was built for spotting an attack rather than defending against one. The single guard manning the tower wasn’t looking for an attack, though. He was facing into the fortress, watching the streets below. He could see the Shogrus, followed by a small crowd, approaching the first prisoner’s hut. The Shogrus entered it momentarily and came out holding a small unconscious orange figure in his hand. The tower guard had only heard rumors of this funny creature, and strained his eyes to see it. So intent was his focus that he almost missed the soft roar of an approaching engine. <BR>He turned, confused, to the black desert. He thought he could barely make out something flying close to the ground. The guard looked closer, and was blinded as the zoomer’s headlights flared to life. He stumbled backwards for the turret as Keira and Torn sped towards him. He found the trigger and began firing towards the blinding light that was screaming towards the tower. Keira pulled the zoomer into a sharp corkscrew over the lookout tower that peaked inches from the thatched roof. The crowd in the streets below turned and watched the zoomer streak over them and into the desert on the other side of the stronghold. The surprised tower guard jumped from his **bleep**d-facing turret and watched the zoomer disappear. <BR>“Idiot thrill-seekers,” he mumbled. <BR>Above him a dark figure crouched on the thatched roof. There was a slight rustling as the figure swung inside the lookout tower, and the guard turned just in time to watch a long curved blade flash across his throat. <BR><BR>The closest thing to the guard tower was the thick wall surrounding the fortress. No good, Torn thought, it was covered in layers of broken glass. Torn looked down. The closest house was a good fifty foot drop, with at least twenty feet separating it from the tower. The only other alternative was the ladder leading to the tower, exposed and in plain sight. Torn looked at the house again and turned on his thermal vision. To his satisfaction he was able to see his environment in fair detail. The house was empty. That was his way down. Torn looked over the edge and saw the guard tower was supported only by for giant poles of wood. They glowed dark yellow in the thermal vision. Torn swung himself over the low wall of the tower, now hanging over what seemed like an infinity of open space, and took a deep breath. He let himself go and fell the short but terrifying distance to the pole below. His arms wrapped around the pole and his feet dug into it. He embraced it as hard as he could to slow his momentum. The pole was not entirely smooth, and Torn felt one of his shirtsleeves rip. He came to a stop and waited for his body’s quivering death grip to relax enough for him to shimmy around the pole under the shadow of the guard tower. He slowly worked his way downward as his mind raced. Twenty feet to clear horizontally, that would mean at least twenty—probably thirty feet vertically… This wasn’t going to be pretty. <BR>As Torn lowered himself he watched the crowd of people below through his thermal vision. From this distance the heat signatures of individual people blurred together, but there was one in the lead that loomed over the rest. The whole city seemed out. Torn scanned the buildings around him and quickly found what he was looking for. Through two rows of empty buildings he saw the heat signatures of four men standing outside a door. Inside was a solitary figure lying down. It had to be Jak. <BR>Torn had now shimmied about 25 feet down the large pole. He looked down at the roof of the house across from him. It seemed very far away. His brow furrowed, the crowd of marauders, though oblivious to his presence, was moving through the streets. It was only a matter of time before he was noticed in this exposed position. Now or never. Torn turned so his back was facing the building below—or rather the vast space above the building below—and drew his knees as close to his chest as he could. With a grunt he exploded away from the pole, throwing himself into a slow, graceful backflip. Torn fixed his eyes on the roof as he fell, shutting out the air howling past his ears and the feeling of nausea that came from being inverted so high above the ground. The roof screamed towards him. Torn completed the revolution and gritted his teeth. <BR>The landing was surprisingly soft. The second Torn’s legs touched the roof he tucked into a backwards roll. The roof seemed to give a little under him and he came out of the roll quite painlessly. Somewhat confused, he looked closer at the roof. What had looked solid from above was actually some kind of heavy cloth supported by a lattice of taught ropes. <BR>“Nice to see something go right” Torn muttered. He instinctively checked that his knife and guns were in place and looked again towards Jak. Torn could reach the hut Jak was imprisoned in by jumping from roof to roof. He rose to his feet and tensed. The crowd was winding its way through the streets toward the hut. He would have to be fast. <BR><BR>The wasteland is quiet at night; almost peaceful, if ever the wasteland could be called peaceful. The darkness, the stillness, the emptiness feel like the hood over a condemned man’s head. To Keira the silence was deafening. Her imagination put the silhouette of the marauder stronghold where it should have been on the horizon, though she knew it was too dark for her to possibly make it out. She and her zoomer stood next to a large rock a little over a half-mile from the fortress. Her ears strained desperately for some noise from the distance, even though she knew any sound from the fortress loud enough for her to hear would mean Torn had failed. Instead she stared in the direction of her zoomer; just close enough to see in the night. Though it made no sound, she knew the com unit would signal her to action when she was again needed. <BR>Any minute now, any second. How long would Torn take? How long did he have? Keira closed her eyes—not much difference—and began to visualize again her approach route. <BR>“You must leave this place.” <BR>Keira’s heart jumped up her throat. The voice sounded right behind her, and it was all she could do to contain a yelp of fear and surprise. She threw her back against the rock and drew a small pistol from a compartment in the zoomer. The small figure in her sights simply stared at her. <BR>“Seem?” <BR>The small monk simply raised her hand and threw her fingers into a tumble of symbols. <BR>“The one who is both dark and light is safe. Your presence only invites catastrophe. You must leave this place.” <BR>“Seem,” Keira hissed, “what the hell are you doing out here?” Her mind fumbled with the impossibility of the situation. <BR>Again Seem’s fingers kicked through a mysterious progression of signs. “I go where I am bidden.” Her painted face bore a kind of superior sadness that bothered Keira. “You must as well. Do not return to the stronghold.” <BR>“My friends are counting on me,” Keira said in aggravation and bewilderment. “How do you know about any of this?” <BR>Again Seem’s fingers danced. “It is not what I know, but what you do with my knowledge.” She pointed at the zoomer. “Do not respond. Return to the safety of your city.” <BR>Keira’s heart jumped again as a single, low pitch beep sounded from the zoomer. She whirled and saw that the red indicator light was on. Torn had activated his beacon. She turned back to Seem—only the empty desert looked back at her. Keira strained her eyes, but the darkness gave no sign that Seem had ever been there. Keira exhaled in confusion, then jumped on her zoomer. It purred to life and kicked up sand as its anti-grav boosters spurred it into the night. Torn’s signal glowed ominously in the center of the HUD. <BR><BR>Torn’s right leg burned in pain. He had landed too hard on his last jump, and his leg had punched through the roof. The house had been unoccupied, but by the time he had pulled himself back up the parade of marauders was passing through the final alleyway he needed to jump. Jak tried putting weight on his leg and winced. It was sprained at best, probably worse. The pain distracted him from the small beacon strapped to his left leg; the small switch now jarred into the on position. <BR>Jak was being held in the building directly across from torn. The crowd was passing behind the sturdy hut and would turn at the end of the alley to approach the front. Jumping over the crowd would almost certainly mean being seen, and Torn wasn’t even sure he could make the jump anymore. He looked desperately around him. The building he was on was the only one he could possibly clear the alley from. Waiting for the crowd to pass was not an option, time was running out. <BR><BR>In the lead of the morbid parade, a small orange figure lay unconscious in Khan’s angry fist. The depths of Daxter’s subconscious were in turmoil. Strange images foreign to Daxter’s mind slipped in and out of the smoky blackness. Come back. He needed to come back. An explosion. So far down. Another. Another like him. He needed to come back. His friends needed him. He could hear his heartbeat. An explosion. A crash. A voice; a familiar voice. A scream of agony that had nothing to do with physical pain. Jak. <BR>Daxter began to climb towards consciousness. Jak needed him. The surface came nearer, and all the pain and weariness from the past day came back to him. He didn’t care. He had to fight, to save the day. Daxter’s eyelids fluttered, and he remembered where he was. He was held helplessly in the grip of the hideous red mask. <BR><BR>Jak sat bolt upright, breathing hard. They were back. His powers were back. Jak looked at his hands. How long would they stay this time? His hands clenched to fists. Long enough. He would make it long enough. Khan. He would find Khan, and he would kill him. <BR><BR>As Keira rocketed towards the fortress she dared to let herself hope. If Torn had signaled so quickly it must mean that he made it in and out unseen. He must be waiting on a rooftop with Jak and Daxter now. Seems warning slipped from her mind as she gunned the throttle. In less than a minute she would see Jak—her Jak—again. <BR><BR>Torn drew one of the pistols from his hip and unsheathed his dagger. The blade wove through his fingers faster than the eye could follow. <BR>“No one lives forever,” Torn muttered, and gathered himself to jump. <BR></DIV>
+						<br>&nbsp;<p><div style="width: 520; height: 150; overflow: hidden;">
+						
+					<a href="http://photobucket.com" target="_blank"><img src="http://i50.photobucket.com/albums/f301/Extremegamer24/Wallpapers/Yondaime-Signature.jpg" border="0" alt="Photobucket - Video and Image Hosting"></a>
+					</div>
+						
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>06-08-2006</span> <span class=time_text>06:59 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jakx&message.id=14260&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjakxm14260" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jakx&message.id=14260');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jakx&message.id=14260#M14260');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jakx&message.id=14260&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M14261"><td colspan=1>
+		<a name="M14261"></a>
+		<a name="U23950722"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: Jak IV: Awakenings
+
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjakxm14261_table" 
+		
+			onClick="setId('14261');showLiMenu(this,'io_bjakxm14261','right',false);" 
+			onDblClick="setId('14261');showLiMenu(this,'io_bjakxm14261','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1424371'  class="auth_text"  style="font-weight:bold;" >	
+<span style='color:#FFCC00;'>CV24</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Bandicoot<br>
+			
+				Posts: 299<br>
+				
+				Registered: 04-30-2005
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=1424371'>
+
+
+
+
+
+
+
+
+
+<img src="/playstation/i/icons/PlayStation/ped_dax_01.gif" width="37" height="37" border="0" alt="CV24" 
+			
+			/></a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jakx&view=by_date_ascending&message.id=14261#M14261">2</a> of 3
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 570 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	" 
+	>
+	<DIV>This takes a long time to read this!</DIV>
+						<br>&nbsp;<p><div style="width: 520; height: 150; overflow: hidden;">
+						
+					<a href="http://photobucket.com" target="_blank"><img src="http://i50.photobucket.com/albums/f301/Extremegamer24/Wallpapers/Yondaime-Signature.jpg" border="0" alt="Photobucket - Video and Image Hosting"></a>
+					</div>
+						
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>06-08-2006</span> <span class=time_text>07:04 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jakx&message.id=14261&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjakxm14261" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jakx&message.id=14261');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jakx&message.id=14261#M14261');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jakx&message.id=14261&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	<tr id="M14262"><td colspan=1>
+		<a name="M14262"></a>
+		<a name="U23951038"></a>
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		
+	<tr>
+	
+		<td class="subjectbar" align=left style="padding:0px;padding-left: 10px;padding-right: 10px;">
+		
+		&nbsp;</td>
+		
+	<td bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	<td class="subjectbar" height="20" style="font-size: 8pt;padding-left:10px;" width="100%">
+		Re: Jak IV: Awakenings
+
+			&nbsp; <nobr><span style="font-size: 8pt;">[ Edited ]</span></nobr> 
+			
+	</td>
+	
+		<td class="subjectbar" align=right style="padding:0px;padding-right:10px;">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 id="io_bjakxm14262_table" 
+		
+			onClick="setId('14262');showLiMenu(this,'io_bjakxm14262','right',false);" 
+			onDblClick="setId('14262');showLiMenu(this,'io_bjakxm14262','right',false);" 
+			
+		>
+		<tr class=clickable>
+			
+				<td nowrap><a class=subjectbar_text style='font-size: 8pt;'>Options</a></td>
+				
+			<td>&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Options' title='Options'></td>
+			<td>&nbsp;</td></tr>
+		</table>
+		
+		</td></tr>
+		 <tr>  <td class="msg_user_cell" width="150" valign=top> 
+			 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=373270'  class="auth_text"  style="font-weight:bold;" >	
+<img src='/i/skins/playstation/ps-mod.gif' border=0 alt='Genre Moderator' title='Genre Moderator'> <span style='color:#CC0000;font-weight:bold; '>ButterflyBangs</span></a>
+			<br>
+			
+			<span style="font-size: 8pt;">
+			Genre Moderator<br>
+			
+				Posts: 11883<br>
+				
+				Registered: 08-13-2000
+				
+			</span>
+			
+
+
+			
+			<br>
+			
+				<img src="/i/p.gif" height=8 width=150 border=0 alt=""><br>
+				
+			<a href='/playstation/view_profile?user.id=373270'>
+
+
+
+
+
+
+
+
+
+</a><br>
+			
+
+
+			
+			<p>
+			
+
+
+
+
+
+
+
+
+
+<span style="font-size: 8pt; font-weight: normal;">
+Message <a href="/playstation/board/message?board.id=jakx&view=by_date_ascending&message.id=14262#M14262">3</a> of 3
+</span>
+
+			<br><img src="/i/p.gif" width=1 height=6><br>
+			<span style="font-size: 8pt; font-weight: normal;">
+			
+					Viewed 568 times<br>
+					
+			</span>
+			
+		</td>
+		<td rowspan=2 bgcolor="#41403e" width=1><img src="/i/p.gif" height=1 width=1 border=0 alt=""><br></td>
+	
+	<td colspan=2 class="msg_text_cell" width="100%" valign=top style="text-align: justify; 
+	
+		background-color: #3e3e3e; 
+		
+			background-image: none;
+			
+		background-repeat: repeat-x;
+		" 
+	>
+	<DIV></DIV>
+<DIV></DIV><BR>
+<BLOCKQUOTE>
+<HR>
+CV24 wrote: 
+<HR>
+</BLOCKQUOTE>These forums are reserved for talking about the game and not posting fan fiction. (See rules 7 &amp; 8 of the <A href="http://www.us.playstation.com/site.aspx?id=29" target=_blank>Rules Of Conduct</A>.)<BR><p>Message Edited by Sailor Star* on <span class=date_text>06-08-2006</span> <span class=time_text>10:47 PM</span><br>&nbsp;<p>The views expressed in this message are in no way the official views of SCEA and are of a personal nature. 	
+	</td></tr>
+	<tr>
+	
+		<td class="msg_date_cell" valign=bottom nowrap>
+		<span style="font-size: 8pt; font-weight: normal;">
+		 <span class=date_text>06-08-2006</span> <span class=time_text>07:19 PM</span>
+		</span>
+		</td>
+		 <td colspan=2 class="msg_rating_cell" valign=bottom nowrap  style="background-color: #3e3e3e;" 
+		>
+		
+			&nbsp;
+			
+			<br><br><a href="javascript:lipopup('/playstation/notification?board.id=jakx&message.id=14262&notification.type=1', 'notification', 600, 460, 'yes', 'yes')" class=text_smallest><u>Report Abuse to a Moderator</u></a>
+			
+		</td>
+		
+	</tr>
+	</table>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+			<div id="io_bjakxm14262" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark Message as New</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Bookmarks</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Add This Message to My Subscriptions</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('http://boardsus.playstation.com/rss/message?board.id=jakx&message.id=14262');"><span class=menubar_text>Subscribe to this message's RSS Feed</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+				
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/message?board.id=jakx&message.id=14262#M14262');"><span class=menubar_text>Highlight This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" nowrap><a href="javascript:go('/playstation/board/print?board.id=jakx&message.id=14262&format=one');"><span class=menubar_text>Print This Message</span></a></td>
+			<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+			
+			
+			
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>E-Mail this Message to a Friend</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+				
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Report Abuse to a Moderator</span></td>
+	<td width=20><img src="/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+	
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div>
+	
+	
+
+		
+	</td></tr>	<!-- /cache:cache -->
+	
+
+			
+		
+
+
+
+
+
+
+	<tr><td colspan=1>
+		<table cellpadding=3 cellspacing=0 border=0 width="100%">
+			<tr><td style="padding-left:10px;" class=linear_paging_text>Jump to Page: &nbsp;
+	
+			<span style="font-size: 11pt;"><b>1</b></span>
+			
+				</td>
+			</tr>
+		</table>
+	</td></tr>		
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<tr><td colspan=1 class="menubar">
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr> 
+
+	<td width="100%">&nbsp;</td>
+	<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td><a href="javascript:go('/playstation/board?board.id=jakx&page_of_message_id=14262');"><img src='/playstation/i/skins/psx3/button_message_listing.gif' border=0 alt='Message Listing' title='Message Listing'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td nowrap><a href="javascript:go('/playstation/board?board.id=jakx&page_of_message_id=14262');"><span class=menubar_text>Message Listing</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td>
+	<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td> 
+			<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td><a href="javascript:go('/playstation/board/message?board.id=jakx&thread.id=14006');"><img src='/playstation/i/skins/psx3/button_previous_message.gif' border=0 alt='Previous Thread' title='Previous Thread'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td nowrap><a href="javascript:go('/playstation/board/message?board.id=jakx&thread.id=14006');"><span class=menubar_text>Previous Thread</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td> 
+		<td>	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td> 
+			<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td nowrap><a href="javascript:go('/playstation/board/message?board.id=jakx&thread.id=13650');"><span class=menubar_text>Next Thread</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td><a href="javascript:go('/playstation/board/message?board.id=jakx&thread.id=13650');"><img src='/playstation/i/skins/psx3/button_next_message.gif' border=0 alt='Next Thread' title='Next Thread'></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td> 
+</tr>
+</table>
+</td></tr>
+
+			
+	
+
+
+
+
+
+
+
+			
+
+
+
+
+
+
+
+
+
+
+
+<tr><td colspan="1" class="searchbar">
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr><td><img src="/i/p.gif" border=0 width=100 height=2 alt=""><br></td></tr>
+		</table>
+		
+	<table cellpadding=0 cellspacing=0 border=0 width="100%">
+	<tr>
+	
+			<form name="li_search" 
+		 
+			action="/playstation/search">
+			
+			  	<input type="hidden" name="board_id" value="jakx">
+				
+		<input type="hidden" name="submitted" value="true">
+		<td valign=center>
+		
+			<input class="input" type="text" size=30 name="q" value=""></td>
+			
+		<td>&nbsp;</td>
+		
+			<td nowrap><a href="javascript:document.forms['li_search'].submit();" onMouseOver="self.status='Search Board';return true;" onMouseOut="self.status='';return true;"><img src='/playstation/i/skins/psx3/button_search.gif' border=0 alt='Search Board' title='Search Board'></a></td></form>
+			
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+		<td nowrap style="font-size: 7pt;">
+		
+			&nbsp;<a href='/playstation/search?type=user' class="searchbar_text" style="font-size: 7pt;">User Search</a>
+			
+				&nbsp;<span style="color: 999999;">&middot;</span>&nbsp;
+				
+			<a href='/playstation/search?advanced=true' class="searchbar_text" style="font-size: 7pt;">Advanced</a>
+			
+		</td>
+		
+	<td nowrap style="font-size: 7pt;" width="100%" align=right>
+		&nbsp;
+	</td>
+	
+		
+		<td align=right>
+		
+
+
+
+
+
+
+<a href="http://www.lithium.com/bounce.asp?community.id=playstation" target="_blank">
+<img src='/playstation/i/skins/psx3/button_lithium_logo.gif' border=0 alt='Powered By Lithium' title='Powered By Lithium'>
+</a>
+<br>
+
+
+		</td>
+	
+	</tr></table>
+
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr><td><img src="/i/p.gif" border=0 width=100 height=1 alt=""><br></td></tr>
+		</table>
+	
+
+</td></tr>
+
+			
+	
+
+		</table>
+		
+	
+		
+
+
+
+
+
+
+
+
+	 </div>
+     <div style="margin: 0; padding: 0;"><iframe src="http://www.us.playstation.com/iframe/Footer.aspx" scrolling="no" frameborder="0" height="180" width="100%"></iframe></div>
+
+
+<script language="javascript">
+var AutoTrack = true;
+</script>
+<script language="javascript" id="_hbc">
+var _acct="DM540116M1AN";	//account number(s)
+var _pn=""; //page name(s)
+var _mlc="/MB/frontpage/Message+Archives/Jak+X:+Combat+Racing"; //multi-level content category
+var _seg="-1,2-3,4,-5,6,-7,-8,-9,-13,14"; // visitor segmentation
+var _cmp=""; // campaign id
+var _gp="";  // campaign goal
+var _cmpn="";// campaign id in query
+var _gpn=""; // campaign goal in query
+var _fnl=""; // funnels
+var _pec=""; // error codes
+var _fv="";  // form validation function name
+var _dcmp="";// dynamic campaign
+var _dcmpn="";//dynamic campaign in query
+var _hra=""; // response attribute
+var _hcn=""; // conversion
+var _hcv=""; // conversion value
+var _hlt=""; // lead tracking
+var _hla=""; // lead attribute
+var _hqsr="";// response attribute in referrer query
+var _hqsp="";// response attribute in query
+var _hc1=""; // custom 1
+var _hc2=""; // custom 2
+var _hc3=""; // custom 3
+var _hc4=""; // custom 4
+var _lt="none";  // link tracking
+var _ci="";  // customer id
+var _cp="null"; // campaign
+var _cpd=""; // campaign domain
+var _pndef="title"; //default page name
+var _ctdef="full"; //default content category
+var _dlf="n"; //download filter
+var _elf="n"; //exit link filter
+var _dft="n"; // download file tracker variable, set to y to use the name reference
+var _hrf=""; // custom referrer. use valid url or param name
+var _epg="n"; //event page identifier
+var _vpc="090101r";
+var _gn="ehg-sonycomputer.hitbox.com",_mn="we69"; //gateway & machine name
+</script><script language="javascript1.1" defer src="http://www.us.playstation.com/inc/HitBox/hbe-11up-v3.js">
+</script><script language="javascript">if(navigator.appName!='Netscape'&&parseInt(navigator.appVersion)==4)document.write("<\!"+"--")</script><noscript>
+<img src="http://ehg-sonycomputer.hitbox.com/HG?hc=we69&cd=1&hv=6&ce=u&hb=DM540116M1AN&n=&vcon=/MB/frontpage/Message+Archives/Jak+X:+Combat+Racing&seg=&cmp=&gp=&fnl=&pec=&dcmp=&ra=&gn=&cv=&ld=&la=&c1=&c2=&c3=&c4=&vpc=090101rn" border="0" width="1" height="1">
+</noscript><!--//-->
+
+
+		
+
+
+
+
+		
+	
+	
+
+
+</center>
+</body>
+</html>
+
+		
+
+
+			<!--lithium  -->
+			

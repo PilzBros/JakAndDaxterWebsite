@@ -1,0 +1,4306 @@
+
+	
+<style type="text/css">
+	   <!--
+	    
+			
+	    -->
+	</style>
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+<head>
+
+<!--lithium user=-1 ticket=UJHYxgb0nIRR_-1 -->
+
+
+
+
+<script id="CommunityJSON" type="text/javascript">
+
+if(typeof LITHIUM == "undefined") { var LITHIUM={}; };
+if(typeof LITHIUM.CommunityJsonObject == "undefined") { LITHIUM.CommunityJsonObject={}; };
+LITHIUM.CommunityJsonObject.Community = {"id":"playstation","title":"PlayStation.com Forums","shortTitle":"PlayStation.com Forums"};
+LITHIUM.CommunityJsonObject.CoreNode = {"id":"jak3","title":"Jak and Daxter Series","shortTitle":"Jak and Daxter Series","nodeType":"Board","ancestors":[{"id":"actionadventure","title":"Action & Adventure","shortTitle":"Action & Adventure","nodeType":"Category"},{"id":"top","title":"Top","shortTitle":"Top","nodeType":"Category"},{"id":"playstation","title":"PlayStation.com Forums","shortTitle":"PlayStation.com Forums","nodeType":"Community"}]};
+LITHIUM.CommunityJsonObject.User = {"login":"Anonymous"};
+LITHIUM.CommunityJsonObject.WebTracking = {"path":"Community:PlayStation.com Forums/Category:Action & Adventure/Board:Jak and Daxter Series"};
+
+</script>	
+
+<style type="text/css" id="lithiumcss">
+<!--
+body				{ color: #999999; font: 9pt Tahoma,Arial,Helvetica; padding: 0px; scrollbar-face-color: #; scrollbar-arrow-color: #; scrollbar-track-color: #; scrollbar-darkshadow-color: #; scrollbar-3dlight-color: #; scrollbar-shadow-color: #; scrollbar-highlight-color: #;  }
+table, td			{ color: #999999; font: 9pt Tahoma,Arial,Helvetica; }
+a					{ color: #ff0e0e; text-decoration: none; }
+a:hover				{ text-decoration: underline; }
+.text_normal		{ font-size: 9pt; }
+.text_small			{ font-size: 8pt; }
+.text_smallest		{ font-size: 7pt; }
+.main_table			{ background-color: #41403e; width: 100%; }
+.table_bg			{ background-color: #41403e; }
+.mod_unread			{ background-color: #3E3E3E !important }
+
+.descbar			{ color: #ffffff;		font-size: 8pt; ; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #222222;  background-repeat: repeat-x; }
+.descbar_text		{ color: #ffffff;		font-size: 8pt;   }
+
+.compact_chat_cell	{ vertical-align: top; text-align: center; background-color: #FFFFFF; padding-left: 6px; padding-right: 6px; padding-top: 6px; padding-bottom: 24px; }																	              																		
+
+.headingbar			{ color: #999999;	font-size: 8pt;  padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #e5e5e5;	 background-image: url(/playstation/i/skins/psx3/bg_headingbar.gif);  }
+.headingbar_text	{ color: #999999;	font-size: 8pt;   }
+																		              																		
+.navbar				{ color: #ffffff;		font-size: 8pt;  padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #2a2924;	 background-image: url(/playstation/i/skins/psx3/bg_navbar.gif);  }
+.navbar_sep			{ color: #ffffff;	font-size: 8pt;  }
+.navbar_text		{ color: #ffffff;		font-size: 8pt;   }
+.navbar_link		{ color: #999999;		font-size: 8pt;   }
+																		              																		
+.titlebar			{ color: #ffffff;	font-size: 12pt;  font-weight: bold; 	padding-left: 5px; padding-right: 5px; padding-top: 4px; padding-bottom: 4px; background-color: #222222;  background-image: url(/playstation/i/skins/psx3/bg_subjectbar.gif);  }
+.titlebar_text		{ color: #ffffff;	font-size: 12pt;  font-weight: bold;   }
+																		              																		
+.userbar			{ color: #cccccc;		font-size: 8pt; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #33342f;  background-image: url(/playstation/i/skins/psx3/bg_userbar.gif);  }
+.userbar_text		{ color: #cccccc;		font-size: 8pt;   }
+.userbar .private-notes { padding-right:1ex; }
+																		              																		
+.searchbar			{ color: #999999;	font-size: 8pt; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #212120;  background-image: url(/playstation/i/skins/psx3/bg_searchbar.gif);  }
+.searchbar_text		{ color: #999999;	font-size: 8pt; 	 text-decoration: underline;  }
+
+.lithium-logo img	{ float: right; }
+																		              																		
+.subjectbar			{ color: #FFFFFF;	font-size: 11pt;  font-weight: bold; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; background-color: #222222;  background-image: url(/playstation/i/skins/psx3/bg_subjectbar.gif);  }
+.subjectbar	a		{ color: #FFFFFF; }
+.subjectbar_text	{ color: #FFFFFF;	font-size: 11pt; 	font-weight: bold;   }
+																																				 
+.tabbar				{ color: #ffffff;			font-size: 8pt;	padding-left: 0px; padding-right: 0px; padding-top: 3px; padding-bottom: 0px; background-color: #333333;  background-image: url(/playstation/i/skins/psx3/bg_tabbar.gif);  }
+.tabbar_text		{ color: #ffffff;			font-size: 8pt;	}
+
+/* LIA-13230 - Fixing time display in profile for 8.8 */
+.datetime, .time { white-space: nowrap; }
+
+
+.linear_paging_text 	{ color: #ffffff; background-color: #181818; }
+.linear_paging_text a	{ color: #ffffff; background-color: #181818; }
+
+
+.menubar_standalone { color: #FFFFFF;		 font-size: 12px; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px;  background-image: url(/playstation/i/skins/psx3/bg_menubar.gif);  background-color: #4e4e4e; }
+.menubar			{  background-image: url(/playstation/i/skins/psx3/bg_menubar.gif);  background-color: #4e4e4e; }
+.menubar_normal		{ background-color: #4e4e4e; }
+.menubar_highlight	{ background-color: #101010; }
+.menubar_selected	{ background-color: #ff0e0e; }
+.menubar_shadow		{ background-color: #525252; }
+.menubar_text		{ font-size: 12px; color: #FFFFFF; vertical-align: middle; }
+.menubar_text_dis	{ font-size: 12px; color: #888888; vertical-align: middle; }
+.clickable			{ cursor: pointer; }
+.default_cursor		{ cursor: default; }
+.disabled			{ cursor: not-allowed; }
+.dropdown_menu		{ position: absolute; }
+.dropDownText { white-space: nowrap;} /* This is something that for IE, on some customs, we'll want to override to 'normal' */
+.center-block		{ margin-left: auto; margin-right: auto; }
+
+.cell_1				{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 2px; padding-bottom: 2px; background-repeat: repeat-x; }
+.cell_2				{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 2px; padding-bottom: 2px; background-repeat: repeat-x; }
+.cell_hi			{  background-color: #3E3E3E; padding-left: 5px; padding-right: 5px; padding-top: 2px; padding-bottom: 2px; background-repeat: repeat-x; }
+.cell_hi2			{  background-color: #3E3E3E; padding-left: 5px; padding-right: 5px; padding-top: 2px; padding-bottom: 2px; background-repeat: repeat-x; }
+.cell_sel			{ background-color: #3E3E3E; padding-left: 5px; padding-right: 5px; padding-top: 2px; padding-bottom: 2px; background-repeat: repeat-x; }
+.cell_small_1		{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 2px; padding-bottom: 2px; font-size: 8pt; }
+.cell_small_2		{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 5px; padding-right: 5px; padding-top: 2px; padding-bottom: 2px; font-size: 8pt; }
+.cell_small_hi		{  background-color: #3E3E3E; padding-left: 5px; padding-right: 5px; padding-top: 2px; padding-bottom: 2px; font-size: 8pt; }
+.cell_small_hi2		{  background-color: #3E3E3E; padding-left: 5px; padding-right: 5px; padding-top: 2px; padding-bottom: 2px; font-size: 8pt; }
+.cell_tiny			{ font-size: 7pt; padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; }
+
+.admin_page			{  background-color: #222222; padding: 10px; }
+.info_box			{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding: 10px; border: 1px solid #41403e; background-repeat: repeat-x; }
+.cell				{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding: 10px; background-repeat: repeat-x; }
+.heading1			{ font-weight: bold; font-size: 11pt;	margin-bottom: 5px; }
+.heading2			{ font-weight: bold; font-size: 10pt;	margin-bottom: 5px; }
+.heading3			{ font-weight: bold; font-size: 9pt;			margin-bottom: 5px; }
+
+.title_huge			{ font-family: Tahoma, Arial, Helvetica; font-size: 18px; font-weight: bold; color: #ff0e0e; text-decoration: none; margin-bottom: 5px; }
+.title_big			{ font-weight: bold; font-size: 10pt; margin-bottom: 5px; }
+.title				{ font-weight: bold; font-size: 9pt; margin-bottom: 5px; }
+.title_small		{ font-weight: bold; font-size: 8pt; margin-bottom: 5px; }
+.link				{ font-weight: bold; text-decoration: underline; }
+.input				{ color: #666666; background-color: #FFFFFF; font: 8pt Geneva,Arial,sans-serif; border-top: #999999 solid thin; border-bottom: #999999 solid thin; border-left: #999999 solid thin; border-right: #999999 solid thin; }
+.input_error		{ color: #666666; background-color: #FFFFFF; font: 8pt Geneva,Arial,sans-serif; border-top: #FF0000 solid thin; border-bottom: #FF0000 solid thin; border-left: #FF0000 solid thin; border-right: #FF0000 solid thin; }
+.choicebox			{ }
+.choicebox_error	{ border: solid thin #FF0000; }
+.button				{ color: #cccccc; background-color: #2a2a2a; font: bold 9pt Geneva,Arial,sans-serif; border: solid thin #cccccc; cursor: pointer; padding-left: 10px; padding-right: 10px; margin: 2px; }
+.help_text			{ font-size: 7pt; margin-top: 5px; margin-bottom: 5px; }
+.error_text			{ color: #FF0000; font-weight: bold; font-size: 8pt; margin-top: 5px; margin-bottom: 5px; }
+.emoticon			{ border:0;}
+
+
+.msg_user_cell		{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 10px; padding-bottom: 10px; background-repeat: repeat-x; }
+.msg_date_cell		{ background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 15px; background-repeat: repeat-x; }
+.msg_cell			{ font-size: 9pt;  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 15px; padding-bottom: 15px; background-repeat: repeat-x; vertical-align:top; }
+.msg_text_cell		{ font-size: 9pt;  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 15px; padding-bottom: 15px; background-repeat: repeat-x; }
+.msg_text_cell a	{ text-decoration: underline; }
+.msg_rating_cell	{ font-size: 9pt; background-color: #000000; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 12px; text-align: right; }
+.msg_source_code    { display:block; border:1px solid black; padding:10px; }
+.msg_text_cell pre	{ background-color:#F0F0F0; padding:3px; border:1px dashed #000; color:#000; font-family:Courier; margin:10px; overflow:scroll; }
+.msg_text_cell pre br {  *clear:left; *display:block; }
+
+/* LIA-4710 - Fix for IE 5.5+ to set width on pre tag so that long strings do not force page size to grow */
+.msg_text_cell pre	{ *width: -50px; }
+
+/* LIA-4710 - Pre tag fix so that pre tag wrapping works */
+.msg_text_cell pre { white-space: pre-wrap; /* css-3 */ white-space: -moz-pre-wrap; /* Mozilla, since 1999 */ white-space: -pre-wrap; /* Opera 4-6 */ white-space: -o-pre-wrap; /* Opera 7 */ word-wrap: break-word; /* Internet Explorer 5.5+ */ }
+
+.msg_cell			{  background-image: url(/playstation/i/skins/psx3/bg_tablecell.gif);  background-color: #000000; background-repeat: repeat-x; width: 100%; padding-top: 10px; padding-left: 10px; padding-right: 10px; padding-bottom: 10px; vertical-align: top; }
+.msg_cell_selected	{  background-color: #3E3E3E;  background-repeat: repeat-x; width: 100%; padding-top: 15px; padding-left: 10px; padding-right: 10px; padding-bottom: 15px; vertical-align: top; }
+.msg_text_cell		{ font-size: 9pt; vertical-align: top;  height: 100%; width: 100%;  text-align: justify; }
+.msg_text_cell p	{ margin:0; }
+.msg_actions_cell	{ vertical-align: top; text-align: center; padding-left: 10px; padding-right: 5px; }
+
+
+.msg-table			{ width: 100%; padding-right: 10px; }
+.msg-type			{ color: #009900 ! important; font-weight: bold; font-size: 8pt; padding-right: 2px; text-decoration: none ! important; }
+.msg-type img		{ padding-right: 2px; }
+.msg-user-cell-solution {  background-color: #EEFFEE; padding-left: 10px; padding-right: 10px; padding-top: 10px; padding-bottom: 10px; background-repeat: repeat-x; vertical-align: top; color: 000000; }
+.msg-date-cell-solution	{ background-color: #EEFFEE; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 15px; background-repeat: repeat-x; color: 000000; }
+.msg-cell-solution	{ font-size: 9pt;  background-color: #EEFFEE; padding-left: 10px; padding-right: 10px; padding-top: 10px; padding-bottom: 10px; background-repeat: repeat-x; vertical-align: top; color: 000000; }
+.msg-rating-cell-solution { font-size: 9pt; background-color: #EEFFEE; padding-left: 10px; padding-right: 10px; padding-top: 5px; padding-bottom: 12px; text-align: right; color: 000000; }
+.subjectbar-solution {  background-image: url(/i/skins/default/bg_menubar_solution.gif);  background-color: #009900; color: #FFFFFF;	font-size: 11pt;  font-weight: bold; 	padding-left: 5px; padding-right: 5px; padding-top: 3px; padding-bottom: 3px; }
+.mark-solution, a.mark-solution:hover { color: #009900; text-decoration: none ! important; font-size: 8pt; font-weight: bold; }
+.is-solution, a.is-solution:hover { color: #009900; text-decoration: none ! important; font-size: 8pt; font-weight: bold; }
+.is-solved, a.is-solved:hover { color: #009900; text-decoration: none ! important; font-size: 8pt; font-weight: bold; }
+.is-solved div, .is-solution div { text-align:center; }
+
+.hidden				{ display: none; }
+.view-all			{ text-align: center; font-weight: normal; background-color: #33342f; height: 1.5em; }
+.view-all a			{ color: #cccccc !important; }
+.full-width			{ width: 100% }
+
+.user-subscription-dropdown { margin-bottom:5px; }
+.user-subscription-dropdown select { border:1px solid; }
+
+#lithium-body .kudos-container	{ margin-bottom: 10px; }
+#lithium-body .kudos-container div { text-align:center; }
+#lithium-body .kudos-container img	{ align: center; }
+#lithium-body .kudos-label		{ color: CC0000; font-size: 11; font-weight: bold; } 
+#lithium-body .kudos-label-kudoed	{ color: 999999; font-size: 9; font-weight: bold; }
+#lithium-body .kudos-label-thanks { color: CC0000; font-size: 11; font-weight: bold; }
+#lithium-body .kudos-count, .kudos-count a	{ color: 5E5E5E !important; font-weight: bold; font-size: 11pt; }
+#lithium-body .kudos-count a img 	{ text-decoration: none; }
+#lithium-body .cell-kudos			{ width: auto; height: auto; text-align: center; }
+#lithium-body .cell-kudos-padding { padding-top: 5px; padding-bottom: 8px; }
+#lithium-body .kudosinfo-title	{ padding-bottom: 4px; font-weight: bold; }
+#lithium-body .kudos-button 		{ text-align: center; margin:0 auto; background-repeat: no-repeat; background-position:top center; }
+#lithium-body .kudos-container td { text-align:center; }
+#lithium-body .kudos-button-enabled	{  background-image: url(/playstation/i/skins/psx3/button-kudos-enabled.gif);  height: 50px; width: 50px; }
+#lithium-body .kudos-button-disabled	{  background-image: url(/playstation/i/skins/psx3/button-kudos-disabled.gif);  height: 50px; width: 50px; }
+#lithium-body .kudos-button-frozen	{  background-image: url(/playstation/i/skins/psx3/button-kudos-frozen.gif);  height: 50px; width: 50px; }
+#lithium-body .kudos-count img { border: 0px; }
+
+
+#lithium-body .image-gallery-module .image-list li { float:left; display:block; margin:10px 10px 0 0; height:40px; width:40px; }
+#lithium-body .image-gallery-module .image-list .image { padding:1px; border:1px solid #000000; }
+#lithium-body .image-gallery-module .more { margin-top:10px; }
+
+#lithium-body .video-gallery-module .video-list li { float:left; display:block; margin:10px 10px 0 0; width:74px; }
+#lithium-body .video-gallery-module .video-table .image { padding:1px; margin:10px 10px 0 0; border:1px solid #000000; }
+#lithium-body .video-gallery-module .more { margin-top:10px; }
+
+/* video in jsp message page */
+#lithium-body .video-embed-disabled { color: #888888 }
+#lithium-body .video-embed-left { float:left; margin:0 10px 10px 0; }
+#lithium-body .video-embed-center { display:inline-block; margin:0 10px 10px; }
+/* ie inline-block */
+* html #lithium-body .video-embed-center { display:inline; }
+#lithium-body .video-embed-right { float:right; margin:0 0 10px 10px; }
+#lithium-body .video-embed-left .video-embed-link,
+	#lithium-body .video-embed-center .video-embed-link,
+	#lithium-body .video-embed-right .video-embed-link
+		{ display:block; text-align:right; }	
+
+#lithium-body .video-youtube-embed-disabled { color: #888888 }
+#lithium-body .video-youtube-embed-left { float:left; margin:0 10px 10px 0; }
+#lithium-body .video-youtube-embed-center { display:inline-block; margin:0 10px 10px; }
+/* ie inline-block */
+* html #lithium-body .video-youtube-embed-center { display:inline; }
+#lithium-body .video-youtube-embed-right { float:right; margin:0 0 10px 10px; }
+#lithium-body .video-youtube-embed-left .video-embed-link,
+	#lithium-body .video-youtube-embed-center .video-embed-link,
+	#lithium-body .video-youtube-embed-right .video-embed-link
+		{ display:block; text-align:right; }	
+
+.anon-label { font-size:83%; font-style:italic; vertical-align:top; filter:alpha(opacity=75); -moz-opacity:.75; opacity:.75;}
+
+.profile-cell-label	{ padding-left: 20px; font-size: 9; }
+.profile-cell-label-value	{ padding-left: 10px; font-size: 9; }
+
+
+.subj_read			{ font-size: 9pt; color: #ff0e0e;	  }
+.subj_unread		{ font-size: 9pt; color: #ff0e0e;  font-weight: bold;   }
+.date_text, .local-date	{ color: #cccccc;   }
+.time_text, .local-time	{ color: #cccccc;   }
+.count_text			{ color: #cccccc;   }
+.count_new_text		{ color: #cccccc;   }
+.auth_text			{ font-size: 9pt; color: #d3d3d1;   }
+
+.list_text			{ color: #ff0e0e;	font-weight: bold; font-size: 10pt;  }
+.message-edit-history { margin-top:2em; }
+
+#doc,#doc2,#doc3,.yui-t1,.yui-t2,.yui-t3,.yui-t4,.yui-t5,.yui-t6,.yui-t7 { min-width:100px !important; }
+-->
+</style>
+
+
+	<style>
+		@import url("/html/tagging/lieu_dialog.css");
+		@import url("/html/tagging/tagging.css");
+
+		
+
+
+
+
+.taglist .mine { }	
+.tagadd .newtags { border-color: #222222; background-color:#222222; }
+.tagadd .newtags { background-color: #fff; }
+
+.tagadd .nav input:focus { border-color: #222222; }
+.taglist li a { color: 999999!important; }
+.lieu-edit { background-color:#000000; }
+.lieu .container { border-color: #999999; background-color: #000000; }
+.lieu #s1 { padding:0 4px; margin:0 4px; border:1px solid red; }
+.lieu .dialog { border-color: 41403e; background-color: #000000; }
+#lieu-submit, #lieu-cancel { cursor:pointer; }
+.lieu .focusedItem { background-color:#000000; }
+.lieu .label { display:inline !important; font-weight:bold; }
+
+.message-tagging-cell { background-color: 000000; }		
+		
+
+
+
+
+
+
+.li-tagging .taggers .weight { background-color:#2a2a2a; }
+.li-tagging .taggers .message-count .weight-area { border-color:#2a2a2a; }
+.li-tagging .taggers .message-count .content, .li-tagging .taggers .message-count .label { padding:2px; color: #ffffff; }
+
+.li-tagging .group-title { color:#999999; background-color: #e5e5e5; border-bottom:1px solid #41403e; }
+.li-tagging a {	color: #ff0e0e; }
+
+.li-tag-header { margin:0; padding:10px; border:1px solid #41403e; }
+
+.tagging-table { background-color:#41403e; width:100%; }
+.tagging-table .tag-message-list { border-bottom:10px solid #000000; }
+.position-right .group-area, .position-left .group-area { border: 1px solid #41403e; }
+.tagging-detail .group-area { border:1px solid #41403e; }
+#li-blog-article .blog-tags .tag-group .group-area { border:1px solid #41403e; }
+#li-blog-article .top-taggers-portal-module { border:1px solid #41403e; }
+.li-tagging .tagging-users li, .li-tagging .tagging-messages li { border-bottom:1px solid #41403e; }
+.li-tag-stats ul li { border-left:1px solid #41403e; }
+
+
+.li-tagging .tag-group { background:#000000; }
+.blog-tags .tag-group { background:none; }
+.node-tagging {	background-color: #000000; }
+.tagging-backdrop {	background-color: #000000; }
+.node-tagging .group-area{ background-color: #000000; }
+.top-taggers .group-area { background-color: #000000; }
+.li-tag-header { background-color: #000000; }
+
+
+.module_data_cell a.li-tagging-wieght-0, .module_data_cell a.li-tagging-wieght-1, .module_data_cell a.li-tagging-wieght-2,
+	a.li-tagging-wieght-0, a.li-tagging-wieght-1, a.li-tagging-wieght-2  
+		{ font-size:80%; color:#FFFFFF; }
+.module_data_cell a.li-tagging-wieght-3, .module_data_cell a.li-tagging-wieght-4,
+	a.li-tagging-wieght-3, a.li-tagging-wieght-4  
+		{ font-size:90%; color:#FFFFFF; }
+.module_data_cell a.li-tagging-wieght-5, .module_data_cell a.li-tagging-wieght-6,
+	a.li-tagging-wieght-5, a.li-tagging-wieght-6 
+		{ font-size:100%; color:#FFFFFF; }
+.module_data_cell a.li-tagging-wieght-7, .module_data_cell a.li-tagging-wieght-8,
+	a.li-tagging-wieght-7, a.li-tagging-wieght-8
+		{ font-size:110%; color:#FFFFFF; }
+.module_data_cell a.li-tagging-wieght-9, .module_data_cell a.li-tagging-wieght-10,
+	a.li-tagging-wieght-9, a.li-tagging-wieght-10
+		{ font-size:110%; color:#FFFFFF; font-weight:bold; }
+
+.cloud-detail-link { font-size:8pt !important; }
+.cloud-detail-link-container td { text-align: right; padding: 3px 5px 3px 5px; color: #999999; }
+
+.group-title, .module-title, .li-blog .module-title { text-transform: uppercase; color: #999999;	
+	font-size: 8pt; 
+	background-color: #e5e5e5;	
+	 background-image: url(/playstation/i/skins/psx3/bg_headingbar.gif);  
+}
+
+.module-title	{ padding: 3px 5px 3px 5px; }
+
+.position-bottom .left-cloud-border { border-left: 1px solid #41403e; }
+.position-bottom .double-cloud { border-right: 1px solid #41403e; }
+.position-bottom .triple-cloud { border-right: 1px solid #41403e; }
+.position-bottom .quad-cloud { border-right: 1px solid #41403e; }
+.position-bottom .quint-cloud { border-right: 1px solid #41403e; }
+
+.module-table	{ border: 1px solid #41403e; margin-bottom: 10px; width: 100%; border-spacing: 0px; border-collapse: collapse; }
+.module-table-bottom	{ border: 0px; margin-bottom: 10px; width: 100%; border-spacing: 0px; }
+.module-cell	{ border-bottom: 1px solid #41403e; padding: 3px 5px 3px 5px; font-size: .9em; border-spacing: 0px; }
+.timerange		{ color: #ff0e0e; }
+.align-right	{ text-align: right; }
+.module-cell-border	{ border-right: 0px; }
+
+.kudos-message-max-age td { text-align: right; border-top: 1px solid #41403e; }
+.kudos-message-max-age td span { font-weight: bold; padding: 2px 3px 2px 3px; }
+.kudos-message-max-age td a { padding: 2px 3px 2px 3px; }
+.kudos-message-max-age td a:hover { font-weight: normal; text-decoration: underline; }
+.kudos-message-max-age td a.selected { font-weight: bold; font-size: 1em; }
+
+
+	</style>
+
+	
+		<script type="text/javascript" src="/static/web/yui/0.12.2/build/yahoo-dom-event-connection-animation.js"></script>
+		<script type="text/javascript" src="/html/tagging/lieu_dialog.js"></script>
+		<script type="text/javascript" src="/html/js/kudos.js"></script>
+		<script type="text/javascript">
+			LITHIUM.Tagging.communityId = "playstation";
+			LITHIUM.Kudos.kudoedTooltip = "Thank you for giving kudos to this post.";
+			LITHIUM.Kudos.kudoedLabel = "";
+			LITHIUM.Kudos.kudoedThanksLabel = "Thanks!";
+			LITHIUM.Kudos.kudosButtonImage = "http://boardsus.playstation.com/playstation/i/skins/psx3/button-kudos-disabled.gif";
+			
+				LITHIUM.Kudos.boardUrl = "/t5/forums/kudosuserpage/board-id/jak3";
+				LITHIUM.Kudos.showKudosUserPage = "true";
+			
+			
+			<!-- 
+
+
+
+
+
+
+
+LITHIUM.Tagging.promptLoggedOut = "Couldn't complete the last action. You may have been logged out of the community after inactivity.";
+LITHIUM.Tagging.promptDisconnected = "Couldn't complete the last action. You may be disconnected from the internet.";
+LITHIUM.Tagging.promptCantAddTag = "Can't add one or more of your tags.";
+LITHIUM.Tagging.promptFloodingDetected = "Flooding Detected. Please wait a few seconds and try again.";
+LITHIUM.Tagging.promptSystemOutage = "Service Temporarily Unavailable. The server is temporarily unable to service your request due to maintenance downtime or capacity problems. Please try again later.";
+LITHIUM.Tagging.cloudPosition = "bottom";
+LITHIUM.Tagging.tagsAddedTitle = "Tag(s) Added:";
+LITHIUM.Tagging.tagsDeletedTitle = "Tag Deleted:";
+
+
+LITHIUM.Tagging.init = function() {
+	var lieu_addbtns = YAHOO.util.Dom.getElementsByClassName("lieu-addbtn");
+	var lieu_addflds = YAHOO.util.Dom.getElementsByClassName("newtags");
+	var lt = LITHIUM.Tagging;
+	
+	var dlg = document.createElement("DIV");
+	dlg.id = "lieu-stub";
+	dlg.innerHTML = "&nbsp;";
+	document.body.appendChild(dlg);
+	
+	lt.dialog = dlg;
+	
+	
+		YAHOO.util.Dom.batch(lieu_addbtns, lt.setupAddBtns);
+		YAHOO.util.Dom.batch(lieu_addflds, lt.setupAddFlds);
+		lt.setupAllPopups();		
+	
+	
+	lt.setupAllAddTagDisplays();
+	lt.setupAllHideTagDisplays();
+
+};
+
+YAHOO.util.Event.addListener(window, "load", LITHIUM.Tagging.init );
+
+
+ -->
+		</script>
+		
+
+
+
+
+		
+	<link rel="alternate" type="application/rss+xml" title="Board threads" href="http://boardsus.playstation.com/playstation/rss/board?board.id=jak3" />
+		
+			<link rel="alternate" type="application/rss+xml" title="All board posts" href="http://boardsus.playstation.com/playstation/rss/boardmessages?board.id=jak3" />
+			
+	<script language="javascript">
+	var img_thread_collapse = "/playstation/i/skins/psx3/button_thread_collapse.gif";
+	var img_thread_expand = "/playstation/i/skins/psx3/button_thread_expand.gif";
+	</script>
+
+	<script language="javascript" src="/playstation/js_61434" type="text/javascript"></script>
+
+	<title>
+	    Jak and Daxter Series - 
+		PlayStation.com Forums
+	</title>
+	
+	
+
+
+
+
+
+		<link REL="STYLESHEET" TYPE="text/css" HREF="/playstation/html/ps3.css" >
+		
+	<style>
+	#sp-messageboard-contain {
+		background-color:#2b2b2b;
+	}
+	</style>
+	
+
+	
+
+
+
+
+
+
+
+
+
+
+
+	<script language="javascript">
+	function user_id() {
+		return -1;
+	}
+	function user_login() {
+		return "Anonymous";
+	}
+	</script>
+	
+
+
+
+
+
+
+
+
+
+<style>
+#lithium-body .lithium-content .TopKudoedUsersLeaderBoard .top-user-1 {
+background-color:#666666;
+}
+
+#lithium-body .lithium-content .TopKudoedUsersLeaderBoard .top-user-2 {
+background-color:#444444;
+}
+
+#lithium-body .lithium-content .TopKudoedUsersLeaderBoard .top-user-3 {
+background-color:#222222;
+}
+#lithium-body .lithium-content .FooterBar {
+  border-top: none;
+}
+.li-mod_banner .banner-text .username {float:left;color:#FFFFFF;font-size:16pt;margin:0px !important;font-size:24pt !important;display:inline;padding:5px;}
+div.ranking {float:left;padding-top:8px;height:20px;width:120px;padding-left:5px;margin-left:0px;border-left:0px;margin-bottom:7px;margin-top:3px;clear:right;margin-right:10px;}
+div.ranking img{}
+
+div.user-names{float:left;width:300px;}
+div.banner-text{clear:right;}
+div.banner-img{}
+
+div.banner-img img{height:60px;width:60px;}
+div#li-profile div.banner-img img {height:60px;width:60px;}
+div#PSNID-Icon{float:left;padding-top:7px;padding-bottom:4px;padding-left:4px;clear:left;}
+div#PSNID-Icon img{height:20px;width:20px;}
+#PSNName-Icon{float:left;padding:5px;}
+div#PSNName{float:left !important;font-size:12pt !important;font-weight:normal !important;padding:5px;padding-top:8px;padding-left:7px;_padding-left:5px;}
+div.PSNID-Icon_small{float:left;padding-top:3px;padding-left:3px;clear:none;}
+div.PSNID-Icon_small img{height:14px;width:14px;}
+div.PSNName_small a.auth_text{padding-left:7px;padding-top:2px;float:left;color:#FFFFFF;font-weight:bold;font-size:10pt;font-family:Arial !important;}
+div.PSNName_small{clear:right;}
+div.PSU-Icon-wrapper{margin-top:10px;}
+div.PSU-Icon-wrapper a.auth_text span{color:#FFFFFF;font-size:9px;font-family:Arial;}
+div.PSU-Icon{float:left;clear:left;padding-left:2px;margin-right:3px;}
+div#psn-wrapper{clear:left;float:left;padding:7px;}
+
+a.auth_text{padding-left:5px;_padding-left:2px;font-size:7pt; display:inline;}
+.msg_user_cell div#right-banner-text{clear:left;}
+#sp-messageboard-contain {background-color:#2B2B2B;}
+#admin-notes .admin-note .note-comment {height:auto;overflow:visible;}
+a.psnavatar img{height:60;width:60px;}
+div.PSNName_small a.auth_text img{display:none;}
+
+body#lithium-body .lithium-content {
+  background-color: #000000;
+  color: #999999;
+}
+#lithium-body.PrivateNotesPage .ActionMenu .default-menu-option, #lithium-body.PrivateNotesPage .primary-action {
+  line-height: 17px;
+}
+#lithium-body .MessageSummary a {
+  color: #4D7AB0;
+}
+#lithium-body .UserProfileSummary .user-rank, #lithium-body .UserProfileSummary .kudos-count {
+  color: #999999;
+}
+#lithium-body .ContactsTab .contactsLatestPostColumn {
+  padding-right: 4px;
+}
+#lithium-body.PrivateNotesPage .note-view-body {
+  line-height: 1.2;
+}
+#lithium-body.PrivateNotesPage .t-data-grid td.contactsActionColumn {
+  padding-top: 3px;
+}
+#lithium-body .lithium-content table.t-data-grid thead tr, 
+#lithium-body .lithium-content .TitleBar, 
+#lithium-body .lithium-content .LegendKey .title {
+  background-color: #201F1D;
+  background-position: right top;
+  background-repeat: no-repeat;
+}
+#lithium-body.KudosLeaderBoardPage .NoResultsNotification {
+  clear: both;
+}
+#lithium-body .lithium-content .BaseBar input {
+  color: #666666;
+}
+#lithium-body .lithium-content input.submit-button, 
+#lithium-body .lithium-content input.cancel-button {
+  color: #CCCCCC;
+}
+#lithium-body .MessageEditorForm .message-editor-fields,
+#lithium-body .MessageEditorForm .message-meta-data {
+  background-color: #333333;
+}
+#lithium-body .MessageEditorForm .editor-label,
+#lithium-body .MessageEditorForm .editor-checkbox-label {
+  color:#FFFFFF;
+}
+#lithium-body.KudosLeaderBoardPage div.t-data-grid table.base-list-wide thead tr th {
+  background: #201F1D url(/playstation/i/skins/psx3/bg_headingbar.gif) no-repeat;
+}
+#lithium-body.KudosLeaderBoardPage .top-user-1 .username {
+  font-size: 18px;
+}
+#lithium-body.KudosLeaderBoardPage .top-user-2 .username {
+  font-size: 16px;
+}
+#lithium-body.KudosLeaderBoardPage .top-user-3 .username {
+  font-size: 14px;
+}
+#lithium-body .lithium-content .message-subject-board .xsmall-text {
+  font-size: 69%;
+}
+#lithium-body .lithium-content .message-subject-board {
+  font-size: 13px;
+}
+#lithium-body.KudosLeaderBoardPage .lithium-content .base-panel table.base-list-wide tr {
+  vertical-align: middle;
+}
+#lithium-body .lithium-content table.t-data-grid tbody tr td.noteSubjectColumn  {
+  padding-left: 4px;
+}
+</style>
+	
+</head>
+
+<body bgcolor="#181818" text="#999999" link="#ff0e0e" vlink="#cc0000" alink="#cc0000" 
+		style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px;" topmargin="0" marginheight="0" marginwidth=0 leftmargin=0
+		
+	id=>
+	<a href="#content" title="Skip Navigation and Proceed to Main Content"></a>
+	
+<center>
+	
+	<div id="lithium-body">
+	
+
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="contain-msgboard" style="background: #fff none; border: none;">
+<div style="margin: 0; padding: 0;"><iframe src="http://www.us.playstation.com/iframe/BoardsHeader.aspx" scrolling="no" frameborder="0" height="137" width="100%"></iframe></div>
+<!-- leave this comment in, ie produces an unexplainable left padding without it -->
+
+<div id="sp-messageboard-contain" style="margin: 0; padding-right: 13px; padding-left: 13px;">
+<!-- start page body content -->
+
+
+		
+	
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing="1" border=0 
+			class="main_table" id="main_table" width="100%" 
+			style="width: 100%;"> 
+	
+		
+
+
+
+
+
+
+
+
+	
+<tr><td colspan=7 class="titlebar">
+	<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<form name="dropdown">
+			<tr>
+				
+				<td class="titlebar_text">
+					
+						<a href="/playstation/" class="titlebar_text" onMouseOver='self.status="Up One Level";return true;'>Jak and Daxter Series</a>
+						
+				</td>
+				
+				<td class="titlebar_text" align=right>
+					
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<select name="board" id="lidropdown" class="input" style="width: 250px" onchange="javascript:go(document.forms.dropdown.board.options[document.forms.dropdown.board.selectedIndex].value, parent)">
+		
+	<option value="">Go To....</option>
+	<option value="/playstation/">PlayStation.com Forums</option>
+	
+	
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=default:">== Default Category ==
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=announcements">== Announcements ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=announcements">Forum Information & Announcements
+			
+			<option value="/playstation/board?board.id=siteannouncements">PlayStation.com Site News
+			
+			<option value="/playstation/board?board.id=transcripts">PlayStation.com Chats and Events
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=ps3">== PlayStation®3 ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=ps3">PlayStation®3 General
+			
+			<option value="/playstation/board?board.id=ps3media">PlayStation®3 Media
+			
+			<option value="/playstation/board?board.id=ps3updates">PlayStation®3 Updates
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=psp">== PSP® (PlayStation®Portable) ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=psp">PSP®General
+			
+			<option value="/playstation/board?board.id=pspgames">PSP®Games
+			
+			<option value="/playstation/board?board.id=pspmedia">PSP®Media
+			
+			<option value="/playstation/board?board.id=pspnet">PSP®Networking
+			
+			<option value="/playstation/board?board.id=pspupdates">PSP®Updates
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=ps2">== PlayStation 2 ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=psx2">PlayStation 2
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=psn">== PlayStation®Network ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=psnetwork">PlayStation®Network
+			
+			<option value="/playstation/board?board.id=ps3dlgames">PlayStation®Network Downloadable Games
+			
+			<option value="/playstation/board?board.id=movies">Movies and TV Shows
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=psnop">== PlayStation&#174;Network Original Programming ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=pulse">Pulse
+			
+			<option value="/playstation/board?board.id=qore">Qore
+			
+			<option value="/playstation/board?board.id=thetester">The Tester
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=playstationhome">== PlayStation®Home ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=ps3home">PlayStation®Home General
+			
+			<option value="/playstation/board?board.id=homexi">PlayStation®Home - Xi
+			
+			<option value="/playstation/board?board.id=homeclubs">PlayStation®Home Clubs & Events
+			
+			<option value="/playstation/board?board.id=sodium">PlayStation®Home Sodium
+			
+			<option value="/playstation/board?board.id=homesupport">PlayStation®Home Support
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=mvp">== MVP Boards ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=mvpgeneral">MVP General Discussion
+			
+			<option value="/playstation/board?board.id=reviews">MVP Game Reviews
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=general">== General Discussion ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=pslounge">PlayStation Lounge
+			
+			<option value="/playstation/board?board.id=psxunderground">PlayStation Underground
+			
+			<option value="/playstation/board?board.id=creations">PlayStation Creations
+			
+			<option value="/playstation/board?board.id=psxgeneral">PS One
+			
+			<option value="/playstation/board?board.id=trivia">PlayStation Forum Contests
+			
+			<option value="/playstation/board?board.id=techcentral">PlayStation Tech Central
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=actionadventure">== Action & Adventure ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=actionadventure">Action/Adventure General
+			
+			<option value="/playstation/board?board.id=assassinscreed">Assassin's Creed Series
+			
+			<option value="/playstation/board?board.id=batman">Batman Arkham Asylum
+			
+			<option value="/playstation/board?board.id=dmc">Devil May Cry Series
+			
+			<option value="/playstation/board?board.id=eyeofjudgment">Eye of Judgment
+			
+			<option value="/playstation/board?board.id=fatprincess">Fat Princess
+			
+			<option value="/playstation/board?board.id=folklore">Folklore
+			
+			<option value="/playstation/board?board.id=godofwar">God of War (PS2)
+			
+			<option value="/playstation/board?board.id=godofwar2">God of War 2 (PS2)
+			
+			<option value="/playstation/board?board.id=gowco">God of War: Chains of Olympus (PSP®)
+			
+			<option value="/playstation/board?board.id=gow3">God of War 3 (PS3)
+			
+			<option value="/playstation/board?board.id=gta">Grand Theft Auto Series
+			
+			<option value="/playstation/board?board.id=heavenlysword">Heavenly Sword (PS3)
+			
+			<option value="/playstation/board?board.id=heavyrain">Heavy Rain
+			
+			<option value="/playstation/board?board.id=infamous">inFAMOUS
+			
+			<option value="/playstation/board?board.id=jak3">Jak and Daxter Series
+			
+			<option value="/playstation/board?board.id=lair">Lair (PS3)
+			
+			<option value="/playstation/board?board.id=locoroco">LocoRoco (PSP®)
+			
+			<option value="/playstation/board?board.id=mgs">Metal Gear Solid Series
+			
+			<option value="/playstation/board?board.id=monster_hunter">Monster Hunter Series
+			
+			<option value="/playstation/board?board.id=ninjagaidensigma">Ninja Gaiden Sigma Series
+			
+			<option value="/playstation/board?board.id=pain">Pain (PS3)
+			
+			<option value="/playstation/board?board.id=patapon">Patapon™ Series (PSP®)
+			
+			<option value="/playstation/board?board.id=reo">Resident Evil Series
+			
+			<option value="/playstation/board?board.id=shadowofcolossus">Shadow of the Colossus (PS2)
+			
+			<option value="/playstation/board?board.id=sly3">Sly Series
+			
+			<option value="/playstation/board?board.id=splintercell">Splinter Cell Series
+			
+			<option value="/playstation/board?board.id=syphonfilter">Syphon Filter Series
+			
+			<option value="/playstation/board?board.id=twistedmetal">Twisted Metal Series
+			
+			<option value="/playstation/board?board.id=uncharteddf">Uncharted Series (PS3)
+			
+			<option value="/playstation/board?board.id=horror">Survival Horror Genre
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=fighting">== Fighting ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=fighting">Fighting General
+			
+			<option value="/playstation/board?board.id=fightnight">Fight Night Series
+			
+			<option value="/playstation/board?board.id=streetfighter">Street Fighter Series
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=kz">== Killzone ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=killzone">Killzone (PS2)
+			
+			<option value="/playstation/board?board.id=killzoneliberation">Killzone: Liberation (PSP®)
+			
+			<option value="/playstation/board?board.id=killzone2">Killzone 2 (PS3)
+			
+			<option value="/playstation/board?board.id=messhall">Killzone Mess Hall
+			
+			<option value="/playstation/board?board.id=killzoneclans">Killzone Clans & Games
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=music">== Music ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=music">Music General
+			
+			<option value="/playstation/board?board.id=ddr">Dance Dance Revolution
+			
+			<option value="/playstation/board?board.id=guitarhero">Guitar Hero
+			
+			<option value="/playstation/board?board.id=rockband">Rock Band
+			
+			<option value="/playstation/board?board.id=singstar">SingStar
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=puzzle">== Puzzle ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=puzzlegeneral">Puzzle General
+			
+			<option value="/playstation/board?board.id=buzzgames">Buzz! Games
+			
+			<option value="/playstation/board?board.id=littlebigplanet">LittleBigPlanet™ (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=racing">== Racing ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=racing">Racing General
+			
+			<option value="/playstation/board?board.id=atvoffroadfury4">ATV Offroad Fury®4 (PS2)
+			
+			<option value="/playstation/board?board.id=atvoffroadpro">ATV Offroad Fury®Pro (PSP®)
+			
+			<option value="/playstation/board?board.id=burnout">Burnout Series
+			
+			<option value="/playstation/board?board.id=granturismo">Gran Turismo Series
+			
+			<option value="/playstation/board?board.id=modnationracers">ModNation Racers
+			
+			<option value="/playstation/board?board.id=motorstorm">MotorStorm Series
+			
+			<option value="/playstation/board?board.id=nfscarbon">Need For Speed Series
+			
+			<option value="/playstation/board?board.id=ridgeracer">Ridge Racer 7 (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=rpg">== Role Playing ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=rpg">Role Playing General
+			
+			<option value="/playstation/board?board.id=demonssouls">Demon's Souls
+			
+			<option value="/playstation/board?board.id=dao">Dragon Age: Origins
+			
+			<option value="/playstation/board?board.id=eternalsonata">Eternal Sonata
+			
+			<option value="/playstation/board?board.id=fallout3">Fallout 3
+			
+			<option value="/playstation/board?board.id=finalfantasy">Final Fantasy Series
+			
+			<option value="/playstation/board?board.id=ffxi">FINAL FANTASY XI (PS2)
+			
+			<option value="/playstation/board?board.id=jeannedarc">Jeanne D'Arc (PSP®)
+			
+			<option value="/playstation/board?board.id=kingdomhearts">Kingdom Hearts Series
+			
+			<option value="/playstation/board?board.id=oblivion">The Elder Scrolls IV: Oblivion (PS3)
+			
+			<option value="/playstation/board?board.id=anime">Anime Discussion
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=shooter">== Shooter ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=shooter">Shooter General
+			
+			<option value="/playstation/board?board.id=battlefield">Battlefield Series
+			
+			<option value="/playstation/board?board.id=callofduty3">Call of Duty Series
+			
+			<option value="/playstation/board?board.id=fear">F.E.A.R. (PS3)
+			
+			<option value="/playstation/board?board.id=mag">MAG
+			
+			<option value="/playstation/board?board.id=moh">Medal of Honor Series
+			
+			<option value="/playstation/board?board.id=resistance">Resistance Series
+			
+			<option value="/playstation/board?board.id=battlefront">Star Wars: Battlefront Series
+			
+			<option value="/playstation/board?board.id=rb6vegas">Tom Clancy's Rainbow Six Vegas (PS3)
+			
+			<option value="/playstation/board?board.id=ut">Unreal Tournament 3 (PS3)
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=socom">== Socom: US Navy Seals ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=confrontation">SOCOM: U.S. Navy SEALs Confrontation (PS3)
+			
+			<option value="/playstation/board?board.id=socom3">SOCOM 3: US Navy Seals (PS2)
+			
+			<option value="/playstation/board?board.id=socomtacticalstrike">SOCOM U.S. Navy SEALs Tactical Strike (PSP®)
+			
+			<option value="/playstation/board?board.id=socomftb">SOCOM U.S. Navy SEALs Fireteam Bravo (PSP®)
+			
+			<option value="/playstation/board?board.id=socomftb2">SOCOM U.S. Navy SEALs Fireteam Bravo 2 (PSP®)
+			
+			<option value="/playstation/board?board.id=socomca">SOCOM U.S. Navy SEALs Combined Assault (PS2)
+			
+			<option value="/playstation/board?board.id=socomclans">Socom Clans & Games
+			
+			<option value="/playstation/board?board.id=barracks">SOCOM Barracks
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=sports">== Sports ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=sports">Sports General
+			
+			<option value="/playstation/board?board.id=hotshotsgolf">Hot Shots Golf Series
+			
+			<option value="/playstation/board?board.id=madden">Madden Series
+			
+			<option value="/playstation/board?board.id=mlb2007">MLB 10 The Show&#0153;
+			
+			<option value="/playstation/board?board.id=nba2007">NBA 09: The Inside (PS3)
+			
+			<option value="/playstation/board?board.id=project8">Tony Hawk Project 8 (PS3)
+			
+			<option value="/playstation/board?board.id=tonyhawk">Tony Hawk Series
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=warhawk">== Warhawk ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=warhawk">Warhawk (PS3)
+			
+			<option value="/playstation/board?board.id=warhawkclans">Warhawk Clans & Games
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=offtopic">== Off-Topic ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=offtopic">Off-Topic Discussion
+			
+			<option value="/playstation/board?board.id=support">Forum Support
+			
+			<option value="/playstation/board?board.id=feedback">PSU to PSN Transition Feedback
+			
+			<option value="">&nbsp;
+			<option value="/playstation?category.id=archives">== Message Archives ==
+			
+				<option value="">-- boards --
+				
+			<option value="/playstation/board?board.id=automodellista">Auto Modellista
+			
+			<option value="/playstation/board?board.id=con">Champions of Norrath
+			
+			<option value="/playstation/board?board.id=thecon">The Con (PSP™ system)
+			
+			<option value="/playstation/board?board.id=daxter">Daxter™ (PSP™ system)
+			
+			<option value="/playstation/board?board.id=driv3r">DRIV3R
+			
+			<option value="/playstation/board?board.id=e3expo09">E3 Expo 2009
+			
+			<option value="/playstation/board?board.id=e3expo08">E3 Expo 2008
+			
+			<option value="/playstation/board?board.id=e3expo07">E3 Expo 2007
+			
+			<option value="/playstation/board?board.id=e3expo2k6">E&sup3; Expo 2006
+			
+			<option value="/playstation/board?board.id=e3expo">Electronic Entertainment Expo
+			
+			<option value="/playstation/board?board.id=e3">Electronic Entertainment Expo
+			
+			<option value="/playstation/board?board.id=eqoa">EverQuest: Online Adventures
+			
+			<option value="/playstation/board?board.id=flightsim">Flight Sim
+			
+			<option value="/playstation/board?board.id=tgs2006">From TGS 2006!
+			
+			<option value="/playstation/board?board.id=genji">Genji: Dawn of the Samurai
+			
+			<option value="/playstation/board?board.id=gretzky2006">Gretzky NHL 2006
+			
+			<option value="/playstation/board?board.id=hotshots">Hot Shots Golf Fore!
+			
+			<option value="/playstation/board?board.id=jakanddaxter">Jak and Daxter: The Precursor Legacy
+			
+			<option value="/playstation/board?board.id=jak2">Jak II
+			
+			<option value="/playstation/board?board.id=jakx">Jak X: Combat Racing
+			
+			<option value="/playstation/board?board.id=risetohonor">Jet Li - Rise to Honor
+			
+			<option value="/playstation/board?board.id=mercenaries">Mercenaries
+			
+			<option value="/playstation/board?board.id=mc2">Midnight Club 2
+			
+			<option value="/playstation/board?board.id=mlb06">MLB '06: The Show
+			
+			<option value="/playstation/board?board.id=nfs">Need for Speed: Underground
+			
+			<option value="/playstation/board?board.id=neopets">Neopets: The Darkest Faerie
+			
+			<option value="/playstation/board?board.id=superbowl">PlayStation Game Before the Game
+			
+			<option value="/playstation/board?board.id=eyetoy">PlayStation EyeToy
+			
+			<option value="/playstation/board?board.id=hdd">PlayStation 2 HDD
+			
+			<option value="/playstation/board?board.id=ps2na">PlayStation 2 Network Adaptor
+			
+			<option value="/playstation/board?board.id=ps3daily">PLAYSTATION®3 Daily Report
+			
+			<option value="/playstation/board?board.id=princeofpersia">Prince of Persia: Two Thrones
+			
+			<option value="/playstation/board?board.id=pursuitforce">Pursuit Force
+			
+			<option value="/playstation/board?board.id=puzzlestrat">Puzzle/Strategy
+			
+			<option value="/playstation/board?board.id=rcsizematters">Ratchet and Clank Series
+			
+			<option value="/playstation/board?board.id=rcarsenal">Ratchet and Clank : Up Your Arsenal
+			
+			<option value="/playstation/board?board.id=ratchetclank2">Ratchet & Clank 2: Going Commando
+			
+			<option value="/playstation/board?board.id=ratchetdeadlocked">Ratchet: Deadlocked
+			
+			<option value="/playstation/board?board.id=rougegalaxy">Rogue Galaxy
+			
+			<option value="/playstation/board?board.id=siren">Siren
+			
+			<option value="/playstation/board?board.id=socom">SOCOM: US Navy Seals
+			
+			<option value="/playstation/board?board.id=socom2">SOCOM II: US Navy Seals
+			
+			<option value="/playstation/board?board.id=darkmirror">Syphon Filter: Dark Mirror
+			
+			<option value="/playstation/board?board.id=touristtrophy">Tourist Trophy
+			
+			<option value="/playstation/board?board.id=tribes">Tribes: Aerial Assault
+			
+			<option value="/playstation/board?board.id=tmbo">Twisted Metal Black: Online
+			
+			<option value="/playstation/board?board.id=monsters">War of the Monsters
+			
+			<option value="/playstation/board?board.id=uncharted2beta">UNCHARTED 2: Among Thieves Multiplayer Beta
+			
+	</select>
+	
+
+						
+				</td>
+			</tr>
+		</form>
+	</table>
+</td></tr>
+
+	
+		
+		
+
+
+
+
+
+
+
+
+
+		<tr><td colspan=7 class="userbar">
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+
+		
+			<td class="userbar_text" width="100%">
+				<a href='https://secureus.playstation.com/registration/SignIn.aspx?signup&url=http%3A%2F%2Fboardsus.playstation.com%2Fplaystation%2Fboard%3Fboard.id%3Djak3' class="userbar_text">Register</a> &nbsp;&middot;&nbsp; 
+				<a href='https://secureus.playstation.com/registration/mb_signin.asp?url=http%3A%2F%2Fboardsus.playstation.com%2Fplaystation%2Fboard%3Fboard.id%3Djak3' class="userbar_text">Sign In</a>
+				&nbsp;&middot;&nbsp; 
+				<a href='/playstation/help_faq' class="userbar_text">Help</a>
+				
+			</td>
+			
+			<td class="userbar_text" align=right><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=15 alt=""><br></td>
+			
+		</tr>
+		</table>
+		</td></tr>
+		
+
+		
+		
+
+
+
+
+
+
+			<tr><td colspan=7 class="navbar">            
+			
+					<a href='/playstation/' class="navbar_link">PlayStation.com Forums</a> <span class="navbar_sep">:</span> 
+					
+					<a href='/playstation?category.id=actionadventure' class="navbar_link">Action & Adventure</a> <span class="navbar_sep">:</span> 
+					
+					<span class="navbar_text">Jak and Daxter Series</span>
+					
+			</td></tr>
+			
+		
+<a name="content"></a>
+		
+	<tr><td colspan=7 class="menubar">
+	<table cellpadding=0 cellspacing=0 border=0 width="100%"><tr>
+	
+		<td>
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td><a href="javascript:go('/playstation/board/post?board.id=jak3');"><img src='/playstation/i/skins/psx3/button_post.gif' border=0 alt='New Message' title='' width=14 height=14 /></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td nowrap><a href="javascript:go('/playstation/board/post?board.id=jak3');"><span class=menubar_text>New Message</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			
+	
+</td>
+		<td>
+	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td>
+		<td>
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+			<table cellpadding=0 cellspacing=0 border=0 class=menubar id="board_options_table" 
+			
+				onClick="showLiMenu(this,'board_options','',true);" 
+				onDblClick="showLiMenu(this,'board_options','',true);" 
+				onMouseOver="this.className='menubar_selected';"
+				onMouseOut="this.className='menubar';"
+				
+			>
+			<tr class=clickable>
+				<td height=28>&nbsp;&nbsp;</td>
+				<td nowrap><span class=menubar_text>Board Options</span></td>
+				<td>&nbsp;&nbsp;</td>
+				<td><img src='/playstation/i/skins/psx3/button_options.gif' border=0 alt='Board Options' title='' width=14 height=14 /></td>
+				<td>&nbsp;&nbsp;</td></tr>
+			</table>
+			
+	
+
+
+
+
+
+
+
+
+			<div id="board_options" class="dropdown_menu" style="visibility:hidden">
+			
+		
+
+
+
+	<table cellpadding=0 cellspacing=0 border=0 width="270" 
+	
+	>
+	<tr><td class=menubar_highlight colspan=3><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=1 alt=""></td></tr>
+	<tr><td class=menubar_highlight width=1><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=10 alt=""></td>
+		<td style="background-color:#4e4e4e">
+		
+	
+				
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark all Posts as Read</span></td>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Mark all Posts as New</span></td>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+				
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Float this Board to the Top</span></td>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+				
+					
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Bookmark this Board</span></td>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+			
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+			
+				
+
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr class=clickable onMouseOver="style.backgroundColor='#ff0e0e'" onMouseOut="style.backgroundColor='#4e4e4e'">
+			<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+			<td width="100%" class="dropDownText"><a href="javascript:go('http://boardsus.playstation.com/playstation/rss/board?board.id=jak3');"><span class="menubar_text">Subscribe to this Board's RSS Feed</span></a></td>
+			<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+		</table>
+		
+				
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+				
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Invite a Friend</span></td>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+				
+					
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+					
+						
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Threaded Format</span></td>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+									
+					
+						
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Linear Format</span></td>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+	
+					
+				
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+					
+						
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Sort Messages by Thread Start Date</span></td>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+					
+				
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="95%" align=center>
+<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+<tr><td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=250 height=1 border=0 alt=""></td></tr>
+</table>
+				
+			
+
+
+
+
+<table cellpadding=0 cellspacing=0 border=0 width="100%" class=disabled>
+<tr class=disabled>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td>
+	<td width="100%" nowrap><span class=menubar_text_dis>Edit My Preferences</span></td>
+	<td width=20><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=22 alt=""></td></tr>
+</table>
+			
+	
+
+
+
+
+
+
+		</td>
+		<td class=menubar_shadow width=1><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=10 alt=""></td></tr>
+	<tr><td class=menubar_shadow colspan=3><img src="http://boardsus.playstation.com/i/p.gif" width=20 height=1 alt=""></td></tr>
+	</table>
+		
+	</div></td>
+		
+	<td width="100%">&nbsp;</td>
+	
+		<td>
+
+
+
+
+
+
+	<table cellpadding=0 cellspacing=0 border=0 class=menubar>
+	<tr class=disabled>
+		<td height=28>&nbsp;&nbsp;</td>
+	
+		<td><img src='/playstation/i/skins/psx3/button_front_page_dis.gif' border=0 alt='Front Page' title='' width=14 height=14 /></td>
+		<td>&nbsp;&nbsp;</td>
+		
+		<td nowrap><span class=menubar_text_dis>Front Page</span></td>
+		<td>&nbsp;&nbsp;</td>
+		
+	</tr>
+	</table></td>
+		
+	<td>
+	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td>
+	
+		<td>
+
+
+
+
+
+
+	<table cellpadding=0 cellspacing=0 border=0 class=menubar>
+	<tr class=disabled>
+		<td height=28>&nbsp;&nbsp;</td>
+	
+		<td><img src='/playstation/i/skins/psx3/button_previous_page_dis.gif' border=0 alt='Previous Page' title='' width=14 height=14 /></td>
+		<td>&nbsp;&nbsp;</td>
+		
+		<td nowrap><span class=menubar_text_dis>Previous Page</span></td>
+		<td>&nbsp;&nbsp;</td>
+		
+	</tr>
+	</table></td>
+		
+	<td>
+	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td>
+	
+		<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td nowrap><a href="javascript:go('/playstation/board?board.id=jak3&page=2');"><span class=menubar_text>Next Page</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td><a href="javascript:go('/playstation/board?board.id=jak3&page=2');"><img src='/playstation/i/skins/psx3/button_next_page.gif' border=0 alt='Next Page' title='' width=14 height=14 /></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td>
+		
+	</tr>
+	</table>
+	</td></tr>
+	
+			<tr><td colspan=7 class="headingbar">Announcements</td></tr>
+			<tr>
+				<td colspan=7 class="descbar">
+					
+
+
+
+
+
+
+
+
+
+Welcome to the PlayStation.com Forums! Please take time to read the <a href="http://www.us.playstation.com/site.aspx?id=29" target="_blank" class="subj_unread"><b>Official Rules of Conduct</a></b> and the <a href="http://boardsus.playstation.com/playstation/board/message?board.id=announcements&message.id=16" target="_blank" class="subj_unread"><b>New User Guide</a></b> to help us keep the community suitable for
+gamers of all ages. We hope you enjoy the site and all that the
+PlayStation.com community has to offer. Please feel free to contact any
+member of the <a class="auth_text" href="http://boardsus.playstation.com/playstation/board/message?board.id=announcements&message.id=16&jump=true#modteam" target="_blank"><span style='color:#CC0000;font-weight:bold; '>Moderating Team</span></a> if you have any questions or concerns.
+<br>
+<br>
+<font color="Green" size="2"><b>Please be courteous to others when discussing game plots and story discussion; label your posts with *spoiler* if they contain such information.</b></font>
+
+				</td>
+			</tr>
+			
+		
+	
+		
+	
+
+
+
+
+
+
+
+
+			<tr><td colspan=7 class="headingbar">Current Poll</td></tr>
+			
+			<tr><td colspan=7 class="descbar" align=center>
+					<table cellspacing=1 cellpadding=1 border=0>
+			
+					<tr><td class="descbar_text"><b>Was the villain of 'Jak and Daxter: The Lost Frontier' considerably "villainous" to you?</b></td>
+						<td class="descbar_text">&nbsp;</td>
+						
+						<td class="descbar_text">Top Choice:: I couldn't really take him seriously as a villain, but he was okay. (80%)</td>
+						<td class="descbar_text">&nbsp;</td>
+						<td class="descbar_text"><a href="javascript:lipopup('/playstation/poll_view?poll.id=9096&action=view_results', 'poll_view', 350, 400, 'yes', 'yes')" style="text-decoration: underline;">View Results</a></td>
+						</tr>
+				
+					</table>
+			</td></tr>
+			 
+		
+	
+		
+
+
+
+
+
+ <tr>  <th class="headingbar">&nbsp;</th>  <th class="headingbar" align="left">Subject</th>  <th class="headingbar" align="center">Replies</th>  <th class="headingbar" align="left">Author</th>  <th class="headingbar" align="center">Kudos</th>  <th class="headingbar" align=right>Latest Post</th>  </tr> 
+
+		
+								
+		<tr>
+		
+			<td class="cell_hi" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_hi">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=147246" class="subj_unread">
+		
+		Jak and Daxter - Information Center
+		
+			<img src='/playstation/i/skins/psx3/subject_has_url.gif' border=0 alt='[URL]' title='This message contains a hyperlink' width=22 height=9 />
+			
+			<img src='/playstation/i/skins/psx3/subject_has_image.gif' border=0 alt='[IMG]' title='This message contains an image' width=21 height=9 />
+			
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=147246&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=147246&page=2" class=subj_read>2</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_hi" align="center"><span class="count_text">17</span></td>
+		
+	<td class="cell_hi" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1699509'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>BaizDaza</span></a>&nbsp;</td>
+	 <td class="cell_hi"> 
+				<div id="kudos-listId-38223122" class="cell-kudos">16</div>
+				
+		</td>
+		
+	<td class="cell_small_hi" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=151091#M151091"><span class=date_text>04-03-2009</span> <span class=time_text>04:45 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1699509'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>BaizDaza</span></a>
+	</td>
+	
+		</tr>
+		
+
+								
+								
+		<tr>
+		
+			<td class="cell_hi" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new_hot.gif' border=0 alt='This is a popular thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_hi">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=146595" class="subj_unread">
+		
+		The 'Jak and Daxter' Boss Guide *spoilers*
+		
+			<img src='/playstation/i/skins/psx3/subject_has_image.gif' border=0 alt='[IMG]' title='This message contains an image' width=21 height=9 />
+			
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=146595&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=146595&page=2" class=subj_read>2</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=146595&page=3" class=subj_read>3</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=146595&page=4" class=subj_read>4</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_hi" align="center"><span class="count_text">39</span></td>
+		
+	<td class="cell_hi" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1524638'  class="auth_text"  >	
+<img src='/i/skins/playstation/ps-mvp.gif' border=0 alt='Ottsel Hero' title='Ottsel Hero' /> <span style='color:#FFFFFF;font-weight:bold; '>DAXRULZ</span></a>&nbsp;</td>
+	 <td class="cell_hi"> 
+				<div id="kudos-listId-37611965" class="cell-kudos">19</div>
+				
+		</td>
+		
+	<td class="cell_small_hi" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156253#M156253"><span class=date_text>12-20-2009</span> <span class=time_text>10:55 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1671671'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Dark__Gamer</span></a>
+	</td>
+	
+		</tr>
+		
+
+								
+								
+		<tr>
+		
+			<td class="cell_hi" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_hi">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156016" class="subj_unread">
+		
+		Jak and Daxter: The Lost Frontier MVP Review!
+		
+			<img src='/playstation/i/skins/psx3/subject_has_url.gif' border=0 alt='[URL]' title='This message contains a hyperlink' width=22 height=9 />
+			
+		</a>
+		
+	</td>
+	
+		<td class="cell_hi" align="center"><span class="count_text">5</span></td>
+		
+	<td class="cell_hi" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1570340'  class="auth_text"  >	
+<img src='/i/skins/playstation/psops.gif' border=0 alt='Admin Assistant' title='Admin Assistant' /> <span style='color:#cc0000;font-weight:bold; '>jasquarefan</span></a>&nbsp;</td>
+	 <td class="cell_hi"> 
+		</td>
+		
+	<td class="cell_small_hi" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156315#M156315"><span class=date_text>12-30-2009</span> <span class=time_text>11:33 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2415631'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>CaCtUs2003</span></a>
+	</td>
+	
+		</tr>
+		
+
+								
+				<tr><td colspan=7 bgcolor="222222"><img src="http://boardsus.playstation.com/i/p.gif"
+					width=1 height=5 border=0 alt=""></td></tr>
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156532" class="subj_unread">
+		
+		Tess never even got her wish! *Jak 3 Spoilers*
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">6</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1686769'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Mopthefloo</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156554#M156554"><span class=date_text>02-22-2010</span> <span class=time_text>07:34 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1795186'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>minameissteve</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new_hot.gif' border=0 alt='This is a popular thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=125508" class="subj_unread">
+		
+		Jak and Daxter Caption Contest
+		
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=2" class=subj_read>2</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=3" class=subj_read>3</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=4" class=subj_read>4</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=5" class=subj_read>5</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=6" class=subj_read>6</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=7" class=subj_read>7</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=8" class=subj_read>8</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=9" class=subj_read>9</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=125508&page=288" class=subj_read>&#187;</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">2872</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1378906'  class="auth_text"  >	
+<img src='http://boardsus.playstation.com/i/skins/playstation/ps-mvp.gif' border=0 alt='We Are The Universe' title='We Are The Universe' /> <span style='color:#FFFFFF;font-weight:bold; '>LightJak007</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+				<div id="kudos-listId-29114832" class="cell-kudos">28</div>
+				
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156553#M156553"><span class=date_text>02-21-2010</span> <span class=time_text>08:29 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2032704'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Mray901</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new_hot.gif' border=0 alt='This is a popular thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=126606" class="subj_unread">
+		
+		Riddle/Trivia Thread
+		
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=2" class=subj_read>2</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=3" class=subj_read>3</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=4" class=subj_read>4</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=5" class=subj_read>5</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=6" class=subj_read>6</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=7" class=subj_read>7</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=8" class=subj_read>8</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=9" class=subj_read>9</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=126606&page=382" class=subj_read>&#187;</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">3817</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1378906'  class="auth_text"  >	
+<img src='http://boardsus.playstation.com/i/skins/playstation/ps-mvp.gif' border=0 alt='We Are The Universe' title='We Are The Universe' /> <span style='color:#FFFFFF;font-weight:bold; '>LightJak007</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+				<div id="kudos-listId-29408417" class="cell-kudos">24</div>
+				
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156550#M156550"><span class=date_text>02-21-2010</span> <span class=time_text>04:23 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2007922'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Andy-McK-4ever</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156419" class="subj_unread">
+		
+		Question regarding ownership of J&amp;D
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">3</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1449169'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>zamsag</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156548#M156548"><span class=date_text>02-20-2010</span> <span class=time_text>04:18 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1671671'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Dark__Gamer</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156534" class="subj_unread">
+		
+		Mascot
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">2</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2105104'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>starboy11</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156546#M156546"><span class=date_text>02-20-2010</span> <span class=time_text>04:10 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1671671'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Dark__Gamer</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156530" class="subj_unread">
+		
+		Is Jak TPL worth getting?
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">3</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2248988'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>p-ybbel-p</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156537#M156537"><span class=date_text>02-19-2010</span> <span class=time_text>11:26 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2248988'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>p-ybbel-p</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156513" class="subj_unread">
+		
+		NEW JAK, NEW JAK, NEW JAK
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">7</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1991180'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>KingMoney</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+				<div id="kudos-listId-45210060" class="cell-kudos">1</div>
+				
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156529#M156529"><span class=date_text>02-18-2010</span> <span class=time_text>10:53 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1922948'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>US-PATRIOT93</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=150002" class="subj_unread">
+		
+		Jak and Daxter ps3 game.
+		
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=150002&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=150002&page=2" class=subj_read>2</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">13</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1737111'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Jizzle305</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156517#M156517"><span class=date_text>02-16-2010</span> <span class=time_text>04:26 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2501209'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>JE9_ID</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156487" class="subj_unread">
+		
+		Could Someone Show me a Comparison between TPL map and Jak 2 map
+		
+			<img src='/playstation/i/skins/psx3/subject_has_image.gif' border=0 alt='[IMG]' title='This message contains an image' width=21 height=9 />
+			
+		</a>
+		
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">4</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2130681'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>brandon211111</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156512#M156512"><span class=date_text>02-16-2010</span> <span class=time_text>07:54 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2007922'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Andy-McK-4ever</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156485" class="subj_unread">
+		
+		PS3 J&amp;D???
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">6</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1974304'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>hellraiser_PITST</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+				<div id="kudos-listId-45166850" class="cell-kudos">3</div>
+				
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156511#M156511"><span class=date_text>02-15-2010</span> <span class=time_text>05:28 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2515452'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>jetg360</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156500" class="subj_unread">
+		
+		Lock's Quest's main character Lock similiar to Jak?
+		
+			<img src='/playstation/i/skins/psx3/subject_has_image.gif' border=0 alt='[IMG]' title='This message contains an image' width=21 height=9 />
+			
+		</a>
+		
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">5</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1383343'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>DLSN24</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156510#M156510"><span class=date_text>02-15-2010</span> <span class=time_text>08:54 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1686769'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Mopthefloo</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new_hot.gif' border=0 alt='This is a popular thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=155375" class="subj_unread">
+		
+		What first got you interested in the series?
+		
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155375&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155375&page=2" class=subj_read>2</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155375&page=3" class=subj_read>3</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155375&page=4" class=subj_read>4</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">36</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2007922'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Andy-McK-4ever</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+				<div id="kudos-listId-44186328" class="cell-kudos">2</div>
+				
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156502#M156502"><span class=date_text>02-14-2010</span> <span class=time_text>01:31 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2512861'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Letrie</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new_hot.gif' border=0 alt='This is a popular thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=153659" class="subj_unread">
+		
+		Would you want a &quot;M&quot; rated/FPS Jak for PS3?
+		
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=153659&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=153659&page=2" class=subj_read>2</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=153659&page=3" class=subj_read>3</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=153659&page=4" class=subj_read>4</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">39</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1628864'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>sekaniy</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+				<div id="kudos-listId-43010100" class="cell-kudos">5</div>
+				
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156474#M156474"><span class=date_text>02-06-2010</span> <span class=time_text>06:32 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1747550'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Y-P3</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156439" class="subj_unread">
+		
+		Rare &quot;Daxter&quot; Promo Poster Available on Ebay
+		
+			<img src='/playstation/i/skins/psx3/subject_has_url.gif' border=0 alt='[URL]' title='This message contains a hyperlink' width=22 height=9 />
+			
+		</a>
+		
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">6</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1524638'  class="auth_text"  >	
+<img src='/i/skins/playstation/ps-mvp.gif' border=0 alt='Ottsel Hero' title='Ottsel Hero' /> <span style='color:#FFFFFF;font-weight:bold; '>DAXRULZ</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156473#M156473"><span class=date_text>02-06-2010</span> <span class=time_text>05:36 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1524638'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>DAXRULZ</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_readonly_new.gif' border=0 alt='This is a read-only thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=147903" class="subj_unread">
+		
+		Poll Results: Jak and Daxter Series
+		
+			<img src='/playstation/i/skins/psx3/subject_has_url.gif' border=0 alt='[URL]' title='This message contains a hyperlink' width=22 height=9 />
+			
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=147903&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=147903&page=2" class=subj_read>2</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=147903&page=3" class=subj_read>3</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">24</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1570340'  class="auth_text"  >	
+<img src='/i/skins/playstation/psops.gif' border=0 alt='Admin Assistant' title='Admin Assistant' /> <span style='color:#cc0000;font-weight:bold; '>jasquarefan</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+				<div id="kudos-listId-38716750" class="cell-kudos">9</div>
+				
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156466#M156466"><span class=date_text>02-05-2010</span> <span class=time_text>03:26 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1570340'  class="auth_text"  >	
+<span style='color:#cc0000;font-weight:bold; '>jasquarefan</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new_hot.gif' border=0 alt='This is a popular thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=155963" class="subj_unread">
+		
+		Jak and Daxter Collection for PS3
+		
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155963&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155963&page=2" class=subj_read>2</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155963&page=3" class=subj_read>3</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">28</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1869226'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>eduardo214</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+				<div id="kudos-listId-44408142" class="cell-kudos">1</div>
+				
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156464#M156464"><span class=date_text>02-05-2010</span> <span class=time_text>07:32 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2493829'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>polyrip</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156330" class="subj_unread">
+		
+		How does TLF compare to the past J&amp;D games?
+		
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=156330&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=156330&page=2" class=subj_read>2</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">14</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1650678'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Kerndawg22</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+				<div id="kudos-listId-44847762" class="cell-kudos">1</div>
+				
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156463#M156463"><span class=date_text>02-03-2010</span> <span class=time_text>09:19 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1709643'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>latinoman6</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156434" class="subj_unread">
+		
+		PSP demos on ps3
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">4</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2105104'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>starboy11</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+				<div id="kudos-listId-45069361" class="cell-kudos">1</div>
+				
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156449#M156449"><span class=date_text>01-31-2010</span> <span class=time_text>02:20 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1686769'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Mopthefloo</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156404" class="subj_unread">
+		
+		What to do next
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">2</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1463316'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>InuyashaBandicot</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156438#M156438"><span class=date_text>01-30-2010</span> <span class=time_text>09:49 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1463316'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>InuyashaBandicot</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156424" class="subj_unread">
+		
+		is the camera acting weird (from time to time) in every copy of TLF?
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">2</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1712585'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>ManWithGoodTaste</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156429#M156429"><span class=date_text>01-27-2010</span> <span class=time_text>05:25 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1712585'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>ManWithGoodTaste</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156382" class="subj_unread">
+		
+		The final nail in the coffin?
+		
+			<img src='/playstation/i/skins/psx3/subject_has_url.gif' border=0 alt='[URL]' title='This message contains a hyperlink' width=22 height=9 />
+			
+		</a>
+		
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">7</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2007922'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Andy-McK-4ever</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156405#M156405"><span class=date_text>01-23-2010</span> <span class=time_text>06:32 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1617763'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>RedArmy93</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156370" class="subj_unread">
+		
+		When does Jak Frontiers come out?
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">3</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2132425'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Gandler</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+				<div id="kudos-listId-44955582" class="cell-kudos">1</div>
+				
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156403#M156403"><span class=date_text>01-23-2010</span> <span class=time_text>06:24 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1617763'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>RedArmy93</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new_hot.gif' border=0 alt='This is a popular thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=155184" class="subj_unread">
+		
+		Now that Uncharted 2 is out of the way...
+		
+		</a>
+		
+				<span style="font-size: 8pt;"><nobr> [
+				
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155184&page=1" class=subj_read>1</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155184&page=2" class=subj_read>2</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155184&page=3" class=subj_read>3</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155184&page=4" class=subj_read>4</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155184&page=5" class=subj_read>5</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155184&page=6" class=subj_read>6</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155184&page=7" class=subj_read>7</a>
+						
+						<a href="/playstation/board/message?board.id=jak3&thread.id=155184&page=8" class=subj_read>8</a>
+						
+			]</nobr></span>
+			
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">72</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=1686769'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Mopthefloo</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+				<div id="kudos-listId-44072221" class="cell-kudos">25</div>
+				
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156364#M156364"><span class=date_text>01-14-2010</span> <span class=time_text>10:41 AM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2325133'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Da-Hedgie</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_2" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_2">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156357" class="subj_unread">
+		
+		The Lost Frontier (Last Ship)
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_2" align="center"><span class="count_text">0</span></td>
+		
+	<td class="cell_2" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2007922'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Andy-McK-4ever</span></a>&nbsp;</td>
+	 <td class="cell_2"> 
+		</td>
+		
+	<td class="cell_small_2" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156357#M156357"><span class=date_text>01-12-2010</span> <span class=time_text>12:11 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2007922'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>Andy-McK-4ever</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+				
+		<tr>
+		
+			<td class="cell_1" width=10 align="center"><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='This is a thread with new unread messages' title='' width=16 height=13 /></td>
+			
+	<td class="cell_1">
+		
+		<a href="/playstation/board/message?board.id=jak3&thread.id=156356" class="subj_unread">
+		
+		TLF amazing speedrun glitch spoilers
+		
+		</a>
+		
+	</td>
+	
+		<td class="cell_1" align="center"><span class="count_text">0</span></td>
+		
+	<td class="cell_1" nowrap>
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2128506'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>ojj09874</span></a>&nbsp;</td>
+	 <td class="cell_1"> 
+		</td>
+		
+	<td class="cell_small_1" nowrap align=right>
+	
+		<a href="/playstation/board/message?board.id=jak3&message.id=156356#M156356"><span class=date_text>01-11-2010</span> <span class=time_text>12:15 PM</span></a><br>
+		
+	<span class="time_text">by</span> 
+
+
+
+
+
+
+
+
+
+<a href='/playstation/view_profile?user.id=2128506'  class="auth_text"  >	
+<span style='color:#FFFFFF;font-weight:bold; '>ojj09874</span></a>
+	</td>
+	
+		</tr>
+		
+
+				
+		
+
+
+
+
+
+
+
+
+<tr>		
+			<td colspan="99" class="tagging-backdrop position-bottom" id="tag-cloud-column">					
+				<table cellspacing="0" cellpadding="0" width="100%" class="tagging-table-bottom">
+					<tr>
+						
+							<td class="quad-cloud">
+								
+
+
+
+
+
+
+
+<table class="li-tagging node-tagging module-table-bottom">
+
+
+
+
+
+
+
+	<tr><td class="module-title" colspan=2 >Top Kudoed Posts</td></tr>
+								
+
+
+
+
+
+
+
+
+
+<tr class="kudos-message-max-age">
+	<td class="module-cell" colspan="2">
+		<span class="timerange">Time Range:</span>
+		<a href='/playstation/board?board.id=jak3&kudos_message_leaderboard_time=one_day' class=selected>Day</a>
+		<a href='/playstation/board?board.id=jak3&kudos_message_leaderboard_time=one_week'>Week</a>
+		<a href='/playstation/board?board.id=jak3&kudos_message_leaderboard_time=one_month'>Month</a>
+		<a href='/playstation/board?board.id=jak3&kudos_message_leaderboard_time=six_months'>6&nbsp;Months</a>
+		<a href='/playstation/board?board.id=jak3&kudos_message_leaderboard_time=one_year'>Year</a>
+		<a href='/playstation/board?board.id=jak3&kudos_message_leaderboard_time=all'>All</a>
+	</td>
+</tr>
+								
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+
+
+
+
+
+
+ 
+	<tr class="cloud-detail-link-container module-cell">
+		<td colspan="2"><a class="cloud-detail-link" href="/t5/forums/kudosleaderboardpage/board-id/jak3/timerange/one_day/page/1/tab-name/top-messages">view all</a></td>
+	</tr>	
+			
+
+	
+								</table>							
+							</td>
+						
+						
+							<td class="quad-cloud">							
+								
+	
+	
+		
+
+
+		<div class="li-tagging node-tagging top-tags"> 
+			<div class="area group-area tag-group">
+				<span class="group-title">
+					Top Tags
+				</span>					
+				
+					
+					 
+						<ul>
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=193&tag.message_scope=node&board.id=jak3" 
+										title="193">
+										193</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=200&tag.message_scope=node&board.id=jak3" 
+										title="200">
+										200</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=3&tag.message_scope=node&board.id=jak3" 
+										title="3">
+										3</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Angry&tag.message_scope=node&board.id=jak3" 
+										title="Angry">
+										Angry</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Boss&tag.message_scope=node&board.id=jak3" 
+										title="Boss">
+										Boss</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Caption&tag.message_scope=node&board.id=jak3" 
+										title="Caption">
+										Caption</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=center&tag.message_scope=node&board.id=jak3" 
+										title="center">
+										center</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=contest&tag.message_scope=node&board.id=jak3" 
+										title="contest">
+										contest</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-5"
+										href="/playstation/tagging/view_tag?tag.text=Daxter&tag.message_scope=node&board.id=jak3" 
+										title="Daxter">
+										Daxter</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=eBay&tag.message_scope=node&board.id=jak3" 
+										title="eBay">
+										eBay</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-5"
+										href="/playstation/tagging/view_tag?tag.text=FAQs&tag.message_scope=node&board.id=jak3" 
+										title="FAQs">
+										FAQs</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Frontier&tag.message_scope=node&board.id=jak3" 
+										title="Frontier">
+										Frontier</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=G%21&tag.message_scope=node&board.id=jak3" 
+										title="G!">
+										G!</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Games&tag.message_scope=node&board.id=jak3" 
+										title="Games">
+										Games</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-5"
+										href="/playstation/tagging/view_tag?tag.text=Guide&tag.message_scope=node&board.id=jak3" 
+										title="Guide">
+										Guide</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Guides&tag.message_scope=node&board.id=jak3" 
+										title="Guides">
+										Guides</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=hehe&tag.message_scope=node&board.id=jak3" 
+										title="hehe">
+										hehe</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=help&tag.message_scope=node&board.id=jak3" 
+										title="help">
+										help</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Homie&tag.message_scope=node&board.id=jak3" 
+										title="Homie">
+										Homie</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=info&tag.message_scope=node&board.id=jak3" 
+										title="info">
+										info</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-5"
+										href="/playstation/tagging/view_tag?tag.text=Information&tag.message_scope=node&board.id=jak3" 
+										title="Information">
+										Information</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Insomniac&tag.message_scope=node&board.id=jak3" 
+										title="Insomniac">
+										Insomniac</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-10"
+										href="/playstation/tagging/view_tag?tag.text=Jak&tag.message_scope=node&board.id=jak3" 
+										title="Jak">
+										Jak</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=lies&tag.message_scope=node&board.id=jak3" 
+										title="lies">
+										lies</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Lost&tag.message_scope=node&board.id=jak3" 
+										title="Lost">
+										Lost</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Media&tag.message_scope=node&board.id=jak3" 
+										title="Media">
+										Media</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=naughtydog&tag.message_scope=node&board.id=jak3" 
+										title="naughtydog">
+										naughtydog</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=Oops&tag.message_scope=node&board.id=jak3" 
+										title="Oops">
+										Oops</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=perfect&tag.message_scope=node&board.id=jak3" 
+										title="perfect">
+										perfect</a></li>
+								<li></li>							
+														
+								<li>
+								<a class="li-tagging-wieght-0"
+										href="/playstation/tagging/view_tag?tag.text=poster&tag.message_scope=node&board.id=jak3" 
+										title="poster">
+										poster</a></li>
+								<li></li>							
+							
+							
+								
+
+
+
+
+
+	 
+		<li class="cloud-detail-link-container">
+			<a class="cloud-detail-link" href="/playstation/tagging/tagging_detail?tag.cloud_grouping=tag&tag.cloud_style=frequent&tag.max_age=all&tag.message_scope=node&board.id=jak3&tag.user_scope=all&tag.tag_scope=all&tag.visibility=public">view all</a>
+		</li>	
+	
+	
+				
+
+							
+						</ul>
+					
+				
+			</div>
+			 
+		</div> 
+								
+							</td>
+						
+						
+							<td class="quad-cloud">
+							
+
+
+
+
+
+
+
+<table class="li-tagging node-tagging module-table-bottom">
+
+
+
+
+
+
+
+	<tr><td class="module-title" colspan=2 >Top Kudoed Authors</td></tr>
+							
+
+
+
+
+
+
+
+
+
+<tr class="kudos-message-max-age">
+	<td class="module-cell" colspan="2">
+		<span class="timerange">Time Range:</span>
+		<a href='/playstation/board?board.id=jak3&kudos_user_leaderboard_time=one_day'>Day</a>
+		<a href='/playstation/board?board.id=jak3&kudos_user_leaderboard_time=one_week'>Week</a>
+		<a href='/playstation/board?board.id=jak3&kudos_user_leaderboard_time=one_month' class=selected>Month</a>
+		<a href='/playstation/board?board.id=jak3&kudos_user_leaderboard_time=six_months'>6&nbsp;Months</a>
+		<a href='/playstation/board?board.id=jak3&kudos_user_leaderboard_time=one_year'>Year</a>
+		<a href='/playstation/board?board.id=jak3&kudos_user_leaderboard_time=all'>All</a>
+	</td>
+</tr>
+							
+
+
+
+
+
+
+
+
+
+
+
+		<tr>
+			<td class="module-cell"><a href="/playstation/view_profile?user.id=1524638" >						
+				<span class="tagging-user"><img src='/i/skins/playstation/ps-mvp.gif' border=0 alt='Ottsel Hero' title='Ottsel Hero' /> <span style='color:#FFFFFF;font-weight:bold; '>DAXRULZ</span></span></a></td>
+			<td class="module-cell align-right"><span class="tag-weight-text"><a href="/playstation/view_profile?user.id=1524638">2</a></span></td>
+		</tr>
+	
+		<tr>
+			<td class="module-cell"><a href="/playstation/view_profile?user.id=1686769" >						
+				<span class="tagging-user"><span style='color:#FFFFFF;font-weight:bold; '>Mopthefloo</span></span></a></td>
+			<td class="module-cell align-right"><span class="tag-weight-text"><a href="/playstation/view_profile?user.id=1686769">2</a></span></td>
+		</tr>
+	
+		<tr>
+			<td class="module-cell"><a href="/playstation/view_profile?user.id=1974304" >						
+				<span class="tagging-user"><span style='color:#FFFFFF;font-weight:bold; '>hellraiser_PITST</span></span></a></td>
+			<td class="module-cell align-right"><span class="tag-weight-text"><a href="/playstation/view_profile?user.id=1974304">2</a></span></td>
+		</tr>
+	
+		<tr>
+			<td class="module-cell"><a href="/playstation/view_profile?user.id=1617763" >						
+				<span class="tagging-user"><span style='color:#FFFFFF;font-weight:bold; '>RedArmy93</span></span></a></td>
+			<td class="module-cell align-right"><span class="tag-weight-text"><a href="/playstation/view_profile?user.id=1617763">1</a></span></td>
+		</tr>
+	
+		<tr>
+			<td class="module-cell"><a href="/playstation/view_profile?user.id=1869226" >						
+				<span class="tagging-user"><span style='color:#FFFFFF;font-weight:bold; '>eduardo214</span></span></a></td>
+			<td class="module-cell align-right"><span class="tag-weight-text"><a href="/playstation/view_profile?user.id=1869226">1</a></span></td>
+		</tr>
+	
+	</ul>
+	
+		
+
+
+
+
+
+
+ 
+	<tr class="cloud-detail-link-container module-cell">
+		<td colspan="2"><a class="cloud-detail-link" href="/t5/forums/kudosleaderboardpage/board-id/jak3/timerange/one_month/page/1/tab-name/top-users">view all</a></td>
+	</tr>	
+			
+
+	
+
+							</table>
+							</td>
+						
+						
+						
+							<td width="*">							
+								
+	<div class="li-tagging node-tagging top-taggers">
+
+		<div class="area group-area">
+			<span class="group-title">
+				Top Taggers
+			</span>
+			
+				
+									
+					<ul class="tagging-users">
+						
+							<li>							
+								<a href="/playstation/view_profile?user.id=1557954">								
+									<span class="label">User</span> 
+									<span class="tagging-user"><img src='/i/skins/playstation/ps-mvp.gif' border=0 alt='PlayStation MVP' title='PlayStation MVP' /> <span style='color:#FFFFFF;font-weight:bold; '>DVM-501</span></span></a>
+									<span class="tag-weight-text"><a href="/playstation/tagging/tagging_detail?tag.cloud_grouping=tag&tag.cloud_style=frequent&tag.max_age=all&tag.message_scope=node&board.id=jak3&tag.user_scope=user&tag.tagger_id=1557954&tag.tag_scope=all&tag.visibility=all">12</a></span>							
+							</li>
+						
+							<li>							
+								<a href="/playstation/view_profile?user.id=1828971">								
+									<span class="label">User</span> 
+									<span class="tagging-user"><span style='color:#FFFFFF;font-weight:bold; '>loopan2k</span></span></a>
+									<span class="tag-weight-text"><a href="/playstation/tagging/tagging_detail?tag.cloud_grouping=tag&tag.cloud_style=frequent&tag.max_age=all&tag.message_scope=node&board.id=jak3&tag.user_scope=user&tag.tagger_id=1828971&tag.tag_scope=all&tag.visibility=all">6</a></span>							
+							</li>
+						
+							<li>							
+								<a href="/playstation/view_profile?user.id=1991180">								
+									<span class="label">User</span> 
+									<span class="tagging-user"><span style='color:#FFFFFF;font-weight:bold; '>KingMoney</span></span></a>
+									<span class="tag-weight-text"><a href="/playstation/tagging/tagging_detail?tag.cloud_grouping=tag&tag.cloud_style=frequent&tag.max_age=all&tag.message_scope=node&board.id=jak3&tag.user_scope=user&tag.tagger_id=1991180&tag.tag_scope=all&tag.visibility=all">6</a></span>							
+							</li>
+						
+							<li>							
+								<a href="/playstation/view_profile?user.id=1524638">								
+									<span class="label">User</span> 
+									<span class="tagging-user"><img src='/i/skins/playstation/ps-mvp.gif' border=0 alt='Ottsel Hero' title='Ottsel Hero' /> <span style='color:#FFFFFF;font-weight:bold; '>DAXRULZ</span></span></a>
+									<span class="tag-weight-text"><a href="/playstation/tagging/tagging_detail?tag.cloud_grouping=tag&tag.cloud_style=frequent&tag.max_age=all&tag.message_scope=node&board.id=jak3&tag.user_scope=user&tag.tagger_id=1524638&tag.tag_scope=all&tag.visibility=all">6</a></span>							
+							</li>
+						
+							<li>							
+								<a href="/playstation/view_profile?user.id=1727779">								
+									<span class="label">User</span> 
+									<span class="tagging-user"><span style='color:#FFFFFF;font-weight:bold; '>d1215</span></span></a>
+									<span class="tag-weight-text"><a href="/playstation/tagging/tagging_detail?tag.cloud_grouping=tag&tag.cloud_style=frequent&tag.max_age=all&tag.message_scope=node&board.id=jak3&tag.user_scope=user&tag.tagger_id=1727779&tag.tag_scope=all&tag.visibility=all">5</a></span>							
+							</li>
+						
+						
+							
+
+
+
+
+
+	 
+		<li class="cloud-detail-link-container">
+			<a class="cloud-detail-link" href="/playstation/tagging/tagging_detail?tag.cloud_grouping=user&tag.cloud_style=leaderboard&tag.max_age=all&tag.message_scope=node&board.id=jak3&tag.user_scope=all&tag.tag_scope=all&tag.visibility=public_attributed">view all</a>
+		</li>	
+	
+	
+				
+
+						
+					</ul>
+											
+						
+
+
+
+
+
+
+
+
+		<div class="li-tagging node-tagging leaderboards-module"> 
+			
+						
+	
+	<a href="/playstation/tagging/tag_leaderboards?tag.message_scope=node&board.id=jak3">View Tagging Leaderboards for Board "Jak and Daxter Series"</a>
+					
+	
+		</div> 
+
+					
+				
+			
+		</div>
+
+	</div> 
+
+															
+							</td>
+						
+					</tr>
+				</table>
+			</td>
+		</tr>
+
+
+	
+		<tr><td class="subjectbar" colspan="7">Legend</td></tr>
+		<tr><td colspan=7 class="descbar">
+		<table cellpadding=0 cellspacing=0 border=0 align=center>
+		<tr>
+			<td><img src='/playstation/i/skins/psx3/icon_thread.gif' border=0 alt='No New Messages' title='' width=16 height=13 /></td>
+			<td>&nbsp;</td>
+			<td><span style="font-size: 8pt;">No New Messages</span></td>
+			<td>&nbsp;&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/icon_thread_new.gif' border=0 alt='New Messages' title='' width=16 height=13 /></td>
+			<td>&nbsp;</td>
+			<td><span style="font-size: 8pt;">New Messages</span></td>
+		
+			<td>&nbsp;&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/icon_thread_hot.gif' border=0 alt='(Hot Threads have 25 or more replies)' title='' width=16 height=13 /></td>
+			<td>&nbsp;</td>
+			<td><span style="font-size: 8pt;">Hot Thread</span><br><span style="font-size: 7pt;">(Hot Threads have 25 or more replies)</span></td>
+			
+		<td>&nbsp;&nbsp;&nbsp;</td>
+		<td><img src='/playstation/i/skins/psx3/icon_thread_readonly.gif' border=0 alt='Read Only Thread' title='' width=16 height=13 /></td>
+		<td>&nbsp;</td>
+		<td><span style="font-size: 8pt;">Read Only Thread</span></td>
+		
+			<td>&nbsp;&nbsp;&nbsp;</td>
+			<td><img src='/playstation/i/skins/psx3/icon_thread_reply.gif' border=0 alt='Replied-To Thread' title='' width=16 height=13 /></td>
+			<td>&nbsp;</td>
+			<td><span style="font-size: 8pt;">Replied-To Thread</span></td>
+			
+		</tr>
+		</table>
+		</td></tr>
+		
+	<tr><td colspan=7 class="menubar">
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr>
+	
+		<td class="menubar_standalone" width="100%">
+		
+
+
+
+
+
+
+
+
+
+		Jump to Page:&nbsp;
+		<span style="font-size: 11pt;"><b>1</b></span> &middot; <a href="/playstation/board?board.id=jak3&page=2" class="menubar_text">2</a> &middot; <a href="/playstation/board?board.id=jak3&page=3" class="menubar_text">3</a> &middot; <a href="/playstation/board?board.id=jak3&page=4" class="menubar_text">4</a> &middot; <a href="/playstation/board?board.id=jak3&page=5" class="menubar_text">5</a> &middot; <a href="/playstation/board?board.id=jak3&page=6" class="menubar_text">6</a> &middot; <a href="/playstation/board?board.id=jak3&page=7" class="menubar_text">7</a> &middot; <a href="/playstation/board?board.id=jak3&page=8" class="menubar_text">8</a> &middot; <a href="/playstation/board?board.id=jak3&page=9" class="menubar_text">9</a> &middot; <a href="/playstation/board?board.id=jak3&page=252" class="menubar_text">&#187;</a>
+
+		</td>
+		
+		<td>
+
+
+
+
+
+
+	<table cellpadding=0 cellspacing=0 border=0 class=menubar>
+	<tr class=disabled>
+		<td height=28>&nbsp;&nbsp;</td>
+	
+		<td><img src='/playstation/i/skins/psx3/button_front_page_dis.gif' border=0 alt='Front Page' title='' width=14 height=14 /></td>
+		<td>&nbsp;&nbsp;</td>
+		
+		<td nowrap><span class=menubar_text_dis>Front Page</span></td>
+		<td>&nbsp;&nbsp;</td>
+		
+	</tr>
+	</table></td>
+		
+	<td>
+	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td>
+	
+		<td>
+
+
+
+
+
+
+	<table cellpadding=0 cellspacing=0 border=0 class=menubar>
+	<tr class=disabled>
+		<td height=28>&nbsp;&nbsp;</td>
+	
+		<td><img src='/playstation/i/skins/psx3/button_previous_page_dis.gif' border=0 alt='Previous Page' title='' width=14 height=14 /></td>
+		<td>&nbsp;&nbsp;</td>
+		
+		<td nowrap><span class=menubar_text_dis>Previous Page</span></td>
+		<td>&nbsp;&nbsp;</td>
+		
+	</tr>
+	</table></td>
+		
+	<td>
+	<table cellpadding=0 cellspacing=0 border=0 >
+	<tr><td class=menubar_shadow><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td>
+		<td class=menubar_highlight><img src="http://boardsus.playstation.com/i/p.gif" width=1 height=24 border=0 alt=""></td></tr>
+	</table></td>
+	
+		<td>
+
+
+
+
+
+
+
+		<table cellpadding=0 cellspacing=0 border=0 class=menubar onMouseOver="this.className='menubar_selected'" onMouseOut="this.className='menubar'">
+		<tr class=clickable>
+			<td height=28>&nbsp;&nbsp;</td>
+		
+			<td nowrap><a href="javascript:go('/playstation/board?board.id=jak3&page=2');"><span class=menubar_text>Next Page</span></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			<td><a href="javascript:go('/playstation/board?board.id=jak3&page=2');"><img src='/playstation/i/skins/psx3/button_next_page.gif' border=0 alt='Next Page' title='' width=14 height=14 /></a></td>
+			<td>&nbsp;&nbsp;</td>
+			
+			</tr>
+		</table>
+			</td>
+		
+	</tr>
+	</table>
+	</td></tr>
+	
+
+
+
+
+
+
+
+			
+
+
+
+
+
+
+
+
+
+
+
+
+<tr><td colspan="7" class="searchbar">
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr><td><img src="http://boardsus.playstation.com/i/p.gif" border=0 width=100 height=2 alt=""><br></td></tr>
+		</table>
+		
+	<table cellpadding=0 cellspacing=0 border=0 width="100%">
+	<tr>
+	
+			<form name="li_search" 
+		 
+			action="/playstation/search">
+			
+			  	<input type="hidden" name="board_id" value="jak3">
+				
+		<input type="hidden" name="submitted" value="true">
+		<td valign=center>
+		
+			<input class="input" type="text" size=30 name="q" value=""></td>
+			
+		<td>&nbsp;</td>
+		<td nowrap>
+			
+				<a 	href="javascript:document.forms['li_search'].submit();"
+				 	onMouseOver="self.status='Search Board';return true;" 
+				 	onMouseOut="self.status='';return true;"><img src='/playstation/i/skins/psx3/button_search.gif' border=0 alt='Search Board' title='' width=19 height=16 /></a>			
+			
+		</td>			
+		</form>
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+		<td nowrap style="font-size: 7pt;">
+		
+			&nbsp;<a href='/playstation/search?type=user' class="searchbar_text" style="font-size: 7pt;">User Search</a>
+			
+				&nbsp;<span style="color: 999999;">&middot;</span>&nbsp;
+				
+			<a href='/playstation/search?advanced=true' class="searchbar_text" style="font-size: 7pt;">Advanced</a>
+			
+		</td>
+		
+	<td nowrap style="font-size: 7pt;" width="100%" align=right>
+		&nbsp;
+	</td>
+	
+		
+		<td align=right>
+		
+
+
+
+
+
+
+<h1 style="padding:0; margin:0; display:inline;">
+	<a href="http://www.lithium.com/" target="_blank" class="lithium-logo">		
+		<img src='/i/skins/default/button_lithium_logo.gif' border=0 alt='Online Support Community Powered By Lithium Technologies' title='' width=110 height=18 />
+	</a>
+</h1>
+<br>
+
+		</td>
+	
+	</tr></table>
+
+	
+		<table cellpadding=0 cellspacing=0 border=0 width="100%">
+		<tr><td><img src="http://boardsus.playstation.com/i/p.gif" border=0 width=100 height=1 alt=""><br></td></tr>
+		</table>
+	
+
+</td></tr>
+
+			
+	
+
+
+
+		</table> 
+	
+		
+
+
+
+
+
+
+
+
+	 </div>
+
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+<div style="margin: 0; padding: 0;"><iframe src="http://www.us.playstation.com/iframe/Footer.aspx?v=2" scrolling="no" frameborder="0" height="280" width="100%"></iframe></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+	
+
+
+
+
+			<script type="text/javascript">
+				var http = false;
+		
+				if (navigator.appName == "Microsoft Internet Explorer") {
+					http = new ActiveXObject("Microsoft.XMLHTTP");
+				} else {
+					http = new XMLHttpRequest();
+				}
+		
+				http.open("GET", "/beacon/1266870196092.gif", true);
+				http.send(null);
+			</script>
+			
+	</div>
+	
+</center>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script language="javascript" src="http://us.playstation.com/omniture/forums/s_code.js"></script><script language="javascript" type="text/javascript"> s.pageName=document.title;var ndx;var full_path = document.location.href;ndx = full_path.indexOf(".");if (ndx > 0) { full_path = full_path.substring(0, ndx); }ndx = full_path.indexOf("/", 1);if (ndx > 0) { full_path = full_path.substring(ndx); }var doc_path = document.location.href; s.server='';s.channel='';s.pageType='';s.referrer='';s.prop1='';s.prop2='';s.prop3='';s.prop4='';s.prop5='';s.prop6='';s.prop7='';s.prop30='';s.campaign='';s.state='';s.zip='';s.events='';s.products='';s.purchaseID='';s.transactionID='';s.eVar1='';s.eVar2='';s.eVar3='';s.eVar4='';s.eVar5='';s.eVar6='';s.eVar7='';s.eVar8='';s.eVar9='';s.eVar10='' ;s.hier1=''; s.prop8=''; var s_code=s.t();if(s_code)document.write(s_code);</script>
+
+</body>
+</html>
+
+	
+
+
+
+			<!--lithium  -->
+			

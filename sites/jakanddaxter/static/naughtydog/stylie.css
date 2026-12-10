@@ -1,0 +1,29 @@
+.linkBAR {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9px; color: #FF9900}
+a:hover {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9px; color: #0099FF; text-decoration: none}
+a:link {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #FFCC00}
+a:visited {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 9px; color: #FF6600}
+.footer {  font-family: Arial, Helvetica, sans-serif; font-size: 9px; color: #87470C}
+h1 {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; line-height: 14px; color: #FF9900; font-weight: normal}
+.headlines { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 16px; line-height: 18px; font-weight: bold; color: #FF9900 }
+.pressHEADS { font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 18px; font-weight: bold; color: #FFCC00; font-style: italic}
+.bgFIXer {  background-image: url(contentFRAMEface/rightBKGRND.gif)}
+.former {  border-color: #FF6600 #660000 #660000 #FF9900; background-color: #FF9900; border-style: double; border-top-width: 2px; border-right-width: 2px; border-bottom-width: 2px; border-left-width: 2px}
+.footerLITE {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	color: #FFFFFF;
+	background-color: #1E2523;
+	border: 2px solid #000000;
+	margin: 2px;
+	padding: 2px;
+}
+.footerDARK {
+font-family: Arial, Helvetica, sans-serif; font-size: 9px; color: #333333}
+.baseTXTwhite {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	color: #FFFFFF;
+	border: 0px none;
+	margin: 2px;
+	padding: 2px;
+}

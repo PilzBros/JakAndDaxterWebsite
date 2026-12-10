@@ -23,6 +23,7 @@ each folder its own original host, era and Wayback link:
     host = "korea.example.com"
     era = "2002 to 2004"
     wayback = "https://web.archive.org/web/2003/http://korea.example.com/"
+    text = ""      # optional: the full text of the notice for this folder
 
 The pages in that folder get these values in the notice. The other values
 come from [banner] and [rights].
@@ -78,6 +79,7 @@ def banner_html(site, section=None):
         host = section.get("host") or host
         wayback = section.get("wayback") or ""
         b["era"] = section.get("era", b["era"])
+        b["text"] = section.get("text", b["text"])
     wayback = wayback or "https://web.archive.org/web/*/%s" % host
     label = label_of(site)
     link = '<a href="%s" style="color:%s;">Internet Archive Wayback Machine</a>' % (

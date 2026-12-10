@@ -342,7 +342,7 @@ wayback = "https://web.archive.org/web/2003/http://korea.example.co.kr/"
 - A page of `korea.example.co.kr/img/a.htm` is at `/korea/img/a.htm`.
 - The build resolves the links of a page on its own original host. Thus `/img/a.gif` on a page in `/korea/` goes to `/korea/img/a.gif`.
 - The SEO original address and the links to the Wayback Machine use the original host of the page.
-- `[[banner.sections]]` gives the pages in a folder their own original host, era and Wayback link in the archive notice.
+- `[[banner.sections]]` gives the pages in a folder their own original host, era and Wayback link in the archive notice. A `text` value replaces the full text of the notice for that folder, as `[banner] text` does for the site (use `{wayback_link}` for the link). Use it when the folder is not the official site of the game, for example a message board.
 - In `linkmap.toml`, `to_prefix` sends the links of another site to the folder, for example `to_prefix = "/korea"`.
 - `path_alias` puts a copy of a folder on the main folder, for example `path_alias = [["dev.example.com/copy/", "/main/"]]`. The page `/copy/a.html` is then the page `/main/a.html`, and the captures of the copy are versions of that page. The version list keeps the original address of each capture.
 
